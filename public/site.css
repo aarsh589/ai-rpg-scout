@@ -1158,7 +1158,7 @@ thead th + th {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem;
-  margin: 0 0 1.5rem;
+  margin: 1.25rem 0 0;
   padding: 0.48rem 0.75rem;
   border-left: 3px solid #a68a4d;
   background: #edebdc;
