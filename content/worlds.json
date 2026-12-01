@@ -1,0 +1,1201 @@
+{
+  "games": [
+    {
+      "slug": "ai-dungeon",
+      "name": "AI Dungeon",
+      "genre": "Text adventure",
+      "platform": "Web, iOS, Android",
+      "official": "https://aidungeon.com/",
+      "summary": "A freeform adventure where the next move can be anything you can put into words.",
+      "description": "Latitude gives you a narrator, a library of scenarios and control over the words that stay on the page. Story Cards supply background when a name comes up. You can spend a session helping the villain, abandon the quest to run a shop, or edit the last paragraph and try another route.",
+      "bestFor": "Players who like to improvise, steer the narrator and change genre mid-adventure.",
+      "tradeoff": "If the balance in your purse matters, keep a record. A plausible paragraph is a poor substitute for a ledger.",
+      "sources": [
+        {
+          "label": "Latitude | New player guide",
+          "url": "https://help.aidungeon.com/new-player-guide"
+        },
+        {
+          "label": "Latitude | How the context is built",
+          "url": "https://help.aidungeon.com/faq/what-goes-into-the-context-sent-to-the-ai"
+        },
+        {
+          "label": "Arcanum RPGs | AI Dungeon play report",
+          "url": "https://arcanumrpgs.com/blog/ai-dungeon-review/"
+        },
+        {
+          "label": "DreamGen | AI Dungeon play report",
+          "url": "https://dreamgen.com/blog/articles/ai-dungeon-review"
+        },
+        {
+          "label": "Old Greg’s Tavern | AI Dungeon play test",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/ai-dungeon"
+        }
+      ]
+    },
+    {
+      "slug": "friends-and-fables",
+      "name": "Friends & Fables",
+      "genre": "Tabletop RPG",
+      "platform": "Web",
+      "official": "https://fables.gg/",
+      "summary": "An AI game master called Franz runs a party through 5e-inspired adventures with maps, turns and character sheets.",
+      "description": "Characters occupy places on a map and have equipment, abilities and hit points. Players can inspect some of the information Franz carries into a scene. A group can start in a community world, then adapt it for their own campaign.",
+      "bestFor": "Small parties who want tactical encounters and have a player willing to check the sheet.",
+      "tradeoff": "Character setup and occasional corrections can take a sizable bite out of a short session.",
+      "sources": [
+        {
+          "label": "Friends & Fables | Game and studio",
+          "url": "https://fables.gg/press"
+        },
+        {
+          "label": "Friends & Fables | Franz 2.0 and working context",
+          "url": "https://fables.gg/patch-notes/franz-20-working-context-lore-improved-planning-and-more"
+        },
+        {
+          "label": "Friends & Fables | Combat V4",
+          "url": "https://fables.gg/patch-notes/combat-v4"
+        },
+        {
+          "label": "Friends & Fables | Current plans",
+          "url": "https://fables.gg/pricing"
+        },
+        {
+          "label": "DreamGen | Friends & Fables play report",
+          "url": "https://dreamgen.com/blog/articles/friends-and-fables-review"
+        },
+        {
+          "label": "Dungeons Deep | Friends & Fables play report",
+          "url": "https://dungeonsdeep.ai/blog/friends-and-fables-review-2026"
+        },
+        {
+          "label": "Arcanum RPGs | Friends & Fables review",
+          "url": "https://arcanumrpgs.com/clients/friends-and-fables/"
+        }
+      ]
+    },
+    {
+      "slug": "novelai",
+      "name": "NovelAI",
+      "genre": "Interactive fiction",
+      "platform": "Web",
+      "official": "https://novelai.net/",
+      "summary": "A writing studio with a Text Adventure mode, editable prose and a Lorebook for recurring people and places.",
+      "description": "NovelAI puts the manuscript in front of you. Take actions in a character’s voice, revise what happens, or inspect the context sent to the model. The same setting can travel into other stories through a shared Lorebook or an exported scenario.",
+      "bestFor": "Solo writers who enjoy shaping scenes and carrying a setting across multiple stories.",
+      "tradeoff": "Keeping your world tidy takes some work. Tactical rules and a shared party sheet are outside the writing workflow.",
+      "sources": [
+        {
+          "label": "NovelAI | Text Adventure documentation",
+          "url": "https://docs.novelai.net/en/text/textadventure/"
+        },
+        {
+          "label": "NovelAI | Lorebook documentation",
+          "url": "https://docs.novelai.net/en/text/lorebook/"
+        },
+        {
+          "label": "NovelAI | Story settings",
+          "url": "https://docs.novelai.net/en/text/editor/storysettings/"
+        },
+        {
+          "label": "Strokes | NovelAI review for novelists",
+          "url": "https://strokes.ink/lab/novelai-review"
+        },
+        {
+          "label": "DreamGen | NovelAI play report",
+          "url": "https://dreamgen.com/blog/articles/novelai-review"
+        },
+        {
+          "label": "Arcanum RPGs | NovelAI review",
+          "url": "https://arcanumrpgs.com/blog/novelai-review/"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-door",
+      "name": "Hidden Door",
+      "genre": "Story RPG",
+      "platform": "Web",
+      "official": "https://www.hiddendoor.co/",
+      "summary": "Play within a published fictional world or build a setting that someone else can step into.",
+      "description": "Hidden Door starts you with a cast, setting and story possibilities. Its catalog mixes public-domain fiction, partnerships and creator worlds. Modifier cards let players recast a familiar scene. Atlas gives builders control over the setting, rules and story hooks.",
+      "bestFor": "Readers who want another adventure in a world they already care about.",
+      "tradeoff": "The engine has a sense of where a scene should go. Players who like to overrule the narrator may feel the pull.",
+      "sources": [
+        {
+          "label": "Hidden Door | Explore worlds",
+          "url": "https://www.hiddendoor.co/"
+        },
+        {
+          "label": "Hidden Door | Playing and creating",
+          "url": "https://www.hiddendoor.co/pricing"
+        },
+        {
+          "label": "Hidden Door | Atlas worldbuilding guide",
+          "url": "https://www.hiddendoor.co/blog/atlas-worldbuilding-interactive-world-builder-storytelling-rpg"
+        },
+        {
+          "label": "Hidden Door | Inside the revised story engine",
+          "url": "https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model"
+        },
+        {
+          "label": "Ian Bicking | Hidden Door design review",
+          "url": "https://ianbicking.org/blog/2025/08/hidden-door-design-review-llm-driven-game.html"
+        },
+        {
+          "label": "The Verge | Early-access play report",
+          "url": "https://www.theverge.com/games/757816/hidden-door-early-access-ai-story"
+        },
+        {
+          "label": "Arcanum RPGs | Hidden Door review",
+          "url": "https://arcanumrpgs.com/clients/hidden-door/"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "slug": "ai-dungeon-review",
+      "title": "AI Dungeon review: The freedom to walk away",
+      "category": "Review",
+      "summary": "Few games will let you abandon the main quest and open a noodle stand. AI Dungeon will. Keeping the books is another matter.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-dungeon"
+      ],
+      "sections": [
+        {
+          "heading": "What happens when you quit the quest?",
+          "paragraphs": [
+            "Old Greg’s Tavern put an unusually good question to AI Dungeon. Partway through a 30-turn adventure, its courier gave up adventuring and went into the noodle business. The game spent the following turns running the stall. No quest-giver arrived to announce that lunch was over. If you have ever wanted to follow the least important person in a game home, this is the appeal.",
+            "There was a catch in that same run. The narrator accepted an enormous sum of money the courier claimed to own, then returned to the original modest balance when asked about the inventory. That pair of observations says more than a single score. AI Dungeon took the player’s change of direction seriously. It had trouble deciding which assertions in the story should count as facts."
+          ]
+        },
+        {
+          "heading": "The editor earns its place",
+          "paragraphs": [
+            "Latitude provides three different ways to intervene. Do describes an attempt, Say puts words in your character’s mouth, and Story gives you the page. If a conversation stalls, you can insert the knock on the door yourself. Plot Essentials can hold the conditions of the current adventure. A Story Card can wait for a particular person or place to come up. These tools reward the player who knows which part of a wayward scene to change.",
+            "A reviewer at Gameindustry.com who had spent months learning the older interface found cards easier to create. DreamGen, which sells a competing writing service, tried building a scenario around three collectibles and a machine. What makes that report interesting is the work the author did to give the objects consequences. The rules of a custom scenario can owe a great deal to its maker."
+          ]
+        },
+        {
+          "heading": "Who should start here?",
+          "paragraphs": [
+            "Choose AI Dungeon for a solo serial, an improbable genre switch, or an evening when even you do not know what your protagonist wants. Try an unscripted scenario before comparing models or plans. Take one unexpected action and see whether the next paragraph gives you anything worth answering.",
+            "If losing a fight, spending your last coin or breaking an oath must change what you can do tomorrow, inspect the scenario for an actual system that records it. Otherwise that job falls to you. Our recommendation gives more weight to that distinction than to how eloquently the narrator describes a consequence."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude | New player guide",
+          "url": "https://help.aidungeon.com/new-player-guide"
+        },
+        {
+          "label": "Latitude | How the context is built",
+          "url": "https://help.aidungeon.com/faq/what-goes-into-the-context-sent-to-the-ai"
+        },
+        {
+          "label": "Latitude | Plot components",
+          "url": "https://help.aidungeon.com/faq/plot-components"
+        },
+        {
+          "label": "DreamGen | AI Dungeon play report",
+          "url": "https://dreamgen.com/blog/articles/ai-dungeon-review"
+        },
+        {
+          "label": "Old Greg’s Tavern | AI Dungeon play test",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/ai-dungeon"
+        },
+        {
+          "label": "Gameindustry.com | AI Dungeon review",
+          "url": "https://www.gameindustry.com/reviews/game-review/improvements-to-ai-dungeon-help-it-master-the-art-of-storytelling/"
+        },
+        {
+          "label": "Arcanum RPGs | AI Dungeon play report",
+          "url": "https://arcanumrpgs.com/blog/ai-dungeon-review/"
+        }
+      ]
+    },
+    {
+      "slug": "friends-and-fables-review",
+      "title": "Friends & Fables review: When the map gets a vote",
+      "category": "Review",
+      "summary": "Franz can put a book in your inventory and move a party across town. A dead monster in one published playthrough also kept demanding another turn.",
+      "date": "2026-12-01",
+      "games": [
+        "friends-and-fables"
+      ],
+      "sections": [
+        {
+          "heading": "A librarian with something to lend",
+          "paragraphs": [
+            "In DreamGen’s two-player fantasy campaign, a character went to the university library to research a thesis. Franz found a librarian in the world’s lore. A recommended book became an item in the student’s inventory. For a tabletop player, that is a small but important pleasure. The book can still be there when the conversation ends.",
+            "Friends & Fables gives the game master a party, maps, stats and objects to work with. It also lets a group bring in an existing world. In that library visit the world author had done some of the work before anyone sat down to play. The quality of the campaign you pick belongs in any judgment of Franz."
+          ]
+        },
+        {
+          "heading": "A rules engine you can interrupt",
+          "paragraphs": [
+            "Combat V4 gives Franz tools to roll, update an encounter and change character data. The developer’s notes describe thrown weapons leaving inventory and ongoing spell effects appearing in encounter notes. At its best, the result is a fight a party can read together. You can look at the map, check the remaining resources and discuss the next move.",
+            "The play reports disagree about how smoothly this goes. DreamGen’s fantasy group got a timely heal from an allied character. Its second group killed an enemy whose turn the game kept trying to resolve. Dungeons Deep separately reported an ability check using the wrong die. Both sites make rival products. The examples describe particular sessions, and neither establishes a failure rate. They do establish a practical reason to watch the numbers on screen."
+          ]
+        },
+        {
+          "heading": "The price of a group seat",
+          "paragraphs": [
+            "The host’s plan determines party capacity. The current comparison starts at three-player campaigns on Free and reaches six on Legend. Paid plans distinguish unlimited standard turns from bonus credits. Pick a plan by the number of people who will actually show up and the narration options you intend to use.",
+            "For a group that enjoys maps and can spend five minutes straightening out a confused encounter, Friends & Fables offers a shared table with an unusually visible set of moving parts. A reader looking for the next paragraph on a phone has little reason to pay that setup cost. Start with a premade character and see whether the first encounter gets everyone talking tactics."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Friends & Fables | Combat V4",
+          "url": "https://fables.gg/patch-notes/combat-v4"
+        },
+        {
+          "label": "Friends & Fables | Franz 2.0 and working context",
+          "url": "https://fables.gg/patch-notes/franz-20-working-context-lore-improved-planning-and-more"
+        },
+        {
+          "label": "Friends & Fables | Current plans",
+          "url": "https://fables.gg/pricing"
+        },
+        {
+          "label": "DreamGen | Friends & Fables play report",
+          "url": "https://dreamgen.com/blog/articles/friends-and-fables-review"
+        },
+        {
+          "label": "Dungeons Deep | Friends & Fables play report",
+          "url": "https://dungeonsdeep.ai/blog/friends-and-fables-review-2026"
+        },
+        {
+          "label": "Arcanum RPGs | Friends & Fables review",
+          "url": "https://arcanumrpgs.com/clients/friends-and-fables/"
+        }
+      ]
+    },
+    {
+      "slug": "novelai-review",
+      "title": "NovelAI review: The adventure is yours to edit",
+      "category": "Review",
+      "summary": "An unusually inspectable solo writing tool, especially when you care as much about the voice of a scene as its outcome.",
+      "date": "2026-12-01",
+      "games": [
+        "novelai"
+      ],
+      "sections": [
+        {
+          "heading": "A nightclub with the right owner",
+          "paragraphs": [
+            "DreamGen’s review describes planting a nightclub owner’s identity in a Lorebook, then following a detective to the club. The owner appeared with the expected identity. It is a useful result because the reviewers explain how they prepared for it. They named the place, wrote the entry and gave the story a reason to return. You can reproduce the setup in a completely different genre.",
+            "That is how to approach NovelAI. Give a protagonist something to do and a place worth revisiting. The Text Adventure interface takes actions and dialogue. The editor lets you reach back into an unsatisfying paragraph and fix the sentence that caused the problem. A novelist and a solo roleplayer may use the same controls for quite different reasons."
+          ]
+        },
+        {
+          "heading": "What the manuscript remembers",
+          "paragraphs": [
+            "Lorebook entries have activation keys. Memory can keep a compact premise in view. The Context Viewer shows what went into a generation, including why a particular entry was included or excluded. For someone writing the third appearance of a minor character, that last feature can be worth more than a longer first draft. You can find out whether the model received the right fact before rewriting the scene.",
+            "Keeping those notes is real labor. Put a character’s former and current jobs on the same entry without explaining the change and a fluent model can still produce a muddle. The platform will also let you type a successful escape straight into the manuscript. A reader who wants to be bound by the outcome needs to decide who settles the contested roll."
+          ]
+        },
+        {
+          "heading": "A story you can take with you",
+          "paragraphs": [
+            "Strokes, a competing writing app, researched NovelAI’s exports and made a useful distinction. A plain-text file is easy to revise in another editor. Native story files carry working history. The official editor guide confirms that retries and undone branches travel with a native file. Choose the export for the person who will open it.",
+            "Our pick is the solo author who likes to make a bold move in character and then revise a line of dialogue until it sounds right. If editing interrupts your sense of being inside the game, a system with a separate referee and a character sheet is a better home for that campaign."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "NovelAI | Text Adventure documentation",
+          "url": "https://docs.novelai.net/en/text/textadventure/"
+        },
+        {
+          "label": "NovelAI | Lorebook documentation",
+          "url": "https://docs.novelai.net/en/text/lorebook/"
+        },
+        {
+          "label": "NovelAI | Context viewer and advanced settings",
+          "url": "https://docs.novelai.net/en/text/editor/advancedsettings/"
+        },
+        {
+          "label": "NovelAI | Story settings",
+          "url": "https://docs.novelai.net/en/text/editor/storysettings/"
+        },
+        {
+          "label": "DreamGen | NovelAI play report",
+          "url": "https://dreamgen.com/blog/articles/novelai-review"
+        },
+        {
+          "label": "Strokes | NovelAI review for novelists",
+          "url": "https://strokes.ink/lab/novelai-review"
+        },
+        {
+          "label": "Arcanum RPGs | NovelAI review",
+          "url": "https://arcanumrpgs.com/blog/novelai-review/"
+        },
+        {
+          "label": "NovelAI | Models and input handling",
+          "url": "https://docs.novelai.net/en/text/models/"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-door-review",
+      "title": "Hidden Door review: A second life for familiar worlds",
+      "category": "Review",
+      "summary": "Hidden Door has changed since its early Oz adventures. Its best argument is still the friction between what a reader wants and what a fictional world will allow.",
+      "date": "2026-12-01",
+      "games": [
+        "hidden-door"
+      ],
+      "sections": [
+        {
+          "heading": "The world gets a say",
+          "paragraphs": [
+            "At Hidden Door’s 2025 early-access launch, The Verge tried bringing a conveniently unbeatable weapon into a vampire story. The game steered the player toward gathering information. In a separate Wizard of Oz playthrough, Ian Bicking found that several options for dealing with the Scarecrow pointed toward much the same relationship. These are two sides of an authorial decision. A world can push back when a player tries to flatten it. It can also refuse an interesting disagreement.",
+            "Those launch accounts are valuable records of how it felt to play, but a poor shortcut to the current edition. Hidden Door changed the engine in October 2026. The studio describes a narrator that consults world facts, earlier events and written instructions for handling particular kinds of scenes. In a November revisit, Arcanum reported more latitude for character choices. No launch-day failure on its own tells us how frequently that failure happens today."
+          ]
+        },
+        {
+          "heading": "Start with a setting you would miss",
+          "paragraphs": [
+            "The catalog has a reason to exist beyond a list of genre names. Its worlds include public-domain fiction such as Dracula and collaborations such as The Crow. You can make a new character, enter a scene with people who already belong there, and take a private conversation aside. The tension comes from a newcomer asking something awkward of an established cast.",
+            "For a first run, pick someone with a job in that world and one reason to risk losing it. A household secretary who intercepts an invitation gets choices a visiting adventurer will never see. That is a suggested premise, and the particular result is up to the story."
+          ]
+        },
+        {
+          "heading": "The practical decision",
+          "paragraphs": [
+            "Hidden Door’s current pricing page lists unlimited play across the catalog for free. Building and sharing worlds belongs to the Creator offering. Try the role you most want to play before paying to make a setting of your own.",
+            "We would choose Hidden Door for a reader who wants recognizable characters to be caught off balance. A group that expects to settle every disagreement by initiative and distance will be happier with a tabletop system. What Hidden Door owes the player is a revealing consequence in the next scene. That is the standard by which to judge the next chapter."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Verge | Early-access play report",
+          "url": "https://www.theverge.com/games/757816/hidden-door-early-access-ai-story"
+        },
+        {
+          "label": "Ian Bicking | Hidden Door design review",
+          "url": "https://ianbicking.org/blog/2025/08/hidden-door-design-review-llm-driven-game.html"
+        },
+        {
+          "label": "Hidden Door | Inside the revised story engine",
+          "url": "https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model"
+        },
+        {
+          "label": "Arcanum RPGs | Hidden Door review",
+          "url": "https://arcanumrpgs.com/clients/hidden-door/"
+        },
+        {
+          "label": "Hidden Door | Playing and creating",
+          "url": "https://www.hiddendoor.co/pricing"
+        },
+        {
+          "label": "Hidden Door | Atlas worldbuilding guide",
+          "url": "https://www.hiddendoor.co/blog/atlas-worldbuilding-interactive-world-builder-storytelling-rpg"
+        },
+        {
+          "label": "Hidden Door | Early access announcement",
+          "url": "https://www.hiddendoor.co/blog/early-access"
+        }
+      ]
+    },
+    {
+      "slug": "ai-dungeon-story-cards",
+      "title": "How to write an AI Dungeon Story Card that actually fires",
+      "category": "Guide",
+      "summary": "Put a lighthouse keeper on the page, give the card a reliable trigger, and find out why a remembered name can still produce the wrong person.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-dungeon"
+      ],
+      "sections": [
+        {
+          "heading": "Give the entry one job",
+          "paragraphs": [
+            "Imagine a campaign set in a port. Vale Neris keeps the west lighthouse and goes ashore only on Sundays. Those two facts matter if the player needs to borrow a boat on Tuesday. Write them in the Entry field, including the keeper’s name. The card’s display name helps you find it in the editor. Latitude says the Entry is what the narrator receives. Keep design notes and your list of possible future twists elsewhere.",
+            "Give the card a distinctive trigger such as Vale Neris. Add the nickname Keeper Vale if characters use it regularly. A trigger as ordinary as light will catch words and scenes you never meant to connect to the keeper. The documentation also warns that spaces matter when entering comma-separated triggers."
+          ]
+        },
+        {
+          "heading": "Test the moment it switches on",
+          "paragraphs": [
+            "Have the player mention Vale Neris while approaching the lighthouse. Inspect the game’s context for the next response. If the narrator first invents the name partway through its own reply, it cannot use newly triggered card text to revise the sentence it has already written. Check the subsequent output.",
+            "A useful control is to try the same short scene without either name. If the card appears there, scrutinize the less distinctive trigger. If the card appears in the right place but the keeper behaves oddly, read the entry aloud. Does it say who stays at the lighthouse and on what day they leave?"
+          ]
+        },
+        {
+          "heading": "Keep the exception after it matters",
+          "paragraphs": [
+            "Suppose the character persuades Vale to go ashore early. Update the entry if their routine has changed for good. A temporary trip belongs in recent events or Plot Essentials if it matters throughout this chapter. The permanent card can go back to describing the routine once the exception has passed.",
+            "Long entries compete for space. Before paying for a different model to cure a continuity error, check whether this particular card arrived at all. That one observation separates a trigger problem from a narrator that received the facts and still produced a poor sentence."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude | Story Cards",
+          "url": "https://help.aidungeon.com/faq/story-cards"
+        },
+        {
+          "label": "Latitude | How the context is built",
+          "url": "https://help.aidungeon.com/faq/what-goes-into-the-context-sent-to-the-ai"
+        },
+        {
+          "label": "Latitude | Plot components",
+          "url": "https://help.aidungeon.com/faq/plot-components"
+        }
+      ]
+    },
+    {
+      "slug": "ai-dungeon-do-say-story",
+      "title": "Do, Say or Story? Picking the right input in AI Dungeon",
+      "category": "Guide",
+      "summary": "The same locked station can become a puzzle, a conversation, or a scene change. The input button tells AI Dungeon whose decision it is.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-dungeon"
+      ],
+      "sections": [
+        {
+          "heading": "Start with what your character can attempt",
+          "paragraphs": [
+            "Your train has left and the station office is locked. In Do, type “slide the timetable under the door to feel for the key.” You have declared an attempt. The narrator still has room to produce a key, a splinter, or the furious stationmaster. Latitude’s guide explains that Do normally frames the text as an action in second person. Starting with an ordinary verb usually gives it less work to do.",
+            "In Say, ask the porter “Did the last train take any freight?” Dialogue gives another character a reason to answer. Adding a stage direction to the same line can leave the direction inside your character’s spoken words. Use a separate action when the distinction matters."
+          ]
+        },
+        {
+          "heading": "Use Story when the table needs an author",
+          "paragraphs": [
+            "Suppose everyone has spent three paragraphs fumbling with the lock and the interesting part happens the next day. Write a transition in Story. “At first light the office stood open. Someone had left wet tickets on the floor.” The new detail belongs to the setting and the narrator can pick it up. It is also an editorial decision about what happened overnight.",
+            "Old Greg’s Tavern found a different response to its scripted player tests when it changed the input mode. The comparison is a reminder to look at the selected button before concluding that a narrator ignores directions. A declarative sentence entered as story text gives the game a very different starting point."
+          ]
+        },
+        {
+          "heading": "Undo the smallest thing",
+          "paragraphs": [
+            "If the game misreads one word, correct the word in the passage where the confusion began. If you like the attempt but dislike the result, try another continuation. If the next problem is more interesting than the current one, move the clock forward with Story. These are three different reasons to intervene.",
+            "For a new campaign, play an entire exchange with the porter before adjusting the wider settings. You will know more about the experience you want after one awkward conversation than after reading a list of model names."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude | New player guide",
+          "url": "https://help.aidungeon.com/new-player-guide"
+        },
+        {
+          "label": "Old Greg’s Tavern | AI Dungeon play test",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/ai-dungeon"
+        },
+        {
+          "label": "DreamGen | AI Dungeon play report",
+          "url": "https://dreamgen.com/blog/articles/ai-dungeon-review"
+        }
+      ]
+    },
+    {
+      "slug": "friends-and-fables-session-zero",
+      "title": "A practical session zero for Friends & Fables",
+      "category": "Guide",
+      "summary": "A host, two premade characters and one small objective are enough to learn whether Franz suits your group.",
+      "date": "2026-12-01",
+      "games": [
+        "friends-and-fables"
+      ],
+      "sections": [
+        {
+          "heading": "Spend your first evening playing",
+          "paragraphs": [
+            "For a first outing, select a world whose basic premise everybody can explain. Give the party a destination and agree on an ending for the evening. Delivering a letter to a monastery before the gates close is better sized for a first session than overthrowing its entire order. Each player needs one reason to go and one opinion about the recipient.",
+            "DreamGen’s two testers each spent two hours making original characters for one campaign. Their second scenario used premade characters. A default sheet lets you try movement, conversation and a check together before anyone devotes an evening to choosing spells."
+          ]
+        },
+        {
+          "heading": "Let the host count the seats",
+          "paragraphs": [
+            "The pricing page describes the host’s party capacity by tier. It lists three-player campaigns on Free and four, five and six on successive paid plans. The same page counts a turn when Franz replies. The number of messages players type is a different number. If everyone tells Franz about an action separately, a scene can require more replies than the group expected.",
+            "Have one player check the map, another read the sheet when a resource changes, and decide who calls for the next response. Those are convenient jobs for ten minutes. They do not have to become permanent roles."
+          ]
+        },
+        {
+          "heading": "Agree on how to correct the referee",
+          "paragraphs": [
+            "Before the first encounter, settle what the group will do if the sheet and the narration disagree. A simple practice is to pause, read the last agreed outcome, and let one person ask Franz for a single correction. Messages beginning with “OOC:” invoke the documented out-of-character mode. Inspect the resulting state before the next player moves.",
+            "End the evening by writing down one unresolved decision, one resource the party spent and one character worth seeing again. At the next session check whether all three are represented. The answer gives the group something concrete to discuss before buying more seats."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Friends & Fables | Current plans",
+          "url": "https://fables.gg/pricing"
+        },
+        {
+          "label": "DreamGen | Friends & Fables play report",
+          "url": "https://dreamgen.com/blog/articles/friends-and-fables-review"
+        },
+        {
+          "label": "Friends & Fables | Out-of-character controls",
+          "url": "https://fables.gg/patch-notes/narration-112-ooc-mode"
+        },
+        {
+          "label": "Friends & Fables | Franz 2.0 and working context",
+          "url": "https://fables.gg/patch-notes/franz-20-working-context-lore-improved-planning-and-more"
+        },
+        {
+          "label": "Friends & Fables | Combat V4",
+          "url": "https://fables.gg/patch-notes/combat-v4"
+        }
+      ]
+    },
+    {
+      "slug": "friends-and-fables-encounter-repair",
+      "title": "What to check when a Friends & Fables fight goes wrong",
+      "category": "Guide",
+      "summary": "Before replaying a whole encounter, separate three records: the prose, the combat panel and the notes Franz uses for effects.",
+      "date": "2026-12-01",
+      "games": [
+        "friends-and-fables"
+      ],
+      "sections": [
+        {
+          "heading": "Identify the last agreed turn",
+          "paragraphs": [
+            "A fallen creature gets another action. A player sees a dagger in hand after throwing it across the room. Pause at the first discrepancy and write down who acted, what the roll resolved and which fact is wrong. If you correct the narration without looking at the encounter, the next turn may simply read the old state again.",
+            "This is a real class of failure. DreamGen reports killing an enemy in a surprise round and then being asked to keep rolling against it. Dungeons Deep describes a different problem, an inappropriate die for a check. Those incidents call for different fixes: one changes who belongs in the fight, the other changes how an action is resolved."
+          ]
+        },
+        {
+          "heading": "Ask for one change",
+          "paragraphs": [
+            "Combat V4 gives Franz tools to add or remove a combatant, update positions and alter turn order. Check the panel first. If a defeated enemy remains in the list, use an out-of-character message naming the enemy and the one correction. For example, “OOC: The bell warden was defeated last turn. Remove the bell warden from this encounter.” The name and the requested change are enough.",
+            "Read the panel again after the reply. A line of prose that acknowledges the mistake does not show that the creature has disappeared from initiative. Keep the rest of the party still until the correction shows up."
+          ]
+        },
+        {
+          "heading": "Check any effect that outlives the turn",
+          "paragraphs": [
+            "The V4 notes describe editable encounter notes with conditions and durations. For a lingering spell, compare its holder, target and expiry with the last agreed turn. For a thrown item, check inventory. For a movement dispute, examine where the tokens sit on the map. A single repair may settle the issue without reviving the whole battle.",
+            "If the same error returns twice, record the discrepancy and choose a table ruling so the session can continue. Agreeing who escaped and who spent a spell slot is often enough to play the next scene."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Friends & Fables | Combat V4",
+          "url": "https://fables.gg/patch-notes/combat-v4"
+        },
+        {
+          "label": "Friends & Fables | Out-of-character controls",
+          "url": "https://fables.gg/patch-notes/narration-112-ooc-mode"
+        },
+        {
+          "label": "Friends & Fables | Franz 2.0 and working context",
+          "url": "https://fables.gg/patch-notes/franz-20-working-context-lore-improved-planning-and-more"
+        },
+        {
+          "label": "DreamGen | Friends & Fables play report",
+          "url": "https://dreamgen.com/blog/articles/friends-and-fables-review"
+        },
+        {
+          "label": "Dungeons Deep | Friends & Fables play report",
+          "url": "https://dungeonsdeep.ai/blog/friends-and-fables-review-2026"
+        }
+      ]
+    },
+    {
+      "slug": "novelai-lorebook-first-entry",
+      "title": "Build a NovelAI Lorebook entry you can verify",
+      "category": "Guide",
+      "summary": "A short entry for a ferry, two natural keys and a glance at the Context Viewer can spare you a long rewrite.",
+      "date": "2026-12-01",
+      "games": [
+        "novelai"
+      ],
+      "sections": [
+        {
+          "heading": "Put the name in the body",
+          "paragraphs": [
+            "Try a small setting. The Reed Ferry only runs at low tide, and Mara, its pilot, refuses coins minted upriver. In the Lorebook, title the entry Reed Ferry and repeat the name in the entry text. NovelAI’s editor uses the title for your convenience. The text is the part the model needs in order to connect a proper name to its facts.",
+            "Choose keys you will use in the manuscript: Reed Ferry and Mara the pilot, for example. Make each phrase sound natural in a sentence. A key as broad as water can activate your ferry during a bath scene two towns away. A key that only appears in your outline may never activate at all."
+          ]
+        },
+        {
+          "heading": "Find out whether the fact arrived",
+          "paragraphs": [
+            "In the story, have a passenger ask about the Reed Ferry. Open the Context Viewer, enable the option to see non-activated entries if necessary, and look for the entry. The viewer reports why an entry was included or excluded. Check that the fact about the tide survived any trimming.",
+            "If the entry is missing, verify that it is enabled, that the key appears in the search range, and that enough space was available. If the entry appears and the ferry still leaves at high tide, the problem lies elsewhere. Inspect recent prose for a contrary instruction or correct the passage. Growing the entry to a full page generally gives the model more opportunities to pick the wrong detail."
+          ]
+        },
+        {
+          "heading": "Let the world change",
+          "paragraphs": [
+            "When Mara sells the boat, revise the old entry. Put the new pilot’s name in the text and reconsider which keys should still find it. A story about Mara’s retirement might deserve its own entry. Both can be true without every mention of her name loading the entire harbor.",
+            "Reserve Always On for facts the whole story genuinely needs. A short active premise leaves room for the market, the passenger and the weather to matter when the scene calls for them."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "NovelAI | Lorebook documentation",
+          "url": "https://docs.novelai.net/en/text/lorebook/"
+        },
+        {
+          "label": "NovelAI | Context viewer and advanced settings",
+          "url": "https://docs.novelai.net/en/text/editor/advancedsettings/"
+        },
+        {
+          "label": "NovelAI | Story settings",
+          "url": "https://docs.novelai.net/en/text/editor/storysettings/"
+        },
+        {
+          "label": "DreamGen | NovelAI play report",
+          "url": "https://dreamgen.com/blog/articles/novelai-review"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-door-modifier-cards",
+      "title": "A first experiment with Hidden Door’s modifier cards",
+      "category": "Guide",
+      "summary": "Change one convention in a familiar world, then see who gains power in the next scene.",
+      "date": "2026-12-01",
+      "games": [
+        "hidden-door"
+      ],
+      "sections": [
+        {
+          "heading": "Start with a question about the cast",
+          "paragraphs": [
+            "Suppose the story opens at a dinner where one guest needs the host’s approval. Decide what would count as an interesting outcome: a promotion, a broken engagement, a temporary alliance. Hidden Door’s modifier cards let you change the kind of story those people inhabit. A single change is easier to read than a pile of simultaneous surprises.",
+            "The studio’s starter-deck guide lists, among others, Back to School, Modern Day and Rivals to Lovers. Moving the dinner to a school changes who can issue an invitation and what a snub might cost. Giving two rival guests a romantic attachment changes the thing they stand to lose. Both are more interesting than simply asking whether the generated costumes look different."
+          ]
+        },
+        {
+          "heading": "What the Dracula setup showed",
+          "paragraphs": [
+            "On December 1, our researcher opened the public Dracula page while signed out, chose Add modifier card and selected Saturday Morning Cartoons. The page showed the selected card, switched into a remix, and offered Create This Remix. The card described cartoon physics and ghosts in masks. That check covered the setup screen. How Dracula would behave in the resulting scene remains an open question."
+          ]
+        },
+        {
+          "heading": "Give the player a choice with a cost",
+          "paragraphs": [
+            "Use a character who owes someone in the room a favor. If invited to sit beside the guest of honor, will your character pass the invitation to the rival who needs it more? Pick a recognizable character from the world and watch how they respond. Does the cost of the decision fit the modifier you chose?",
+            "Write down one detail from the resulting scene. At the next encounter, ask the person you disappointed for some small favor. The reaction is a better measure of how the remix is going than the number of references to the new genre."
+          ]
+        },
+        {
+          "heading": "Know when to create a world",
+          "paragraphs": [
+            "If the change you want fits on a card, keep exploring the existing cast. If your idea needs a new city, invented institutions and rules about who can cross its borders, investigate the worldbuilder and its publishing terms. Hidden Door’s price page distinguishes playing in the catalog from making and sharing worlds.",
+            "There is no prize for building first. The most useful outcome of a borrowed dinner table may be learning exactly what you want to put on your own."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hidden Door | Starter deck guide",
+          "url": "https://www.hiddendoor.co/blog/modifier-cards-starter-deck-explainer"
+        },
+        {
+          "label": "Hidden Door | Early access announcement",
+          "url": "https://www.hiddendoor.co/blog/early-access"
+        },
+        {
+          "label": "Hidden Door | Inside the revised story engine",
+          "url": "https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model"
+        },
+        {
+          "label": "Hidden Door | Playing and creating",
+          "url": "https://www.hiddendoor.co/pricing"
+        },
+        {
+          "label": "Hidden Door | Dracula world and remix controls",
+          "url": "https://www.hiddendoor.co/world/dracula"
+        }
+      ]
+    },
+    {
+      "slug": "ai-dungeon-vs-friends-and-fables",
+      "title": "AI Dungeon vs Friends & Fables: Who settles the argument?",
+      "category": "Comparison",
+      "summary": "One lets you write your way out of a scene. The other gives the party a map and the referee a set of tools. Choose by what you want to contest.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-dungeon",
+        "friends-and-fables"
+      ],
+      "sections": [
+        {
+          "heading": "Imagine the same flooded bridge",
+          "paragraphs": [
+            "The party has a rope, one spell slot and a disagreement about who should cross first. AI Dungeon takes whatever the players put into words. A narrator might turn the rope into a rescue, a bargaining chip or the beginning of an entirely different adventure. If someone wants the bridge to collapse at the right dramatic moment, Story mode gives them the means to do it.",
+            "In Friends & Fables, the bridge can be a location, characters can occupy positions, and casting a spell can spend a recorded resource. Your party has a concrete question to argue over: where does everyone stand if the spell fails? If a token or resource ends up wrong, the group can inspect it together."
+          ]
+        },
+        {
+          "heading": "The bill for changing your mind",
+          "paragraphs": [
+            "AI Dungeon’s Story Cards and Plot Essentials are useful when the campaign keeps returning to a place. They give a homemade setting continuity with relatively little ceremony. They do not automatically settle whether a character can climb a wall under pressure, although a scenario author can add scripted rules.",
+            "Franz has encounter tools for the harder version of the question. They come with administration. In DreamGen’s report one combat went well while another stalled on an enemy’s status. Decide ahead of time whether your group enjoys settling a small ruling or would rather write around the whole encounter. Friends & Fables also ties party capacity to the host’s plan, which matters if a fifth friend unexpectedly joins."
+          ]
+        },
+        {
+          "heading": "Our choice by table",
+          "paragraphs": [
+            "For two friends swapping lines of a pirate serial between other commitments, we would start with AI Dungeon. The story is the record they care about. For a party debating whether the paladin should spend the last heal before crossing, we would choose Friends & Fables. The shared record makes the debate worth having.",
+            "For a new group, run only the approach to the bridge. If people reach for the map, that tells you something. If they keep inventing people arriving from the other bank, that tells you something too."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude | New player guide",
+          "url": "https://help.aidungeon.com/new-player-guide"
+        },
+        {
+          "label": "Latitude | Story Cards",
+          "url": "https://help.aidungeon.com/faq/story-cards"
+        },
+        {
+          "label": "Friends & Fables | Combat V4",
+          "url": "https://fables.gg/patch-notes/combat-v4"
+        },
+        {
+          "label": "Friends & Fables | Franz 2.0 and working context",
+          "url": "https://fables.gg/patch-notes/franz-20-working-context-lore-improved-planning-and-more"
+        },
+        {
+          "label": "Friends & Fables | Current plans",
+          "url": "https://fables.gg/pricing"
+        },
+        {
+          "label": "Old Greg’s Tavern | AI Dungeon play test",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/ai-dungeon"
+        },
+        {
+          "label": "DreamGen | Friends & Fables play report",
+          "url": "https://dreamgen.com/blog/articles/friends-and-fables-review"
+        }
+      ]
+    },
+    {
+      "slug": "ai-dungeon-vs-novelai",
+      "title": "AI Dungeon vs NovelAI: Whose turn is it to write?",
+      "category": "Comparison",
+      "summary": "Two text adventures can handle the same missing-person case. The real difference appears when you want to change a paragraph and carry the setting into another story.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-dungeon",
+        "novelai"
+      ],
+      "sections": [
+        {
+          "heading": "Start the clock at the last train",
+          "paragraphs": [
+            "A detective has thirty seconds to question a witness before the doors close. In AI Dungeon, try Say for the question, then let the narrator supply the answer and the next complication. Its action controls make it easy to stay inside the role and move to another location. A player who wants to invent the witness’s answer can also switch to Story.",
+            "NovelAI can play the interrogation through Do and Say too. Its natural unit of work is the passage. You can decide the first response sounds too modern, change the sentence, and let the next generation pick up the revised voice. If the origin of the witness’s alibi matters three chapters later, its editor gives you a way to inspect which Lorebook entry the model actually received."
+          ]
+        },
+        {
+          "heading": "How much setting will you bring?",
+          "paragraphs": [
+            "An AI Dungeon Story Card can associate a station name with a layout or a recurring employee. Plot Essentials can carry the pressing facts of the case. In NovelAI, a keyed entry and the Memory field can cover similar ground. The names of those features alone are poor reasons to choose.",
+            "Consider the end product. A reader who wants a complete short story can export a plain-text manuscript from NovelAI, or take an editable native copy with the branches. Someone who wants to keep playing other people’s scenarios has good reason to begin in AI Dungeon’s adventure browser. Both approaches can produce a memorable interrogation. They ask for different kinds of work afterward."
+          ]
+        },
+        {
+          "heading": "A ten-minute audition",
+          "paragraphs": [
+            "Write a two-paragraph station scene and give it to each game. Try a question, a physical action and a correction to something the narrator got wrong. Then leave the station. Note where you spent your ten minutes: choosing a move, revising a sentence, or finding the right setting.",
+            "Pick the place where you enjoyed doing that work. A model being eloquent for one turn is a weaker predictor of your next month with the product than how it feels to fix a bad one."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude | New player guide",
+          "url": "https://help.aidungeon.com/new-player-guide"
+        },
+        {
+          "label": "Latitude | Story Cards",
+          "url": "https://help.aidungeon.com/faq/story-cards"
+        },
+        {
+          "label": "Latitude | How the context is built",
+          "url": "https://help.aidungeon.com/faq/what-goes-into-the-context-sent-to-the-ai"
+        },
+        {
+          "label": "NovelAI | Text Adventure documentation",
+          "url": "https://docs.novelai.net/en/text/textadventure/"
+        },
+        {
+          "label": "NovelAI | Lorebook documentation",
+          "url": "https://docs.novelai.net/en/text/lorebook/"
+        },
+        {
+          "label": "NovelAI | Context viewer and advanced settings",
+          "url": "https://docs.novelai.net/en/text/editor/advancedsettings/"
+        },
+        {
+          "label": "NovelAI | Story settings",
+          "url": "https://docs.novelai.net/en/text/editor/storysettings/"
+        },
+        {
+          "label": "DreamGen | NovelAI play report",
+          "url": "https://dreamgen.com/blog/articles/novelai-review"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-door-vs-ai-dungeon",
+      "title": "Hidden Door vs AI Dungeon: A world to enter or a world to invent?",
+      "category": "Comparison",
+      "summary": "Compare the two by bringing the same unwelcome guest to dinner. The host’s reaction reveals more than a list of supported genres.",
+      "date": "2026-12-01",
+      "games": [
+        "hidden-door",
+        "ai-dungeon"
+      ],
+      "sections": [
+        {
+          "heading": "Try an unwelcome guest",
+          "paragraphs": [
+            "Imagine a family dinner at which an estranged cousin announces the house has been sold. Hidden Door can give that dinner a cast and a social order drawn from a world you selected. A modifier can change the convention the scene follows. If what you love is watching one particular fictional character respond to bad news, those prior relationships give the surprise its weight.",
+            "AI Dungeon can begin at the dining table with no prior world at all. You can establish that the house is a spaceship halfway through dinner, or leave to follow the courier who brought the deed. A Story Card can establish who owns the house when you want continuity. The temptation to rewrite the deed belongs to the player."
+          ]
+        },
+        {
+          "heading": "How each game pushes back",
+          "paragraphs": [
+            "In a 2025 launch test, The Verge found Hidden Door willing to redirect actions that threatened the logic of its story. Its underlying technology has since changed. Arcanum’s subsequent revisit found more room to steer, while the studio still describes a system that prepares narrative arcs. Take the launch report as an explanation of the design problem, not a forecast of every turn.",
+            "Old Greg’s Tavern demonstrated AI Dungeon’s willingness to follow a career change mid-adventure. The same test found that inventory could contradict an earlier reply. It is easier to abandon dinner when the narrator accepts almost any departure. You may also have to remind it who owned the house."
+          ]
+        },
+        {
+          "heading": "What we would pick",
+          "paragraphs": [
+            "For a book club looking for an extra chapter in a favorite setting, try Hidden Door. Catalog play is currently free and there is no need to build a world first. For collaborators who delight in starting a western and ending up in orbit, AI Dungeon gets them away from the table faster.",
+            "If the cousin’s motives matter more than the house itself, use that as the final test. Come back after several scenes and ask for a favor. The response you most want to answer is the game worth returning to."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hidden Door | Starter deck guide",
+          "url": "https://www.hiddendoor.co/blog/modifier-cards-starter-deck-explainer"
+        },
+        {
+          "label": "Hidden Door | Atlas worldbuilding guide",
+          "url": "https://www.hiddendoor.co/blog/atlas-worldbuilding-interactive-world-builder-storytelling-rpg"
+        },
+        {
+          "label": "Hidden Door | Inside the revised story engine",
+          "url": "https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model"
+        },
+        {
+          "label": "Hidden Door | Playing and creating",
+          "url": "https://www.hiddendoor.co/pricing"
+        },
+        {
+          "label": "Latitude | New player guide",
+          "url": "https://help.aidungeon.com/new-player-guide"
+        },
+        {
+          "label": "Latitude | Plot components",
+          "url": "https://help.aidungeon.com/faq/plot-components"
+        },
+        {
+          "label": "The Verge | Early-access play report",
+          "url": "https://www.theverge.com/games/757816/hidden-door-early-access-ai-story"
+        },
+        {
+          "label": "Arcanum RPGs | Hidden Door review",
+          "url": "https://arcanumrpgs.com/clients/hidden-door/"
+        },
+        {
+          "label": "Old Greg’s Tavern | AI Dungeon play test",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/ai-dungeon"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-door-early-access-to-atlas",
+      "title": "How Hidden Door went from borrowed worlds to a worldbuilder",
+      "category": "News",
+      "summary": "From its August 2025 early access to Atlas and a revised narrator in 2026, the studio changed who gets to decide what belongs in a world.",
+      "date": "2026-12-01",
+      "games": [
+        "hidden-door"
+      ],
+      "sections": [
+        {
+          "heading": "August 2025: a reader steps into the cast",
+          "paragraphs": [
+            "Hidden Door opened browser early access on August 13, 2025. Familiar worlds gave the launch a pitch you could explain in one sentence: put yourself inside a story you already knew. The studio paired public-domain works, including Pride and Prejudice and The Wizard of Oz, with partnerships such as The Crow. Publishers Weekly reported that rights arrangements for works under copyright included revenue sharing.",
+            "Early accounts were interested in what the game would refuse. The Verge found it could redirect an action that would make the rest of the story pointless. It could also feel like an author insisting that the player return to the intended scene. The difference between those experiences became a design question for the next year."
+          ]
+        },
+        {
+          "heading": "May 2026: readers bring the setting",
+          "paragraphs": [
+            "Atlas arrived on May 21. Hidden Door said authors could begin from a prompt or paste their own world notes and specify details such as character archetypes, story hooks and the rules of magic. A fan who once arrived in a publisher’s world could now decide what another player would find in theirs.",
+            "The launch announcement described membership options that have since changed. Today the platform lists free play across its catalog and a separate offering for creators. That current distinction is a better guide to what you can try than any price quoted in the early-access coverage."
+          ]
+        },
+        {
+          "heading": "October 2026: a different way to run a scene",
+          "paragraphs": [
+            "On October 2, the studio described updating the system that handles each turn. The revised narrator can consult history and world facts, plan and use written guidance for particular dramatic situations. Arcanum’s November revisit reported more control over choices. The two sources establish different things: an engineering change the studio announced and the experience one reviewer reported afterward.",
+            "For a reader returning for the first time since launch, the consequential change may be as simple as the first question. You can still ask what you would do in someone else’s story. You can now also ask what you want other people to do in yours."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hidden Door | Early access announcement",
+          "url": "https://www.hiddendoor.co/blog/early-access"
+        },
+        {
+          "label": "Publishers Weekly | Literary roleplaying launch",
+          "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/licensing/article/98406-hidden-door-rolls-out-literary-roleplaying-platform.html"
+        },
+        {
+          "label": "The Verge | Early-access play report",
+          "url": "https://www.theverge.com/games/757816/hidden-door-early-access-ai-story"
+        },
+        {
+          "label": "Hidden Door | Atlas worldbuilding guide",
+          "url": "https://www.hiddendoor.co/blog/atlas-worldbuilding-interactive-world-builder-storytelling-rpg"
+        },
+        {
+          "label": "Hidden Door | Inside the revised story engine",
+          "url": "https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model"
+        },
+        {
+          "label": "Arcanum RPGs | Hidden Door review",
+          "url": "https://arcanumrpgs.com/clients/hidden-door/"
+        },
+        {
+          "label": "Hidden Door | Playing and creating",
+          "url": "https://www.hiddendoor.co/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "novelai-xialong-adventure-input",
+      "title": "What NovelAI’s Xialong changed about adventure commands",
+      "category": "News",
+      "summary": "Old text-adventure advice still circulates with a caret at the front of every action. NovelAI’s March 2026 release changed how one model receives those moves.",
+      "date": "2026-12-01",
+      "games": [
+        "novelai"
+      ],
+      "sections": [
+        {
+          "heading": "A small character with a long history",
+          "paragraphs": [
+            "Many older NovelAI adventures teach the player to think of an action as a line beginning with a greater-than sign. The Text Adventure guide still describes that convention: the hidden marker distinguishes a player’s intended move from the prose that follows. For people sharing old scenarios it is an easy rule to repeat.",
+            "On March 31, 2026, NovelAI released Xialong, a fiction-tuned model based on GLM-4.6. Its announcement contains an important exception. In the dedicated Text Adventure mode, the application sends the player’s moves to Xialong as instructions. A visible greater-than sign in an old how-to is therefore a poor reason to type one by hand."
+          ]
+        },
+        {
+          "heading": "Two openings for the same adventure",
+          "paragraphs": [
+            "Inside Text Adventure, use the normal action control. Give the character a clear attempt, perhaps listening at the captain’s door. Let the interface handle the formatting. When writing directly in the editor outside the dedicated mode, the model reference directs Xialong users to the opening-brace instruct syntax for an instruction. Check the selected model before adapting a community template.",
+            "A saved story may combine an old example, a prose prompt and a model preset. Change one element first. Duplicating the story gives you a clean place to compare the results while keeping the original version readable."
+          ]
+        },
+        {
+          "heading": "What the release does and does not settle",
+          "paragraphs": [
+            "NovelAI described an effort to reduce repetition and make alternate continuations more varied. Those are developer claims about training objectives. DreamGen’s published noir play report gives a narrower piece of evidence: in its example, the model incorporated prepared information about a location and its owner. That says something about the interaction between the editor and that story.",
+            "The useful conclusion for a returning player is modest. Read the model page alongside the general adventure guide. If the control is already sending an action as an instruction, extra formatting is one confounding variable you can take out of the next experiment."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "NovelAI | Xialong release announcement",
+          "url": "https://journal.novelai.net/welcome-novelais-newest-writing-model-xialong-ecde7d21d111/"
+        },
+        {
+          "label": "NovelAI | Models and input handling",
+          "url": "https://docs.novelai.net/en/text/models/"
+        },
+        {
+          "label": "NovelAI | Text Adventure documentation",
+          "url": "https://docs.novelai.net/en/text/textadventure/"
+        },
+        {
+          "label": "NovelAI | Story settings",
+          "url": "https://docs.novelai.net/en/text/editor/storysettings/"
+        },
+        {
+          "label": "DreamGen | NovelAI play report",
+          "url": "https://dreamgen.com/blog/articles/novelai-review"
+        }
+      ]
+    },
+    {
+      "slug": "hidden-door-who-knows-the-secret",
+      "title": "In Hidden Door, who gets to know the secret?",
+      "category": "Feature",
+      "summary": "A mystery falls apart when every witness knows the culprit. Hidden Door’s account of its memory system treats ignorance as something a game has to preserve.",
+      "date": "2026-12-01",
+      "games": [
+        "hidden-door"
+      ],
+      "sections": [
+        {
+          "heading": "Three versions of a stolen ring",
+          "paragraphs": [
+            "A thief knows where a ring is buried. The gardener saw someone digging. The detective knows only that a guest has started wearing gloves. All three are in the same scene. A flawless transcript of the theft would be a terrible set of instructions for the detective’s opening line.",
+            "That example is ours. It illustrates the problem Hidden Door described in a November 25 engineering post. A tool that plans a story may need to know everything. A tool writing a conversation may need to see only the part its speaker could know. The studio says its world model records who learned a fact and when, then supplies different information to different storytelling tasks."
+          ]
+        },
+        {
+          "heading": "Why the wording matters",
+          "paragraphs": [
+            "A note saying the gardener is suspicious is cheaper to store than the entire garden scene. It also erases an important distinction. Is the gardener suspicious of the thief, or behaving suspiciously in the detective’s eyes? If a later exchange depends on the difference, a summary that saves words has spent some of the story’s value.",
+            "Hidden Door describes keeping records at different scales, from turns and scenes up to chapters, alongside structured facts about characters and objects. Its October account of the revised engine also describes consulting written playbooks for things such as reveals. These are descriptions of the intended system. They do not prove a particular mystery will keep its secret."
+          ]
+        },
+        {
+          "heading": "A fair test for your next mystery",
+          "paragraphs": [
+            "Give two witnesses different access to the same event. Speak to each in private before returning to the group. Record the first reply that contains information the speaker could only have learned offscreen. A lucky guess is different from recounting an unseen conversation word for word. If the character can explain how the news traveled, let the explanation become another lead.",
+            "A strong outcome is more interesting than total recall. The gardener tells you about the fresh earth. The detective sees a connection, makes a plausible mistake and has to live with it. For once, the narrator remembering a little less at the right moment would make for a better game."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Hidden Door | Narrative memory",
+          "url": "https://www.hiddendoor.co/blog/fractal-memory-narrative-storytelling-ai-context"
+        },
+        {
+          "label": "Hidden Door | Inside the revised story engine",
+          "url": "https://www.hiddendoor.co/blog/agentic-story-harness-narrative-ai-context-model"
+        },
+        {
+          "label": "Ian Bicking | Hidden Door design review",
+          "url": "https://ianbicking.org/blog/2025/08/hidden-door-design-review-llm-driven-game.html"
+        },
+        {
+          "label": "Arcanum RPGs | Hidden Door review",
+          "url": "https://arcanumrpgs.com/clients/hidden-door/"
+        }
+      ]
+    },
+    {
+      "slug": "novelai-exports-what-you-share",
+      "title": "What leaves NovelAI when you export a story?",
+      "category": "Feature",
+      "summary": "A backup, a manuscript for a reader and a playable scenario are three different files. Choosing well can keep abandoned scenes out of the wrong hands.",
+      "date": "2026-12-01",
+      "games": [
+        "novelai"
+      ],
+      "sections": [
+        {
+          "heading": "The ending you threw away",
+          "paragraphs": [
+            "Suppose you drafted two versions of a duel. The first reveals the villain. The second keeps the secret for another chapter. Only the second ending is visible on the final page. If you send a native NovelAI story file to a friend, the first ending can travel with it.",
+            "The official editor guide says a native .story export includes branches and history. That is exactly what a writer wants from a working backup. It is also a reason to check the selected format before sending someone a chapter to read."
+          ]
+        },
+        {
+          "heading": "Match the file to the reader",
+          "paragraphs": [
+            "For an editor who needs only the prose, use the plain-text export. Open the file and read the last few paragraphs. A .txt file is easy to inspect and carries the current text without the native working data. Keep your native project as a separate backup.",
+            "For someone who wants to start a new adventure from your setup, consider the scenario format. It can present a description and placeholders at import. NovelAI also documents a Duplicate and Start as Scenario control for trying the package before sharing it. Check the first screen as your reader would. A field labeled “name” should make sense to someone who has never seen your notes."
+          ]
+        },
+        {
+          "heading": "Why storage privacy is a separate question",
+          "paragraphs": [
+            "NovelAI’s policy says saved stories and Lorebooks are encrypted in the browser. The service processes the supplied passage in readable form to generate a continuation and says those text prompts are not kept. Neither part answers what a recipient can read after you choose to send them an export.",
+            "For a complete working archive, there is also a Download All Stories option under account settings. Keep the archive for recovery. Hand the beta reader the manuscript. Hand the player the scenario. Each gets the part they came for."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "NovelAI | Story settings",
+          "url": "https://docs.novelai.net/en/text/editor/storysettings/"
+        },
+        {
+          "label": "NovelAI | Context viewer and advanced settings",
+          "url": "https://docs.novelai.net/en/text/editor/advancedsettings/"
+        },
+        {
+          "label": "Strokes | NovelAI review for novelists",
+          "url": "https://strokes.ink/lab/novelai-review"
+        },
+        {
+          "label": "NovelAI | Privacy policy",
+          "url": "https://novelai.net/privacy"
+        }
+      ]
+    },
+    {
+      "slug": "friends-and-fables-count-what-a-turn-costs",
+      "title": "What counts as a turn in Friends & Fables?",
+      "category": "Feature",
+      "summary": "The person typing, the person paying and the character taking an action can be three different people. That matters when a table chooses a plan.",
+      "date": "2026-12-01",
+      "games": [
+        "friends-and-fables"
+      ],
+      "sections": [
+        {
+          "heading": "Follow the game master’s replies",
+          "paragraphs": [
+            "Suppose three players announce that they are searching a room. One checks the desk, one looks up the chimney and one examines the floorboards. Friends & Fables defines a turn by a message from Franz. If the game master answers the group once, that is one turn. If everyone waits for a separate answer before moving on, the meter can look quite different.",
+            "The price page lists a free allowance of up to 25 turns a day. Paid plans advertise unlimited standard turns, with monthly credits as a separate benefit. A number next to “credits” is therefore a poor way to estimate how many ordinary conversations you can have. Read the label on the narration option you intend to use."
+          ]
+        },
+        {
+          "heading": "What a party seat buys",
+          "paragraphs": [
+            "A host can bring friends under the host’s plan. Current listed party capacity rises from three on Free to four on Starter, five on Pro and six on Legend. For a party of four, the capacity of the free plan is an obstacle even if the group expects to exchange only a handful of replies. For a solo player the extra seat has no immediate value.",
+            "DreamGen found that a tactical fight in its multiplayer test consumed credits faster than a narrative exchange. That finding belongs to the options and pricing in use during its test. It illustrates why an old estimate of how many minutes a credit buys can mislead after the service changes its plans."
+          ]
+        },
+        {
+          "heading": "Budget for the evening you actually run",
+          "paragraphs": [
+            "For one encounter, note the party size, narration option, number of Franz replies, and credit balance before and after. Keep a second count for any optional images. Do the same for one conversation in town. Two rows of figures from your own table are more informative than multiplying a stranger’s cost per turn by your planned session length.",
+            "If only the party size calls for an upgrade, choose on that basis. If the extra cost comes from the premium narration you particularly enjoy, the question becomes whether the table hears enough of a difference to keep it."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Friends & Fables | Current plans",
+          "url": "https://fables.gg/pricing"
+        },
+        {
+          "label": "DreamGen | Friends & Fables play report",
+          "url": "https://dreamgen.com/blog/articles/friends-and-fables-review"
+        },
+        {
+          "label": "Friends & Fables | Combat V4",
+          "url": "https://fables.gg/patch-notes/combat-v4"
+        },
+        {
+          "label": "Arcanum RPGs | Friends & Fables review",
+          "url": "https://arcanumrpgs.com/clients/friends-and-fables/"
+        }
+      ]
+    }
+  ]
+}

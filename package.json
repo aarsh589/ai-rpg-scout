@@ -1,0 +1,17 @@
+{
+  "name": "ai-rpg-scout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "check": "node scripts/check-content.mjs && node scripts/check-publishing.mjs && node scripts/check-routes.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
