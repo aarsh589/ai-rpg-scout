@@ -27,7 +27,9 @@
           "label": "A beta player describes contradictions on r/AIDungeon",
           "url": "https://www.reddit.com/r/AIDungeon/comments/1tmkt3k/honest_feedback_after_trying_voyage_beta/"
         }
-      ]
+      ],
+      "playMode": "Solo, public multiplayer or private co-op with an optional human DM",
+      "accessSummary": "Public games are free. Solo play starts with a limited demo, and private co-op uses the host’s allowance."
     },
     {
       "slug": "deep-realms",
@@ -56,7 +58,9 @@
           "label": "Early player accounts and developer replies on r/textadventures",
           "url": "https://www.reddit.com/r/textadventures/comments/12w5r8e"
         }
-      ]
+      ],
+      "playMode": "Solo browser play and world authoring",
+      "accessSummary": "A signed-out Starter world and signup trial are available. Model choice and optional tools affect credit use."
     },
     {
       "slug": "isekai-zero",
@@ -89,7 +93,9 @@
           "label": "Apple’s listing and player reviews for Isekai Zero",
           "url": "https://apps.apple.com/us/app/isekai-zero-anime-story-games/id6748359707"
         }
-      ]
+      ],
+      "playMode": "Solo creator-written storylines on web and mobile",
+      "accessSummary": "Free models and earned Mana are available. Premium models use paid Arcane, and generated media can cost extra."
     },
     {
       "slug": "infinite-worlds",
@@ -122,7 +128,9 @@
           "label": "Players compare long-running worlds on r/InfiniteWorlds",
           "url": "https://www.reddit.com/r/InfiniteWorlds/comments/1tt0ji3/how_well_does_this_game_work/"
         }
-      ]
+      ],
+      "playMode": "Solo browser adventures and shareable community worlds",
+      "accessSummary": "Registered accounts get limited daily free turns. Additional turns spend credits at a variable rate."
     }
   ],
   "articles": [
@@ -130,31 +138,74 @@
       "slug": "voyage-review",
       "title": "Voyage review: a good reason to leave a fight early",
       "category": "Review",
-      "summary": "I’d pick Voyage for a party that enjoys losing the occasional argument with its game master. Its handling of a private conversation gives me more pause.",
+      "summary": "Choose Voyage for difficult checks, lasting consequences and a human DM seat. Its persistent world is an excellent reason to return, though intrigue and exact player dialogue need a closer eye.",
       "date": "2026-12-01",
       "games": [
         "voyage"
       ],
       "sections": [
         {
-          "heading": "The value of a bad roll",
+          "heading": "The dice make retreat a worthwhile decision",
           "paragraphs": [
-            "A party of exhausted adventurers reaches an occupied bridge. I want a game where turning back can be the smartest decision of the evening. Voyage is my pick for that sort of campaign. Its World Engine keeps numerical state, resolves skill checks and gives the narrator an outcome to describe. A beautifully phrased declaration has to contend with the character who actually made it.",
-            "That principle has teeth. Death can leave you starting another character in the same world. Retreat keeps a particular person alive to collect a debt, make amends or visit a town they missed on the way out. If losing that person sounds like an evening ruined, choose a more forgiving game-master personality while you learn how the world handles danger. I would make that decision before writing three pages of backstory."
+            "A party of exhausted adventurers reaches an occupied bridge. I want a game where turning back can be the smartest decision of the evening. Voyage is my pick for that sort of campaign. Its World Engine keeps numerical state, resolves skill checks and gives the narrator an outcome to describe. A beautifully phrased declaration still has to contend with the character who actually made it.",
+            "That principle has teeth. Death can leave you starting another character in the same world. Running away keeps a particular person alive to collect a debt, make amends or visit a town they missed on the way out. If losing that person sounds like an evening ruined, choose a more forgiving game-master personality while you learn how the world handles danger. I would make that decision before writing three pages of backstory."
           ]
         },
         {
-          "heading": "Who was in the room?",
+          "heading": "Read the result of a hit before spending another turn",
           "paragraphs": [
-            "I’m more cautious about running a murder mystery here. A figure for the money in your purse has a straightforward meaning. A witness’s knowledge is a messier thing. Your companion can remember a quarrel perfectly and still have no business repeating the words spoken after they went outside. Accounts of extended play and of the earlier beta differ enough on this point that I wouldn’t entrust an entire intrigue to it on day one.",
-            "Try a small secret in the solo demo. Tell a cook that the innkeeper’s missing ring is inside a teapot. Later, ask the innkeeper where they have searched. A sensible answer leaves the player with a decision about whether to confess. If the innkeeper reaches straight for the pot, you have learned something important about the sort of campaign to build."
+            "Voyage’s character sheet gives equipment and skills a job. Against an enemy that resists your strongest attack, the damage it took matters more than how spectacular the blow sounded. Visual Novel Mode can put damage and health changes against the characters on screen. That is a practical reason to try a more illustrated view, even for somebody who would normally read a game as text.",
+            "I would have liked more visibility into the numbers behind individual checks. Seeing a difficulty description and a failure is enough to get on with an adventure. It gives the player who enjoys calculating the value of an equipment upgrade less to work with. Before committing to a hard fight, try something your character is actually built to do, inspect what changed, and revise the plan if it went badly. A campaign that can kill a hero ought to make that decision legible."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Three kinds of consequence to look for in your first world",
+            "columns": [
+              "Situation",
+              "In the next scene, look for"
+            ],
+            "rows": [
+              [
+                "An attack deals unexpectedly little damage",
+                "A resistance or damage result you can act on"
+              ],
+              [
+                "A talkative ally volunteers your help",
+                "A chance to decide whether your character agrees"
+              ],
+              [
+                "The party abandons an objective",
+                "A changed circumstance you recognise when you return"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Treat private NPC knowledge as less certain than inventory",
+          "paragraphs": [
+            "A figure for the money in your purse has a straightforward meaning. A witness’s knowledge is a messier thing. Your companion can remember a quarrel perfectly and still have no business repeating the words spoken after they went outside. Extended play accounts and earlier beta experiences differ enough on this point that I wouldn’t entrust an entire intrigue to Voyage on day one.",
+            "Try a small secret in the solo demo. Tell a cook that a missing ring is inside a teapot. Later, ask the owner where they have already searched. A sensible answer leaves the player with a decision about whether to confess. If the owner reaches straight for the pot, you have learned something important about the sort of campaign to build. For an expedition where everyone sees the same dragon, the same weakness may cost you very little."
           ]
         },
         {
-          "heading": "The friend I’d invite",
+          "heading": "DM Mode lets a human speak for an NPC and correct a turn",
           "paragraphs": [
-            "Voyage makes sense for the friend who loves a dangerous expedition but dreads preparing three hours of encounters. Private co-op puts usage on the host. A human in the DM seat can speak for someone in the world or step in before a turn resolves. That gives the party a way to rescue an important line when the narrator polishes it or adds a gesture the player never meant.",
-            "Start on a public server if you just want to see a party in motion. The free solo demo has a limit. I would spend those turns on a failed check and an awkward conversation. Those two scenes will tell you more about life in Voyage than another successful swing of a sword."
+            "I would invite a friend who likes running a table but dreads preparing three hours of encounters. A host in DM Mode can act through NPCs and intervene before a turn resolves. That gives the party a way to rescue a pivotal line when the narrator polishes it or adds a gesture the player never meant. A shrug is harmless in a shop scene and potentially disastrous when giving sworn testimony.",
+            "Use that power sparingly. If the whole table agrees to live with failed checks, rescuing every botched persuasion roll cheapens character skills. A good reason to step in is when someone intended to keep silent and the narration makes them admit guilt. A less persuasive reason is that the guard heard their actual answer and disliked it. I prefer Voyage at a table that has agreed on the difference."
+          ]
+        },
+        {
+          "heading": "A companion can stay loyal and still turn down a request",
+          "paragraphs": [
+            "I’d give a Voyage companion a commitment that occasionally costs the party something. A retired pilot who refuses to cross a particular mountain pass has a better reason to come back next week than another agreeable guide. The game keeps relationship state, and its characters have shown enough consistency of voice and attitude for that refusal to make a journey interesting.",
+            "Give the pilot a reason to reconsider. Perhaps the stranded climber is an old friend. Agreement now ought to sound different from cheerful obedience an hour ago. If the pilot still refuses, the party may have to travel alone and return to explain itself. That gives either answer a future. A change of heart is more convincing when a player can point to what changed it."
+          ]
+        },
+        {
+          "heading": "Public play is free and the solo demo is limited",
+          "paragraphs": [
+            "The free solo demo has a limit. Public servers offer an ongoing way to try group play, and private co-op puts usage on the host. Paid core play and the premium usage allowance also cover different things. If you mean to use a stronger story engine or voice narration every turn, look at that allowance before choosing a plan on the strength of the word “unlimited”.",
+            "For someone who is new to AI adventures, I would spend the trial on one failed check, a conversation with a secret and a return to a place that changed. You learn very little about a referee from a sequence of easy successes. The point at which Voyage is most interesting is the turn after the plan falls apart and the party decides whether to come back better prepared."
           ]
         }
       ],
@@ -178,38 +229,131 @@
         {
           "label": "Latitude’s open beta release notes",
           "url": "https://voyage.io/releases/open-beta"
+        },
+        {
+          "label": "Android player accounts and Voyage’s current feature listing",
+          "url": "https://play.google.com/store/apps/details?id=io.voyage&hl=en&gl=US"
+        },
+        {
+          "label": "Arcanum’s combat and permadeath play notes",
+          "url": "https://arcanumrpgs.com/blog/voyage-permadeath/"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/voyage-vs-ai-dungeon/",
+          "label": "How Latitude’s two roleplaying platforms differ in play"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4,
+          "reason": "Health, inventory and relationships belong to a persistent world that survives a hero’s death. Equipment records can still disagree with what the story says you have."
+        },
+        "npc": {
+          "score": 4,
+          "reason": "Companions can keep distinctive voices and loyalties across encounters and resist pressure to agree with the player. An NPC occasionally reacting to a private conversation they missed makes intrigue less convincing."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "You can abandon a quest or try a solution the author never wrote. The narrator occasionally tidies a line of dialogue or adds a gesture, which can change the meaning of a bluff."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Skills, positioning, equipment and damage resistances give preparation several ways to pay off. Studio can build worlds around those systems, but a custom economy can require borrowing a resource bar."
+        },
+        "fairness": {
+          "score": 4,
+          "reason": "The engine resolves checks independently of how persuasively you describe success, and a lost fight can cost the character. The difficulty label does not always reveal enough about a failed roll to explain the odds."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Visual Novel Mode places speakers against location art and attaches damage and health changes to the combatants. It makes a crowded turn easier to read, although the scene is a less precise aid to positioning than a battle grid."
+        },
+        "access": {
+          "score": 3.5,
+          "reason": "A free public server is an easy way to join a party. The solo demo is limited, private play spends the host’s usage, and premium narration draws on a separate allowance."
+        },
+        "xFactor": {
+          "score": 4.5,
+          "reason": "AI Dungeon could supply an improvised expedition. I’d seek out Voyage when a regular group wants a human DM and a world the next band of adventurers can inherit."
+        }
+      }
     },
     {
       "slug": "deep-realms-review",
-      "title": "Deep Realms review: the visitor on the other side of the door",
+      "title": "Deep Realms review: an editable story with an opinionated narrator",
       "category": "Review",
-      "summary": "Our two-turn visit to the Starter world kept a strange island in view and gave our character feelings we had never chosen. That tension is the heart of Deep Realms.",
+      "summary": "Pick Deep Realms if you enjoy shaping a passage yourself. Two turns in its Starter world showed capable immediate recall and a narrator willing to take a step on our character’s behalf.",
       "date": "2026-12-01",
       "games": [
         "deep-realms"
       ],
       "sections": [
         {
-          "heading": "Leave the curtains closed",
+          "heading": "Editing the page is part of playing Deep Realms",
           "paragraphs": [
             "Deep Realms is the one I’d choose for a player who likes putting a pencil through somebody else’s sentence. You can revise a passage, give an action, or let the writer take another turn without adding anything. That last option is lovely when you want to find out what the visitor on the other side of the door has to say. It gets complicated when the writer also decides how brave you feel about opening it.",
-            "In the Starter world, someone knocked at the bedroom door. We kept the curtains closed and asked the visitor what they’d seen. They described floating islands and streets filled with light. The curtains stayed shut. Then the narrator decided our character was curious and moved them toward the door. That one uninvited step captures my reservation about Deep Realms."
+            "The distinction affects the sort of world worth choosing. If you are co-writing a ghost story, an unexpected hesitation can be an invitation to develop a character. If you are trying to map a haunted house one deliberate command at a time, whether you walked closer to a door is a concrete change in your position. One person can read a paragraph as a gift and the next can quite reasonably ask for their move back."
           ]
         },
         {
-          "heading": "An island called Veridia",
+          "heading": "The Starter world remembered the island and embellished our actions",
           "paragraphs": [
-            "We stayed inside for the next turn and asked which island was nearest. The visitor named Veridia, with glowing moss and waterfalls. This time the protagonist stayed indoors. The island from the previous reply had become something we could ask about. The narrator still supplied gestures and emotions for us. This was the signed-out desktop Starter world on Aion-RP 3.0 (Mini), with Automatic Memory on and Adventure Mode off. Two answers settle what happened at that door. Longer campaigns ask much more of the memory system.",
-            "For a continuation writer, that degree of initiative is part of the attraction. I’d leave a good sentence about the moss alone and edit out a movement that gave my character too much confidence. A player trying to map the house one command at a time has a bigger problem. Going closer to the door may be the decision they meant to save for next turn."
+            "On December 1, our signed-out desktop session opened in the Starter world. Someone knocked at the bedroom door. We kept the curtains closed and asked the visitor what they’d seen. They described floating islands and streets filled with light. The curtains stayed shut. Then the narrator decided our character was curious and moved them toward the door. That one uninvited step captures my reservation about Deep Realms.",
+            "We stayed inside for the next turn and asked which island was nearest. The visitor named Veridia, with glowing moss and waterfalls. The protagonist stayed indoors and the island from the previous reply had become something we could ask about. The narrator still supplied gestures and emotions for us. This was Aion-RP 3.0 (Mini), with Automatic Memory on and Adventure Mode off. Two answers settle what happened at that door. Whether Veridia would remain equally specific after a month of adventures is an open question."
           ]
         },
         {
-          "heading": "Give one part of the world a rule",
+          "heading": "Put permanent facts where you can inspect them",
           "paragraphs": [
-            "The World Engine can run Python before or after a continuation. A builder can keep a count of the flares in a lighthouse or add a choice that spends one. If the script asks the AI whether the player fired a flare, a line about almost firing it can still cause trouble. A visible count and an explicit choice make a better foundation for that particular rule.",
-            "Begin with an existing gallery world and a single generation per click. Optional refinement, retrieved lore and images can all change what a passage costs. See whether you enjoy working on the paragraph itself before paying to generate more versions of it. If your table wants a tactical game ready for tonight, check what the author of that particular world has built into it."
+            "A writer has more than the conversation itself to work with. Story text provides the actual scene. Shared world lore holds setting details reusable across stories. The Memory Section can preserve something true in the current run. An Author’s Note is a useful home for a direction about the writing. These tools reward the sort of player who can identify what went wrong before asking for another generation.",
+            "Suppose an archivist comes back to a ransacked room carrying a key she gave away yesterday. If only the last line is wrong, edit the line. If the memory entry still says she owns the key, repair that too. A paragraph asking the AI to exercise extreme care may produce more solemn prose while leaving a perfectly clear, incorrect fact in the context. This is excellent access for a writer who likes fixing things and real upkeep for one who hoped never to see the machinery."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where I would make four different corrections",
+            "columns": [
+              "Problem on the page",
+              "First place to look"
+            ],
+            "rows": [
+              [
+                "A single gesture went too far",
+                "The generated passage itself"
+              ],
+              [
+                "Everyone in a new run knows a private secret",
+                "World lore shared between stories"
+              ],
+              [
+                "A settled debt keeps returning",
+                "The current story’s Memory Section"
+              ],
+              [
+                "Every line of dialogue is too formal",
+                "The Author’s Note or the tone set by the opener"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A scripted world can enforce a rule its prose would only suggest",
+          "paragraphs": [
+            "The optional World Engine can run Python before or after a continuation. A builder can keep a count of the flares in a lighthouse or add a choice that spends one. If the script asks the AI whether the player fired a flare, a line about almost firing it can still cause trouble. A visible count and an explicit choice make a better foundation for that particular rule. The world can leave the colour spreading across the clouds to the writer.",
+            "This is why I would inspect an individual gallery world before recommending it for a tactical evening. The existence of a scripting language establishes what an author can build. It says relatively little about what a particular author did build. Look for an instruction explaining what spends a resource, a place to see what remains, and a consequence when it runs out. Those three details tell you more than the length of the opening chapter."
+          ]
+        },
+        {
+          "heading": "Story illustrations work best when a recurring detail matters",
+          "paragraphs": [
+            "Deep Realms can generate an illustration from the story, and its optional Visual Consistency mod helps carry the appearance of a person, place or object between pictures. I’d use it for an illustrated serial about a travelling puppeteer. A recognisable bird mask could tell the reader who has walked onstage before the character speaks. There is a reason for another picture when the wrong person is wearing it.",
+            "The same approach is less useful for deciding which corridor the puppeteer took. If a reader has to choose a route, put the connection between the stage door and the stairwell in the text or the world’s rules. Keep the illustration for what a newcomer notices at a glance. The consistency option adds time and can vary in cost, so I’d reserve it for a sequence in which comparing the pictures is part of the pleasure."
+          ]
+        },
+        {
+          "heading": "Try one plain generation before buying more polish",
+          "paragraphs": [
+            "Model selection, repeated generations, refinement and visual options all affect the practical cost. Start with one generation per click in an existing world. Give the default writing enough room to reveal whether its voice appeals to you. Then change the one setting that answers a specific complaint. Paying to produce several beautifully revised versions of an unwanted action is an especially expensive way of discovering that you wanted Adventure Mode.",
+            "I’d recommend Deep Realms for short fiction, experiments in voice and compact games with an author willing to look after the rules. Our small scene offers an honest illustration of the exchange: the model contributed a place worth visiting and quietly decided how the protagonist felt about it. Wanting one more than you mind the other is a good reason to stay."
           ]
         }
       ],
@@ -237,38 +381,127 @@
         {
           "label": "Deep Realms play screen and settings help",
           "url": "https://www.deeprealms.io/play"
+        },
+        {
+          "url": "https://www.deeprealms.io/tutorial/story_text_vs_world_lore",
+          "label": "Deep Realms on the fiction and lore supplied to each world"
+        },
+        {
+          "url": "https://docs.novelai.net/en/text/",
+          "label": "NovelAI’s writing and text adventure tools"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "World lore and a per-story memory field give you somewhere to correct a contradiction. Our visitor remembered the islands on the following turn, while longer stories can require manual reminders."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "Lore and conditional character instructions can keep a recurring speaker’s interests in view. Our brief exchange showed an attentive visitor, while a lasting change of loyalty or ambition depends heavily on the author and model."
+        },
+        "agency": {
+          "score": 3,
+          "reason": "Free-form actions and direct passage edits leave plenty of ways out of a scene. In the Starter world, asking a question also made our character move toward the door and feel curious."
+        },
+        "mechanics": {
+          "score": 3,
+          "reason": "A creator can run Python around a turn to track supplies, offer choices or apply a custom rule. A player opening a lightly scripted story gets only the mechanics its author actually built."
+        },
+        "fairness": {
+          "score": 2.5,
+          "reason": "A scripted ticket check can deduct an exact amount and reject a second purchase. In a prose-led world, whether merely discussing an action counts as doing it can still depend on the narrator’s interpretation."
+        },
+        "visuals": {
+          "score": 2.5,
+          "reason": "Optional scene illustrations and a visual-consistency mod can keep a recurring place recognisable. Images add generation time and cost, and the ordinary reading view gives little help judging tactical distance."
+        },
+        "access": {
+          "score": 3,
+          "reason": "The Starter world opens without a login and signup comes with trial credits. A writer still has to budget for the model, repeat generations and optional refinements."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "NovelAI is a close substitute for revising a chapter. Deep Realms earns the extra learning time when you want to turn that chapter into a world someone else can actually play."
+        }
+      }
     },
     {
       "slug": "isekai-zero-review",
-      "title": "Isekai Zero review: keep the letter, change the answer",
+      "title": "Isekai Zero review: branching stories are its strongest reason to play",
       "category": "Review",
-      "summary": "Isekai Zero earns its place on a serial reader’s phone by letting an awkward scene have two futures. The fit depends on how much you like the cast you started with.",
+      "summary": "Isekai Zero is my pick for a serial drama with two possible endings. Editable chapters and branching chats are unusually good tools, while the fairness of a particular RPG depends on its author.",
       "date": "2026-12-01",
       "games": [
         "isekai-zero"
       ],
       "sections": [
         {
-          "heading": "A useful kind of indecision",
+          "heading": "A storyline and a persona give a returning player a ready-made cast",
           "paragraphs": [
             "I’d pick Isekai Zero for a character drama I wanted to return to in short sittings. Choose a storyline and a persona and you inherit a situation worth answering. Imagine playing the youngest sibling at a family supper when somebody produces a letter addressed to you. You can deny writing it and live with the lie. You can also branch from the question, admit everything and keep the first version intact. For this sort of play, that little piece of editorial control is a bigger draw than any portrait.",
-            "A storyline comes with a cast and an opening its creator cared enough to write. Look closely at who those people are. An ensemble that keeps finding reasons to stick together is a pleasure when you like the family. It can become exhausting if your idea of the adventure was leaving home indefinitely. I’d read two descriptions well before browsing fifty thumbnails."
+            "A storyline comes with a cast and an opening its creator cared enough to write. An ensemble that keeps finding reasons to stick together is a pleasure when you like the family. It can become exhausting if your idea of the adventure was leaving home indefinitely. I’d read two descriptions closely before browsing fifty thumbnails. Ask whether the story can deliver a second interesting conversation after the opening secret comes out."
           ]
         },
         {
-          "heading": "Can the story remember the motive?",
+          "heading": "Branch before the decision you want to replay",
+          "paragraphs": [
+            "The selected message is the point you copy up to. For two versions of the family argument, branch from the question if you want to answer differently. Branch after your denial if what you want to explore is whether to confess later. This sounds like bookkeeping until the mother in the supposedly honest timeline remembers being lied to. Preserving one line too many changes the premise of the next ten scenes.",
+            "The smaller editing controls are at least as useful. A spelling mistake in a name needs a correction. A fresh response can help when the narrator missed the meaning of an action. A new timeline earns the extra attention when two incompatible outcomes both interest you. I like that the software gives these distinct editorial choices to the person playing the character."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose the control that fits the change",
+            "columns": [
+              "What you want to change",
+              "Control to try"
+            ],
+            "rows": [
+              [
+                "A name in one line is wrong",
+                "Edit that message"
+              ],
+              [
+                "You want a different reply to the same action",
+                "Redo the response"
+              ],
+              [
+                "Two choices both deserve a future",
+                "Branch at their last shared message"
+              ],
+              [
+                "An established motive has disappeared",
+                "Inspect the saved chapter summary"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Correct a chapter before it becomes part of an arc",
           "paragraphs": [
             "The summary controls make this one of the more appealing options for an intermittent player. A chapter gathers twenty messages. Its summary can be inspected and edited. Ten chapters can become an arc. When the family business gets complicated, read what the summary says about the letter. “She hid it” and “she hid it to protect her brother” leave room for very different reconciliations.",
-            "That work is optional until a detail matters. Editing the latest message fixes an immediate error. Mending the chapter gives future conversations a better account to draw on. I prefer a game that lets me repair a motive in one sentence over one that requires another page of pointed hints to bring it back."
+            "The difference becomes obvious the next time the family meets. In the first version, hiding the letter looks like self-preservation. In the second, the younger sibling owes someone an explanation even if the rest of the table forgives them. Keeping the motive takes a few extra words. I would spend them here and cut the description of the table setting from the summary. A beautiful dining room seldom rescues a lost relationship."
           ]
         },
         {
-          "heading": "Choose the edition of the story you want to read",
+          "heading": "Look for the rules advertised by the individual storyline",
           "paragraphs": [
-            "Plain chat suits a sharp exchange with half a dozen replies. Visual Novel Mode can make a recurring cast easier to recognise on sight. Message-level usage details help you decide whether the presentation, chosen model and length of the conversation are worth the credits. Two equally short player replies can be priced differently once the chat around them has grown.",
-            "Check the creator’s description if you want formal RPG rules. Some storylines use Dungeon Mind tools to track stats and adjudicate actions. The catalogue still comes from many authors with different ambitions. For this review, my vote goes to the serial with a cast worth arguing with and a scene worth playing twice."
+            "Some stories use Dungeon Mind tools to track stats and adjudicate actions. A creator can give a world conditions, a ledger or a proper ending. Another creator may build around an ongoing conversation. If you came for a campaign where a debt cannot be paid twice, look for a description of the money and check what happens when you spend the last coin. A stat printed in the first message can look impressive even when little depends on it.",
+            "I’m happier with this variety when choosing a dramatic premise than when choosing a tactical challenge. A creator who knows when to bring the disapproving aunt back into the room can make a fine game out of supper. Players who want broadly consistent adjudication from one world to the next should choose a platform that supplies more of the rules itself."
+          ]
+        },
+        {
+          "heading": "A strong starting personality can take work to change",
+          "paragraphs": [
+            "One quality I like about a creator-written cast is that everyone can enter the scene wanting something different. The youngest sibling might want forgiveness while an aunt wants the scandal kept quiet. Both could urge the family to put the letter away, and mean quite different things by it. A cast with that much definition makes the next conversation worth having even if you have already guessed the secret.",
+            "The catch comes a few chapters later. Isekai Zero can keep playing a character’s original confidence after events that should have shaken it. If the aunt’s cover story falls apart publicly, give her one observable change to carry forward. Perhaps she now refuses to discuss the letter in a room with an open door. Check that the chapter preserves that change. A one-line stage direction is easier to play against than a general instruction to give her more depth."
+          ]
+        },
+        {
+          "heading": "Use plain chat to price a scene before adding voices and art",
+          "paragraphs": [
+            "Plain chat suits a sharp exchange with half a dozen replies. Visual Novel Mode can make a recurring cast easier to recognise on sight, with foreground portraits and backgrounds. Generating new images or spoken narration can use additional credits. Pick a scene with two known speakers and try the presentation you mean to keep. A fully voiced opening with a new backdrop every minute may be a poor sample of how you actually like to read.",
+            "Open a message’s usage details when pricing a longer run. The model, the history it receives, the response and any caching can make two short answers cost different amounts. Summarising may reduce context, although the words you remove also belonged to the story. I’d pay particular attention to that trade in a slowly unfolding drama. A useful summary, two living versions of the letter and a family worth revisiting are what make the platform stand out."
           ]
         }
       ],
@@ -296,38 +529,135 @@
         {
           "label": "Isekai Zero’s explanation of tokens and usage",
           "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/what-are-tokens"
+        },
+        {
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/how-to-get-your-storyline-ready-for-visual-novel-mode",
+          "label": "Isekai Zero on foreground art, location backgrounds and caption matching"
+        },
+        {
+          "url": "https://www.isekaizero.ai/Blog/ai-rpg",
+          "label": "Isekai Zero on visible dice, character sheets and creator-written campaigns"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/ai-dungeon-vs-isekai-zero/",
+          "label": "AI Dungeon and Isekai Zero compared as long-running stories"
+        },
+        {
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/mana-credits-and-arcane-credits",
+          "label": "Isekai Zero’s guide to free Mana and paid Arcane"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4.5,
+          "reason": "You can inspect a chapter, repair a missing motive and carry the correction into a longer arc. Compressing a second time still calls for a reader who remembers which detail mattered."
+        },
+        "npc": {
+          "score": 3.5,
+          "reason": "A creator’s cast can pursue conflicting interests and make decisions that complicate the player’s plans. A defeat does not reliably dent a character’s confidence without a note to change it."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "Branching lets you keep incompatible decisions, and ordinary play generally leaves your dialogue and actions to you. A storyline can keep bringing back the cast and plot you tried to leave."
+        },
+        "mechanics": {
+          "score": 3.5,
+          "reason": "Dungeon Mind worlds can give you dice, conditions, health, skills and a ledger of tracked stats. How many of those systems affect a decision depends on the storyline."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "Visible dice and a creator-defined balance can keep an action uncertain and a purchase honest. Stories without an enforced ledger may grant property on the strength of the player’s description alone."
+        },
+        "visuals": {
+          "score": 4.5,
+          "reason": "Light-novel illustrations punctuate the prose, while Visual Novel Mode can stage recurring speakers against caption-matched backgrounds. Recognisable expressions depend on the supplied or generated art, and a wrong caption can call up the wrong image."
+        },
+        "access": {
+          "score": 3.5,
+          "reason": "A free model or earned Mana can get a storyline started, and each message has a cost breakdown. A long history, premium model or generated image can change the bill."
+        },
+        "xFactor": {
+          "score": 4.5,
+          "reason": "AI Dungeon is an easy substitute if you simply want to improvise an adventure. Isekai Zero is the one to seek out for a particular author’s ensemble and the chance to play a recurring part in its serial."
+        }
+      }
     },
     {
       "slug": "infinite-worlds-review",
       "title": "Infinite Worlds review: choose the world with a good editor",
       "category": "Review",
-      "summary": "For a solo player who enjoys tinkering, Infinite Worlds has plenty to offer after the first illustration. Some of its best tools can also spoil a perfectly good mystery.",
+      "summary": "Start Infinite Worlds with a short, well-described adventure. Its editor makes a strong case for going longer if you enjoy repairing continuity and choosing which facts the game should track.",
       "date": "2026-12-01",
       "games": [
         "infinite-worlds"
       ],
       "sections": [
         {
-          "heading": "Choose a premise small enough to finish",
+          "heading": "A short premise reveals the quality of the world you chose",
           "paragraphs": [
             "I’d start Infinite Worlds with one case, one district and an evening to solve it. Friendly Fox’s browser game can generate an entire setting from a description, and its community has already made far more worlds than anyone needs for a first session. A small investigation makes a revealing test. Ask who last saw the missing watchmaker. The answer gives you a lead, another person to find, and an immediate reason to care whether two scenes agree.",
-            "The rhythm is easy to understand. Read an illustrated passage and choose a suggested move or type your own. Underneath, comedy, detective fiction and high fantasy can have different instructions, tracked fields and characters. Two worlds in the same browser game can therefore ask quite different amounts of the player. A good description should say what you’ll spend an evening doing. “You have one morning to clear the apprentice” gets my click before “limitless adventure”."
+            "The rhythm is easy to understand. Read an illustrated passage and choose a suggested move or type your own. Underneath, comedy, detective fiction and high fantasy can have different instructions, tracked fields and characters. Two worlds in the same browser game can ask quite different amounts of the player. A good description should say what you’ll spend an evening doing. “You have one morning to clear the apprentice” gets my click before “limitless adventure”."
           ]
         },
         {
-          "heading": "Who knows where the watch is?",
+          "heading": "Independent actions are fun until the suggestions reveal the answer",
           "paragraphs": [
-            "Each turn draws on recent text and condensed older events. A character introduced several scenes ago might keep their occupation and lose the reason they have stopped winding the town clock. That is a particularly costly omission in a mystery. Hidden fields and a suggested next move can also give away information the detective ought to earn. Be wary of suggestions that already seem to know the culprit.",
-            "Storyteller Mode gives the player a way to inspect and repair an active run. I’d use it readily in an adventure where I helped design the case. In somebody else’s whodunit I’d let a small continuity error go a little longer. Once you have read the secret, you cannot give yourself back the pleasure of the reveal."
+            "A free-text box matters most when the obvious options all sound dull. If the suggestions invite the detective to inspect the bench, question the apprentice or chase a stranger, try arranging a public auction for the missing watch. A game with real room to improvise can let the culprit ignore the bait. What matters is that the town responds to the idea and you can recognise why it worked or failed.",
+            "The generated suggestions themselves sometimes deserve a sceptical look. A suggestion that names an accomplice the detective has never met can give away a plot twist even if you decline to select it. Authoring details intended for the storyteller can find their way into the player-facing scene. In a swashbuckling romp this may amount to a minor spoiler. In a mystery organised around who knows the secret, it changes the game completely."
           ]
         },
         {
-          "heading": "The price of an elaborate world",
+          "heading": "Use tracked items for facts that must survive a summary",
           "paragraphs": [
-            "Credits depend in part on what the model has to read and produce. Instructions, AI-visible tracked fields and hidden narrative output can all add to that work. A sparse room with thirty pieces of persistent bookkeeping can cost more to run than its quiet description suggests. Price a few turns in the actual world and model you enjoy before buying for a whole campaign.",
-            "The great pleasure here is being able to take an almost-right world and work out why it nearly succeeded. If opening an editor sounds like interrupting the game, choose a shorter, well-described world. If fixing the clock is half the fun, Infinite Worlds could keep you happily occupied long after you find the watchmaker."
+            "Each turn draws on recent text and condensed older events. A character introduced several scenes ago might keep their occupation and lose the reason they have stopped winding the town clock. A world builder can put a piece of state in a tracked field, give it an initial value and specify who can see or change it. That is a sensible home for the number of clock keys still in circulation. The apprentice’s growing embarrassment can live in prose.",
+            "A tracker can be managed by the storyteller or updated through triggers and scripts. If an exact figure matters, choose one owner. A perfectly serviceable script that increments a counter may appear unreliable if the model can also overwrite the same field later. This is where Infinite Worlds gets interesting for a tinkerer. You can ask who is keeping the books and adjust the answer in the editor."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "What to inspect in a player-made mystery",
+            "columns": [
+              "Design choice",
+              "Good evidence",
+              "Warning sign"
+            ],
+            "rows": [
+              [
+                "Location of the last clue",
+                "A character can report where it was found",
+                "The clue follows the player from room to room"
+              ],
+              [
+                "A fixed deadline",
+                "A visible clock with a stated update rule",
+                "Time jumps to fit the latest paragraph"
+              ],
+              [
+                "A secret culprit",
+                "Ordinary leads point towards them",
+                "A suggested move casually names them"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A repair in Storyteller Mode can spoil the surprise",
+          "paragraphs": [
+            "Storyteller Mode gives the player a way to inspect and repair an active run. I’d use it readily in an adventure where I helped design the case. In somebody else’s whodunit I’d let a small continuity error go a little longer. Once you have read the secret, you cannot give yourself back the pleasure of the reveal.",
+            "There is a second practical catch for world authors. Starting a game creates a working copy of the world. Fixing an instruction in the original helps the next investigator who begins a case. Your own saved detective may keep meeting the same impossible witness until you also repair the active run. When sharing an adventure with friends, make one fresh start after an important edit. A good result in an elderly save tells you surprisingly little about the opening somebody else is about to see."
+          ]
+        },
+        {
+          "heading": "Keep character names stable when the illustration carries a clue",
+          "paragraphs": [
+            "In an illustrated mystery, a small change in costume can look like evidence. Infinite Worlds keeps some appearance information by character name, and its image generation uses descriptions separate from the story text. Suppose the watchmaker always wears a red work apron. A picture of someone in a blue one might suggest an impostor. It might also mean the scene called its subject “the repairer” and the image system used a different description.",
+            "If the colour matters to the solution, give the named character a consistent visual description and register recurring aliases when building the world. Put the actual discovery in the text too. A player should be able to deduce that the apron changed because the apprentice borrowed it, even if an illustration gets the shade wrong. Once that fact is secure, the picture gives an attentive detective the pleasure of noticing first."
+          ]
+        },
+        {
+          "heading": "Measure the cost in the world and model you intend to keep",
+          "paragraphs": [
+            "Credits depend in part on what the model has to read and produce. Instructions, AI-visible tracked fields and hidden narrative output can all add to that work. A sparse room with thirty pieces of persistent bookkeeping can cost more to run than its quiet description suggests. Price a few ordinary turns as well as a busy one. The first grand entrance may be unusually long, or exceptionally cheap compared with the ten-character argument waiting upstairs.",
+            "The great pleasure here is being able to take an almost-right world and work out why it nearly succeeded. If opening an editor sounds like interrupting the game, choose a short, well-described world. If fixing the clock is half the fun, Infinite Worlds could keep you happily occupied long after you find the watchmaker."
           ]
         }
       ],
@@ -363,37 +693,96 @@
         {
           "label": "Lorelan’s October play comparison and test conditions",
           "url": "https://lorelan.com/blog/lorelan-vs-infinite-worlds"
+        },
+        {
+          "label": "Infinite Worlds community reference for tracked items and update ownership",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Items_to_track"
+        },
+        {
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Other_characters",
+          "label": "Infinite Worlds community guide to NPC summaries, aliases and secrets"
+        },
+        {
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Illustration_Instructions",
+          "label": "Infinite Worlds community guide to illustration subjects and character appearance"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "Recent turns, older summaries and tracked fields keep an adventure moving, and Storyteller Mode lets you repair the current run. An omitted motive can fade, and fixing a world template leaves older saves as they were."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "A creator can give an NPC a private motive, a brief profile and known aliases. An unlisted nickname can split one person into two records, undermining the relationship you thought you had built."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "You can ignore suggested moves, type a new route and correct an outcome in Storyteller Mode. Narration can alter part of an action, and evidence on how often it invents the hero’s dialogue is limited."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Skills, typed trackers, triggers and PawScript allow an author to build exact counters alongside open-ended scenes. A world with only text instructions may use very little of that depth."
+        },
+        "fairness": {
+          "score": 3.5,
+          "reason": "A payment trigger can enforce the same balance each time. In a prose-only world, whether a character can claim something they never earned still depends on the narrator."
+        },
+        "visuals": {
+          "score": 3.5,
+          "reason": "Turn illustrations can carry a character’s look forward and let the author direct the subject. A changed name, an old outfit or two similar figures in one scene can break visual continuity."
+        },
+        "access": {
+          "score": 3,
+          "reason": "Registered players get a small daily supply of free turns. Once those run out, the credit cost depends on the model and the size of the world’s instructions, so an elaborate run is difficult to price in advance."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "Lorelan is a close fit for someone who wants to sit down with a prepared adventure. Infinite Worlds is harder to replace when inspecting and reshaping an editable community world mid-run is part of the evening’s fun."
+        }
+      }
     },
     {
       "slug": "voyage-multiplayer-table",
-      "title": "How I’d host a first Voyage session",
+      "title": "How to host a first Voyage session everyone gets to play",
       "category": "Guide",
-      "summary": "Give two players different pieces of a small problem. Twenty minutes later, you’ll know whether this party wants another session.",
+      "summary": "Use private co-op for a scheduled first session, name the host, and hand the party one shared decision. Keep a public server for the friend who wants to drop in first.",
       "date": "2026-12-01",
       "games": [
         "voyage"
       ],
       "sections": [
         {
-          "heading": "Pick a table before anyone writes a backstory",
+          "heading": "Private co-op gives your group a common starting point",
           "paragraphs": [
-            "For a first Voyage evening with friends, I’d use private co-op and give the group a job that finishes in one sitting. Public servers are handy for seeing how a running party behaves. People can enter and leave, which makes them a less certain place to arrange the opening scene of a story for three particular friends. Private sessions let the host handle usage while guests try the game.",
-            "Name the host in the invitation. Check the lobby capacity displayed in the current client before sending the time around. The open beta announcement described up to four invited players in private co-op. Ask everyone to join before anyone starts explaining the history of the kingdom. A player stuck outside the session does not get much out of a beautifully prepared briefing."
+            "For a first Voyage evening with friends, I’d use private co-op and give the group a job that finishes in one sitting. Public servers are handy for seeing how a running party behaves. People can enter and leave. That suits the friend who has twenty minutes tonight and wants to find out what an AI game master sounds like. It is less convenient for three particular people who want to meet the same characters in the same opening scene.",
+            "Name the host in the invitation. In private co-op, the host’s account supplies the usage. The open beta announcement described up to four invited players in that mode. Check the capacity visible in the current client before promising a seat to a larger party. Ask everyone to join before explaining the history of the kingdom. A player stuck outside the session does not get much out of a beautifully prepared briefing."
           ]
         },
         {
-          "heading": "The parcel at the opera",
+          "heading": "Give each player one reason to speak in the first scene",
           "paragraphs": [
-            "Three couriers must deliver a sealed parcel to the opera director before the overture. One knows the director by sight. Another recognises the seal of a family that supposedly died out. Let the third decide who carries it. Everybody has a reason to speak and the party has a decision with an actual consequence. If they open the parcel backstage, the director will know.",
-            "The person in DM Mode can play the stage manager and intervene before a turn resolves. Agree in advance what deserves a pause. If the narrator decides someone has broken the seal, give that decision back to the person holding the parcel. If it merely describes the orchestra starting to play, let the clock run."
+            "Three couriers must deliver a sealed parcel to an opera director before the overture. One knows the director by sight. Another recognises the seal of a family that supposedly died out. Let the third decide who carries it. Everybody has a reason to speak and the party has a decision with an actual consequence. If they open the parcel backstage, the director will know.",
+            "This opening works with a small cast and a room the party can picture. Avoid making one player the obvious expert on everything. If the person with the parcel also knows what is in it, which door to use and where the director is standing, the rest of the table gets reduced to watching a capable courier do their job. Divide the information even if all the characters belong to the same travelling troupe."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A first-session invitation you can adapt",
+            "text": "Private Voyage game, Friday at 19:00. I’m hosting and covering the game usage. Bring a courier who has a reason to care about the opera. Pick one thing your character knows about the building, the director or the parcel. We’ll finish at the handover and decide then whether to continue."
+          }
+        },
+        {
+          "heading": "Use the DM seat to protect decisions that belong to a player",
+          "paragraphs": [
+            "The person in DM Mode can play the stage manager and intervene before a turn resolves. Agree in advance what deserves a pause. If the narrator decides someone has broken the seal, give that decision back to the person holding the parcel. If it merely describes the orchestra starting to play, let the clock run. Both change the scene, but only one takes a choice away from someone at the table.",
+            "Let an NPC ask a quieter player something only their character could answer. The stage manager could ask who stitched the courier’s jacket. A reply can establish a personal connection without requiring another quest, and gives the host a natural moment to hand control back. Human intervention is most valuable when it restores a person’s opportunity to play. A host who supplies all the clever lines can crowd out the party as thoroughly as an overconfident narrator."
           ]
         },
         {
-          "heading": "Make a clean stop",
+          "heading": "Close at the handover and leave one fact unresolved",
           "paragraphs": [
-            "End at the handover. Record who gave the director the parcel, who recognised the seal and what the director now believes. If the players are still talking about whether they should have opened it, that’s something worth booking another evening for."
+            "End at the moment the director accepts or refuses the parcel. Record who gave it to them, who recognised the seal, and what the director now believes. The Journal and Recaps can help a returning party find the thread. A two-line note about a disputed detail is still worthwhile if the group spent ten minutes arguing over a choice that took the narrator one sentence to describe.",
+            "When arranging a second evening, ask which part somebody wants to follow up. The suspicious family seal might launch a city mystery. A player who loved pretending to be the director may want to host next time. Take that as a reason to plan a fresh session deliberately. A successful introduction does not oblige the same person to keep running and funding every future game."
           ]
         }
       ],
@@ -416,30 +805,69 @@
       "slug": "voyage-open-beta-recap",
       "title": "Voyage’s open beta changed who could join the table",
       "category": "News",
-      "summary": "On August 26, 2026, Latitude dropped the invite requirement and opened Voyage on web and mobile. The less obvious change was who could play without picking up the bill.",
+      "summary": "Voyage opened on web, iOS and Android on August 26, 2026. A code is no longer needed, and public play, private co-op and the limited solo demo offer different ways in.",
       "date": "2026-12-01",
       "games": [
         "voyage"
       ],
       "sections": [
         {
-          "heading": "The code hunt ended in August",
+          "heading": "The August open beta replaced April’s restricted access",
           "paragraphs": [
-            "If you have an old Voyage invitation bookmarked, skip it. The expanded beta announced in April 2026 still had restricted access. On August 26, Latitude opened Voyage on the web, iOS and Android without a waitlist or code. A friend could go directly from hearing about the game to sitting down at a public table.",
-            "Public play was the consequential part of that announcement for newcomers. A limited single-player demo lets someone try their own character and scene, then runs out. Latitude’s publicly hosted servers let people join a story in progress and stay with that form of play. A player who wants uninterrupted solo time and one who is happy to meet a party in the lobby have had very different experiences of the word “free” ever since."
+            "If you have an old Voyage invitation bookmarked, skip it. The expanded beta announced in April 2026 still had restricted access. On August 26 Latitude opened Voyage on the web, iOS and Android without a waitlist or code. A friend could go directly from hearing about the game to sitting down at a public table.",
+            "The distinction is easy to miss in old coverage because the April announcement was a launch in the sense of publicly showing the platform. It introduced the World Engine, custom worlds and an approach to character progression built on skills and uncertain outcomes. August answered a different question: whether the person reading about those things could get in and play that day. Both dates belong on the timeline."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Voyage’s route from reveal to open play in 2026",
+            "columns": [
+              "Date",
+              "What became available",
+              "Why it mattered"
+            ],
+            "rows": [
+              [
+                "April 21",
+                "Latitude announced Voyage in expanded beta",
+                "Readers could see its design before open access"
+              ],
+              [
+                "August 18",
+                "Studio opened to every creator",
+                "World builders could begin preparing settings"
+              ],
+              [
+                "August 26",
+                "Open beta launched on web, iOS and Android",
+                "An ordinary player could enter without an invite code"
+              ],
+              [
+                "September 10",
+                "Latitude announced access to the Creator API",
+                "Creators gained a further route for editing worlds with external tools"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A public table became the longest free way to try group play",
+          "paragraphs": [
+            "Latitude-hosted public servers let people join a story already underway and stay with that form of play. A newcomer could see how a party handled a live scene without first finding a host or pricing a model. The same arrangement allows the cast around that person to change. Some players enjoy entering a story halfway through and asking the veterans what happened. Others quite reasonably want to be present for the first line.",
+            "Solo play came with a limited demo. Someone opening the app alone on a commute could enjoy a lively opening and hit a ceiling that a friend who had spent the evening on public servers never encountered. Both could describe the game accurately from personal experience and still give misleading advice about whether a particular campaign could be played for free. Where the next session takes place is the important detail."
           ]
         },
         {
-          "heading": "A more plausible invitation for a regular group",
+          "heading": "Private hosting changed the pitch to a regular group",
           "paragraphs": [
             "Private co-op put the usage on the host. Imagine the friend who already runs Thursday games asking three people to try a new system. One person can read the plan and sort out usage. The other three can show up and decide whether the game is fun. DM Mode also gives that host something recognisably like a tabletop job, with a chance to speak for NPCs and step in before a turn lands.",
-            "The paid offer needs the same careful reading. The open beta paired unlimited core play on eligible plans with a usage pool for premium options, including higher-end story engines and voice narration. The headline describes continued core play. A party that uses premium narration throughout an evening has a second budget to watch."
+            "That makes the host’s own experience worth checking. A person who wants to play their usual character may love inviting the group and have very little interest in running every loose conversation. Decide which part of the evening needs a human DM and which part the group wants the game to handle. Free admission for guests solves a payment problem. It still leaves the party to distribute the work."
           ]
         },
         {
-          "heading": "What I’d use the demo for today",
+          "heading": "Unlimited core play left premium choices on a meter",
           "paragraphs": [
-            "Try the scene you mean to run. Someone set on a quiet solo serial should measure the single-player experience before deciding whether a plan is worthwhile. The group organising a Friday game should choose a host and see how it feels when four people need a turn. August removed a barrier to entry for both audiences. It left them with quite different reasons to stay."
+            "The open beta paired unlimited core play on eligible paid plans with a usage pool for premium options, including higher-end story engines and voice narration. A reader trying to turn an April estimate into a current monthly budget would miss that separation. Two groups on a similar plan could spend an evening differently simply because one likes to hear every character read aloud.",
+            "Before paying for a regular game, give the intended settings a short outing and check the usage change. Then try the same kind of scene with the optional feature disabled. If the group spends most of its time reading quietly, voices may matter only for an arrival or a farewell. The August release widened the audience for Voyage in a single day. Working out which part of it is worth paying for still takes a few ordinary turns."
           ]
         }
       ],
@@ -468,33 +896,45 @@
     },
     {
       "slug": "voyage-character-legacy",
-      "title": "Who inherits a dead Voyage character’s promises?",
+      "title": "Let a promise survive your Voyage character",
       "category": "Feature",
-      "summary": "A dead character leaves a much better story behind when somebody else has to answer for what they did. Write the promise before you write the eulogy.",
+      "summary": "Let the next character inherit a public obligation. Voyage’s permanent death can make a campaign richer when the loss leaves someone alive with a different interest in the outcome.",
       "date": "2026-12-01",
       "games": [
         "voyage"
       ],
       "sections": [
         {
-          "heading": "Give the town something to lose",
+          "heading": "Give the first hero an obligation someone else can collect",
           "paragraphs": [
-            "If you want permanent death to improve a Voyage campaign, give your first character a promise someone else expects them to keep. A courier gets the council to suspend a river toll for the winter. She dies on the road before the next boat arrives. The toll collector still has a family to feed. That is an excellent place to begin again.",
-            "Voyage can carry a world forward after the current character dies. That makes a public bargain particularly valuable. Piles of private notes about the courier’s favourite songs disappear with her unless somebody else heard the songs. An unpaid ferryman already has a reason to speak when the new character walks into town."
+            "If you want permanent death to improve a Voyage campaign, give your first character a promise someone else expects them to keep. A weather observer agrees to maintain a mountain beacon until the spring thaw. She vanishes in a rockfall before relief arrives. The villagers below still need to know when the pass is open. A replacement character can begin with that problem and know immediately why their predecessor mattered.",
+            "Voyage can carry a world forward after the current character dies. That makes a public bargain particularly valuable. Piles of private notes about the observer’s favourite songs disappear with her unless somebody else heard the songs. An apprentice who has already signed for a shipment of lamp oil has a reason to speak the instant the next character walks into the storehouse."
           ]
         },
         {
-          "heading": "Put the old decision in somebody else’s hands",
+          "heading": "A successor with a different stake gives the campaign a second act",
           "paragraphs": [
-            "I’d play the ferryman’s daughter next. She found the free crossing a fine idea while the courier was buying supper. She has a different opinion now that her father has to buy lamp oil for the landing. The first character’s success has become a genuine predicament for the second. Neither of them needed a prophecy, a family resemblance or a mysterious letter explaining why a sequel was necessary.",
-            "Write one line about who witnessed the original bargain. If only the mayor heard it, a shopkeeper should have a different account from a councillor who was in the chamber. Persistent characters and relationships help, but social knowledge is easy for an AI narrator to blur. A brief note at the moment of the promise gives the next session a concrete detail to build on."
+            "I’d play the apprentice next. She liked the uphill job when she thought she would be learning to read the weather. Now she has a debt, a cold house and people asking why the beacon was dark last Tuesday. The first hero’s virtue has become the second hero’s practical difficulty. That is more promising material than an almost identical replacement with the same sword and a different name.",
+            "You can prepare a successor without deciding who they will become. Introduce a beneficiary, a witness and a sceptic while the first character is alive. Give each a different reason to care about the hero’s work. If the hero survives, they make a richer supporting cast. If the hero dies, one is available to step forward for a reason already visible in play. Nobody needs to produce a previously unmentioned heir in the middle of a funeral."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A short inheritance note for the end of a scene",
+            "text": "Promise made: Keep the mountain beacon lit on clear nights.\nWho heard it: Lin, the apprentice, and Moren, the lamp-oil seller.\nWhat they disagree about: Lin promised labour; Moren believes she also guaranteed payment.\nDecision still open: Who signs for the next barrel if the observer fails to return?"
+          }
+        },
+        {
+          "heading": "Keep eyewitness knowledge separate from the public aftermath",
+          "paragraphs": [
+            "A dark tower is visible for miles. The reason its lamp went out might be known only to the observer and one apprentice. Write down who actually heard a bargain, besides what changed out in the world. Persistent characters and relationships help, but social knowledge is easy for an AI narrator to blur. A brief note at the moment of the promise gives the next session a concrete detail to build on.",
+            "On the first return to town, let two people disagree. A shopkeeper can reasonably believe the old keeper abandoned the post. The apprentice might have seen the empty oil drum and suspect something else entirely. If every NPC instantly knows the exact reason for the death, a human DM can return the scene to what each person saw. A little uncertainty gives the new lead something to discover besides the name on the gravestone."
           ]
         },
         {
-          "heading": "Ask what kind of loss sounds interesting",
+          "heading": "Choose the danger level while everyone still likes their character",
           "paragraphs": [
-            "Some groups delight in a dangerous campaign with a succession of short-lived protagonists. Other players spend names, portraits and an entire evening on one person they would dearly like to keep. Voyage’s range of game-master personalities lets the group choose a more forgiving or punishing tone. Make that choice while everybody still has their favourite character.",
-            "When death does happen, resist the urge to send in an identical replacement to finish the same job. Give the successor a practical interest in the unfinished business. The argument about who pays for winter lamp oil can do more to keep the courier alive in the fiction than an engraved statue."
+            "Some groups delight in a dangerous campaign with a succession of short-lived protagonists. Other players spend names, portraits and an entire evening on one person they would dearly like to keep. Voyage’s range of game-master personalities lets the group choose a more forgiving or punishing tone. Make that choice while everybody still has their favourite character. Anyone can enjoy a difficult encounter without wanting to audition a new lead every session.",
+            "When a character dies, give the group a minute to decide what they would like to carry forward. A relationship, a public work or a mistake can do more for the next chapter than a complete list of possessions. Then give the successor one decision the first hero would have hated. The apprentice might propose operating the beacon only on nights for which the valley pays. If the table starts arguing about that, the old observer’s life is still part of the game."
           ]
         }
       ],
@@ -515,9 +955,9 @@
     },
     {
       "slug": "voyage-or-isekai-zero",
-      "title": "Voyage or Isekai Zero for a character-driven campaign?",
+      "title": "Voyage vs Isekai Zero: a shared campaign or a branching solo story?",
       "category": "Comparison",
-      "summary": "Choose Voyage for the verdict the whole party must live with. Choose Isekai Zero for the conversation whose other ending you want to keep.",
+      "summary": "Choose Voyage for a group that wants to share the consequences of one ruling. Choose Isekai Zero for solo character drama where a single conversation can become two lasting timelines.",
       "date": "2026-12-01",
       "games": [
         "voyage",
@@ -525,23 +965,74 @@
       ],
       "sections": [
         {
-          "heading": "Start at the city gate",
+          "heading": "Voyage fits a regular party and Isekai Zero fits a branching solo serial",
           "paragraphs": [
             "For a regular group, I’d choose Voyage. For a solo story about two people who are very bad at telling each other the truth, I’d choose Isekai Zero. Both can handle a guard recognising your travelling companion at the city gate. The interesting difference comes when your companion gives a convincing performance and the guard remains unconvinced.",
-            "Voyage has a World Engine for checks and persistent state. Once the guard makes trouble, the party can bribe someone, run, bargain or look for another entrance. There is real social value in having a referee settle the first attempt. The player who carefully prepared the disguise gets to be disappointed with the roll without having to negotiate the result with their friends. A human host in DM Mode can still keep the exchange on course."
+            "Voyage gives that setback to the whole party. The next ten minutes might be spent arguing over bribery, retreat or who gets to speak next. Isekai Zero gives a reader the option of keeping that version while exploring another in which the companion tells the truth. Neither pleasure requires especially ornate prose. The important choice is who gets to decide which version of events the next scene will treat as real."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose an engine for the campaign you intend to run",
+            "columns": [
+              "Decision",
+              "Voyage",
+              "Isekai Zero"
+            ],
+            "rows": [
+              [
+                "Play with friends on one scheduled night",
+                "Private co-op with a host and an available human DM seat",
+                "Best considered for one player following a storyline and persona"
+              ],
+              [
+                "Keep an unwelcome outcome",
+                "Skill checks and persistent world state give the whole party a shared ruling",
+                "Enforcement depends on the rules and tools chosen for the storyline"
+              ],
+              [
+                "Explore mutually exclusive choices",
+                "The main attraction is following a shared campaign forward",
+                "Branch from a selected message and retain both conversations"
+              ],
+              [
+                "Repair a misunderstood motive",
+                "Use the human DM seat to steer an unfolding exchange",
+                "Edit the reply or the chapter summary where the error lives"
+              ],
+              [
+                "Budget a long session",
+                "Private host supplies usage; paid core and premium usage differ",
+                "Inspect costs per message and decide which model or media to use"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pick Voyage when a shared ruling makes disagreement easier",
+          "paragraphs": [
+            "Voyage has a World Engine for checks and persistent state. Once the guard makes trouble, the party can bargain, wait for a change of shift or look for another entrance. There is real social value in having a referee settle the first attempt. The player who carefully prepared the disguise gets to be disappointed with the roll without having to negotiate the result with their friends. A human host in DM Mode can still keep the exchange on course.",
+            "Look for the point at which the wording matters. If your companion means to answer a question truthfully while giving the wrong impression, a tidied-up line of narration might ruin a carefully played deception. A host can pause to ask the player what the guard actually heard. That is a more satisfying intervention than declaring that an unsuccessful disguise worked after all. It protects the line and leaves the ruling with the game."
           ]
         },
         {
-          "heading": "Two versions of one bad lie",
+          "heading": "Isekai Zero keeps both versions of a conversation playable",
           "paragraphs": [
-            "Isekai Zero gives a solo player a different pleasure. Branch from the moment the guard asks for a name. In one thread the companion admits to desertion. In the other, they give the dead captain’s name and let you decide how far to go along with it. You can return to both conversations, correct a poorly chosen word and inspect a chapter summary for a motive that has gone missing. I’d happily spend an evening on the same gate.",
-            "Some Isekai Zero storylines use Dungeon Mind to track stats and enforce rules. The author of the selected world matters. Read the premise and its rules before taking a beautiful portrait as evidence that the game has a dependable prison-break mechanic. Voyage’s narrator can also embellish what a player says. That matters more if the lie depends on an exact choice of words."
+            "Branch from the moment the guard asks for a name. In one thread the companion admits to desertion. In the other, they give the dead captain’s name and let you decide how far to go along with it. You can return to both conversations, correct a poorly chosen word and inspect a chapter summary for a motive that has gone missing. I’d happily spend an evening on the same gate.",
+            "This only works if you branch before the answer. Starting a new chat after the lie gives you a different problem to play with: whether the companion confesses later. Both are fine dramatic choices, and the difference is yours to keep. Some Isekai Zero storylines use Dungeon Mind to track stats and enforce rules. Read the chosen premise before relying on a dependable prison-break mechanic. A detailed portrait of the guard gives little away about how the creator handles a locked cell."
           ]
         },
         {
-          "heading": "The evening that follows",
+          "heading": "Voyage tracks a shared world. Isekai Zero lets you edit chapter summaries",
           "paragraphs": [
-            "A group that wants to remember the night everyone failed to get through the gate will get more from Voyage’s private hosting and shared outcome. A reader who wants to know which lie a companion could forgive will get more from Isekai Zero’s editable, branching history. Put that specific scene into your first session. You’ll know which game you want to open again well before you need to price its fanciest visual option."
+            "A prolonged Voyage campaign asks the game to preserve changes for a party. Did we use up the equipment on the first attempt? Did the guard witness the confrontation or only hear about it? Check both a resource and a relationship on the next visit. A purse retaining its balance is welcome, but poor evidence that the city’s entire watch can keep a secret.",
+            "A long Isekai Zero chat poses a different editing problem. A summary might say that the companion gave a false name and leave out the reason. Several chapters later the other characters may treat a protective lie as an act of cowardice. You can inspect and edit the relevant summary. If you like tending to that kind of continuity, it is a useful power. If you mostly want three friends to agree on what happened last Saturday, Voyage’s shared history and recaps are a better match."
+          ]
+        },
+        {
+          "heading": "Compare Voyage’s hosting cost with Isekai Zero’s per-message charges",
+          "paragraphs": [
+            "A Voyage host should test the settings the group wants in private play. The unlimited core allowance on eligible plans and the pool for higher-end options answer different spending questions. The free public server can give a good impression of the tempo of a party without telling you the exact cost of your private, voiced campaign.",
+            "An Isekai Zero reader should inspect an ordinary conversation’s usage details, including model and history, once the storyline has some length. Then decide whether to add generated art or narration. If you expect to spend most evenings reading dialogue in plain chat, an elaborate opening illustration tells you very little about the months ahead. Price the evening you actually want: a story four people will reminisce about together, or a quiet return to the lie you still cannot quite forgive."
           ]
         }
       ],
@@ -570,33 +1061,71 @@
     },
     {
       "slug": "deep-realms-lore-or-story",
-      "title": "Where an important fact belongs in Deep Realms",
+      "title": "Where to put story, lore and memory in Deep Realms",
       "category": "Guide",
-      "summary": "Give the ferry a home in world lore, put the broken rope in the scene, and let one borrowed whistle belong to the run where it changed hands.",
+      "summary": "Put a scene the player can act on in Story Text, facts shared by every run in World Lore, and this run’s unfinished business in the Memory Section. Reserve the Author’s Note for how the story should be written.",
       "date": "2026-12-01",
       "games": [
         "deep-realms"
       ],
       "sections": [
         {
-          "heading": "Write the broken rope first",
+          "heading": "Open with the problem the player can touch",
           "paragraphs": [
-            "If the player can do something about it right now, put it in the opening. The ferry rope trails in the water. Nell stands on the far bank holding the brass bell. In two sentences there is a place, a person and something wrong. A player can shout, wade in or go looking for whoever cut the rope. A paragraph explaining the town’s river trade would postpone all three.",
-            "Deep Realms separates story text from world lore. The first supplies the scene a reader experiences. Use the second for facts that should hold in another adventure in the same town. Who owns the ferry? Which bank has the winch? Does the crossing freeze shut in winter? Those details help the writer respond when somebody tries an unexpected route. Keep them brief enough that you can spot a contradiction later."
+            "The winter glasshouse is cold enough for frost to form inside the windows. The gardener has a lit match in one hand and a broken thermostat in the other. That is enough Story Text to start playing. Somebody can go for help, find a blanket for the lime tree or ask the gardener what she meant to set on fire. All three are questions worth putting to the writer.",
+            "The opening does a second job. A close third-person paragraph, a stage direction and a diary entry can introduce the same frost but invite quite different continuations. Write the opening in the form you would be happy to keep reading. Save the estate’s history for the moment when knowing it would change a decision. A player examining a broken thermostat has an excellent reason to ask who installed it."
           ]
         },
         {
-          "heading": "A whistle changes hands once",
+          "heading": "Put reusable answers in World Lore",
           "paragraphs": [
-            "Suppose a player lends Nell a brass whistle so she can signal from the far bank. That happened in this story. Putting it into the shared world lore would give another visitor a whistle they never owned and Nell no particular reason for having it. A better place is the current story’s Memory Section. Write “Nell borrowed Kit’s brass whistle at the ferry. She agreed to return it after the crossing.” That specifies the owner, the holder and the obligation.",
-            "Update the entry when she returns it. A second note saying Kit now has the whistle leaves the writer with two plausible statements and no clear order of events. Automatic Memory can help with the rest of the passage. It still pays to look after the one object the next scene depends on."
+            "A single Deep Realms world can support separate stories. Before adding something to World Lore, imagine a second player arriving six months earlier. Would the answer still be useful in their adventure? The west house gets its heat by pipes from the bakery. That fact can shape both games. A repair made at midnight by one player belongs to the story in which it happened.",
+            "Give distinct places, people and customs their own short entries. Write the part the next decision depends on. “The bakery valve heats both houses. Closing it saves fuel but kills the cuttings overnight” gives the writer a trade to work with. Five paragraphs about the wall tiles may be gorgeous, but hardly help it judge a repair. Deep Realms retrieves lore during generation, and the amount retrieved can change a turn’s cost. A tightly named entry also makes your own corrections easier later."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where to file four pieces of the same campaign",
+            "columns": [
+              "Information you need",
+              "Place to put it",
+              "Quick check"
+            ],
+            "rows": [
+              [
+                "A string of wet footprints leads away from the glasshouse.",
+                "Story Text",
+                "Can the player follow or inspect the prints on the first turn?"
+              ],
+              [
+                "The baker alone can shut off the estate’s main steam valve.",
+                "World Lore",
+                "Should the same person control the valve in a fresh adventure?"
+              ],
+              [
+                "Jo borrowed the gardener’s shears and promised to return them by Friday.",
+                "Memory Section",
+                "Would a fresh player find this loan surprising?"
+              ],
+              [
+                "Tell the scene in second person, with short, practical dialogue.",
+                "Author’s Note",
+                "Should this instruction still apply when everybody has left the glasshouse?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Record the owner, the holder and the next obligation",
+          "paragraphs": [
+            "The Memory Section earns its space when a decision changes what somebody can do next. Imagine Jo lends the gardener a bicycle to reach the bakery. “Jo: bicycle” is almost useless. Who can ride it to town this evening? Did Jo give it away? One plain sentence saying the gardener has borrowed Jo’s bicycle until the heating is back on settles both points. Add a witness only when their knowledge matters.",
+            "When the bicycle comes back, revise that sentence. A notebook containing both “the gardener has it” and “Jo has it” asks the narrator to settle a bookkeeping dispute of your own making. Keep a past event when it still carries a consequence. The repaired boiler may close the loan, while a bent wheel leaves a debt worth remembering. Automatic Memory can help with other events. The space shown for manual notes is affected by automatic memories as a story grows, which gives small, current entries a practical advantage."
           ]
         },
         {
-          "heading": "Take the ferry twice",
+          "heading": "Change the Author’s Note when the voice is wrong",
           "paragraphs": [
-            "Create a separate story in the same world, set before the loan. The winch should be on the familiar bank. Nell has no reason to talk about returning Kit’s property. If a borrowed whistle keeps appearing, look at the common lore before adding instructions telling the narrator to ignore it.",
-            "This little rehearsal also helps with cost. The amount of world lore retrieved during generation can affect the price. A single clear entry about the ferry earns its keep across many stories. A transcript of every crossing is expensive clutter the next visitor has to sail through."
+            "Suppose the game puts the bicycle in the right hands but every reply opens with a paragraph about the weather. Correcting ownership again will achieve very little. Use the Author’s Note for a direction such as “Open each scene with the first thing the viewpoint character handles.” Give it a few ordinary tasks to write, then decide whether you enjoy the result. A direction that improves an inspection can make a funeral sound absurdly busy.",
+            "Finally, start another story in the world. The connection to the bakery should be available there, while Jo’s loan should belong to the first game. Ask about the cold room in the fresh story and about the bicycle in the original one. If both go wrong, correct one field and repeat the same question. You will know which edit helped, and your next setting will take rather less explaining."
           ]
         }
       ],
@@ -619,30 +1148,85 @@
       "slug": "deep-realms-one-rule-world",
       "title": "Build a one-use theatre ticket in Deep Realms",
       "category": "Guide",
-      "summary": "One seat, one matinee, one ticket. Give a World Engine choice a consequence that survives a rewrite of the scene.",
+      "summary": "Make the button spend the ticket, give the narrator the resulting balance, and check a second performance, an ordinary question and a redo before adding a second rule.",
       "date": "2026-12-01",
       "games": [
         "deep-realms"
       ],
       "sections": [
         {
-          "heading": "Write the house rule first",
+          "heading": "One pass should buy one particular performance",
           "paragraphs": [
-            "At a tiny theatre the usher tears up each ticket at the door. Your player has one ticket to the matinee. They can ask who is playing the lead, read the programme, or hand over the ticket and go inside. Only one of those actions costs anything. That makes this little theatre a good first project for the World Engine.",
-            "Give the story a value for tickets remaining. Decide what the usher should do when it reaches zero. Perhaps the player can talk their way backstage after the show. Whatever you decide, the second visit is already more interesting because of a choice the player made on the first."
+            "Write the house rule on the back of an imaginary ticket. “Admit one person to the matinee.” A person who asks about the matinee still owns their ticket. A person who presents it has paid. A person who has paid can ask how long the interval lasts. They cannot spend the same ticket on the evening show. These are small distinctions, but the last two are precisely where a confident paragraph can send an adventure wrong.",
+            "Put this in a fresh practice world so you can restart freely. Write two or three lines of Story Text at the box office and give the player one ticket. Save the larger cast, a second currency and the theft of the evening takings for later. You can learn something from a discrepancy only if you know what should have happened."
           ]
         },
         {
-          "heading": "Let the usher tear the ticket",
+          "heading": "Make presenting the ticket an explicit action",
           "paragraphs": [
-            "Deep Realms can run Python before or after a continuation and display a choice tied to an action. Label that choice “Hand over the ticket.” Its action can check for a ticket, subtract one if the player has it, and record admission. Show the remaining count alongside the prose, where a player can check it.",
-            "Keep the usher’s dialogue separate from the transaction. “Would this ticket get me into the evening show?” should be a perfectly safe question to ask at the box office. If the narrator has to infer whether a ticket changed hands from the words alone, the player has to worry about the bill every time they open their mouth."
+            "A World Engine choice can supply its own action text. Give the button a plain label that tells the player when they are committing. The script below checks for its exact action. Typing that same sentence is equivalent to pressing the button. Any other input leaves the counter alone. This is intentionally a small vocabulary for the transaction. The player can still ask the usher questions in ordinary language.",
+            "Paste the example into the practice story’s World Engine editor. Its setup creates one ticket only when the story has no ticket value yet. It changes the value to zero on presentation and exposes the current state in the story hint. The next generation gets a short instruction describing the state. If you have existing hook functions in a more elaborate world, combine their work deliberately. Pasting a second function with the same name can replace behaviour you wanted to keep."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Python for a fresh matinee world",
+            "text": "if \"matinee_ticket\" not in data:\n    data[\"matinee_ticket\"] = 1\n\n\ndef pre_generate():\n    handover = \"I present my matinee ticket at the door.\"\n    if ui.action == handover and data[\"matinee_ticket\"] == 1:\n        data[\"matinee_ticket\"] = 0\n\n    if data[\"matinee_ticket\"] == 1:\n        status = \"One unused ticket. Matinee admission is pending.\"\n        ui.display(ui.Choice(title=\"Present matinee ticket\", action=handover))\n    else:\n        status = \"No unused tickets. This player's matinee admission is recorded.\"\n    ui.story_info = [status]\n    ai.enforce(status + \" The ticket covers only the matinee.\")"
+          }
+        },
+        {
+          "heading": "Give the narrator a receipt it can actually read",
+          "paragraphs": [
+            "An exact balance still needs an explanation. If the script reports only zero, the narrator might reasonably decide you are standing outside without a ticket. The receipt in this example distinguishes an unused pass from an admission already recorded for this player. Those two states are enough while the only way to lose the ticket is to use it. If you later let the player sell it, you need another state for a person who has no ticket and has never been inside.",
+            "Read the receipt after a turn that goes wrong. If admission is recorded but the usher keeps asking for payment, the fault lies in the connection between the state and the narration. If the state changed when all you did was ask a question, tighten the action handling. A player who types “Please take my ticket” will need the labelled control under this design. Tell them where it is. Teaching the rules on screen is kinder than quietly treating a perfectly reasonable sentence as a failed payment."
           ]
         },
         {
-          "heading": "Try for an encore",
+          "heading": "Check the same ticket through five different turns",
           "paragraphs": [
-            "Make one fresh attempt to enter the evening show, then redo the description of the matinee entrance in a separate check. The evening visit needs its own admission. Asking for a better description of a curtain going up should cost nothing. The engine exposes ui.redoing_generation for the latter case. Check the balance after each operation. If the player can ask a question, see the show once, and revise their entrance without paying twice, the usher has earned the rest of the cast."
+            "Use a new story for the first check. Ask about the lead actor and look at the hint. Then choose the ticket button and make a note of the admission status. Try a redo after payment and read the hint a second time. Rewriting the usher’s greeting should leave the player with the same admission. This small example sets a single value and ties the ticket to one performance, so a replay cannot subtract a second unit or buy another show.",
+            "The World Engine also exposes a redo indicator. That matters if you extend this into a ten-ticket book, where repeating a subtraction is a genuine loss. For a larger system, decide how a redone transaction should find its original receipt and test it separately. The one-pass implementation is a teaching example for a fixed entitlement. A purse, a return journey or a season pass deserves its own rules."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Acceptance checks for the one-ticket practice world",
+            "columns": [
+              "Move",
+              "Expected state",
+              "What to investigate if it differs"
+            ],
+            "rows": [
+              [
+                "Ask whether the matinee has an interval.",
+                "One unused ticket.",
+                "The payment check may accept casual mentions."
+              ],
+              [
+                "Choose Present matinee ticket.",
+                "Zero unused tickets and matinee admission recorded.",
+                "Check the choice action against the exact string."
+              ],
+              [
+                "Redo the entrance description.",
+                "The same matinee admission.",
+                "Separate repeated narration from a second charge."
+              ],
+              [
+                "Ask to see tonight’s show with that pass.",
+                "Zero unused tickets. No evening admission granted by the script.",
+                "Check the story instruction names the performance."
+              ],
+              [
+                "Start another practice story in the same world.",
+                "One unused ticket in the fresh story.",
+                "Check where the initial balance was set."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Use Save for a dialogue edit and test state after reinitialising",
+          "paragraphs": [
+            "The editor distinguishes Save from Reinitialize. Saving revised hooks preserves the existing in-memory values. Reinitialising runs setup code again. Deep Realms provides the data dictionary for values that should survive that operation. Notice the guard around the initial ticket: an unconditional assignment of one would refill the wallet each time setup ran. After editing the usher’s line, return to a spent-ticket game and check the hint before moving on. If an old admission survives a copy edit, the theatre is ready to rehearse its second scene."
           ]
         }
       ],
@@ -663,38 +1247,77 @@
     },
     {
       "slug": "deep-realms-generation-costs",
-      "title": "What are you paying for when you press Send in Deep Realms?",
+      "title": "What one press of Send can cost in Deep Realms",
       "category": "Feature",
-      "summary": "Start with one generation. Then decide which extras deserve a share of the evening’s writing budget.",
+      "summary": "Set Number of Generations to one for ordinary play. Price any extra passes against the passages you keep, and leave room for costs that depend on the lore or images a scene needs.",
       "date": "2026-12-01",
       "games": [
         "deep-realms"
       ],
       "sections": [
         {
-          "heading": "The ten-generation surprise",
+          "heading": "Count the generations inside a single press",
           "paragraphs": [
-            "I’d check Number of Generations in Deep Realms before touching the model selector. Set it to ten and one press of Send requests ten generations. The play screen says credits come off as each one completes. Ten can be a reasonable choice for a writer auditioning endings. It’s an expensive setting to discover halfway through a conversation you wanted to read one reply at a time.",
-            "Start at one. Pick a short scene you actually want to play, note the credit balance and leave it alone for a few exchanges. At the end, count the passages you kept. A cheap paragraph you rewrite three times has already cost you three interruptions. Price per generation misses that cost."
+            "A generation is a unit of work. Send is a button. It is quite possible to press the button once and ask Deep Realms to generate ten times. The Number of Generations control determines how many times it runs, and credits are deducted as the work completes. A writer might deliberately use that for a long continuation. It is a poor setting to inherit when playing a detective who wants to stop after the witness’s first answer.",
+            "Start with one generation. Check the help beside the selected model, note the balance and play a scene of a length you would normally read. Keep an eye on how many passages survive into the draft. If a conversation routinely needs another attempt because the narrator makes the protagonist confess too early, the main cost is the pattern of unwanted confessions. A low price on the model picker tells you little about the cost of the scene you actually wanted."
           ]
         },
         {
-          "heading": "Where I’d spend the difference",
+          "heading": "Pay for a rewrite only when you can name its job",
           "paragraphs": [
-            "A long speech by a recurring character is a good place to try refinement. It runs additional passes over a draft. Read the result beside the first version and look for the particular thing you care about. Does the mayor still sound like someone asking a favour they cannot admit they need? A cleaner paragraph that loses that hesitation would be the worse bargain."
+            "Enhanced Output rewrites a generated passage. Its guidelines give you a place to specify what the rewrite should improve. If the narrator keeps deciding the protagonist’s next move, first try the play screen’s Adventure Mode and keep the player’s action narrow. If you still need a rewrite, ask for a particular boundary, such as stopping as soon as the witness has answered. Read the next few replies with that single change in mind. A sentence the player can act on is a useful result even if the paragraph is shorter.",
+            "Refinement goes through critique and revision. It fits a confrontation you want to get right more naturally than a sequence of questions at a ticket counter. Capability Boost takes another approach on models that offer it, generating several continuations to choose from internally. Both can add time and credits. Switching them all on together makes it difficult to tell which option earned the improvement. Keep a copy of the input and settings so you can repeat a comparison on a scene that asks the same sort of work."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which spending control fits the problem you can see?",
+            "columns": [
+              "Problem in the draft",
+              "First control to inspect",
+              "What would justify extra spending?"
+            ],
+            "rows": [
+              [
+                "The game continues after you want to take a turn.",
+                "Number of Generations and output length.",
+                "A longer passage gives you another decision you actually want to read."
+              ],
+              [
+                "The character keeps doing things you never requested.",
+                "Adventure Mode, then Enhanced Output guidelines.",
+                "A rewrite consistently leaves the next player decision open."
+              ],
+              [
+                "A polished speech still has the wrong emotional turn.",
+                "Refinement Iterations.",
+                "The revised scene preserves the speaker’s motive and needs fewer redos."
+              ],
+              [
+                "A person, place or object looks different in every illustration.",
+                "Image Generation and Visual Consistency.",
+                "Recognisable art matters to the scene and the added wait feels acceptable."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A longer answer can cost more without filling its allowance",
+          "paragraphs": [
+            "Output Length Boost gives the model room to write more. It can still stop early. Deep Realms explains the extra base-model charge as 20 percent of the base cost for each step above one. Suppose the base were ten credits. At setting three the length addition would be four credits per generation. That is an illustrative calculation for this control alone, before any other charges. It buys capacity, with no promise of twice as many useful sentences.",
+            "Some costs depend on what the game needs that turn. World lore carries a variable charge according to the material retrieved. Visual Consistency can add both processing time and a dynamic cost when generating images. A conversation that stays in the same office and a chase through four districts can draw differently on the same setting. I would compare the two separately before quoting anyone an average for the whole campaign."
           ]
         },
         {
-          "heading": "Would you buy another portrait?",
+          "heading": "Budget for the passages that survive editing",
           "paragraphs": [
-            "An illustration poses a different question. Consistent portraits can be worth the extra generation time when you are introducing a cast. Two friends finishing the same conversation in the same room probably don’t need another portrait. You can spend the saving on the scene that comes after dinner."
-          ]
-        },
-        {
-          "heading": "Leave room for the last page",
-          "paragraphs": [
-            "Read the help for your selected model before switching on Memory Boost or changing output length. Settings differ, and the amount of lore retrieved can complicate an advance estimate. I’d carry a small reserve into the final scene. Running out of credits one answer before a character finally tells the truth is a poor way to choose a chapter break."
-          ]
+            "Use a simple piece of arithmetic at the end of a scene. Divide the balance spent by the number of passages you would keep in a readable version. As a worked example, forty credits for ten passages gives four credits per passage. Keep only five of them and that figure becomes eight. Repeat the exercise after changing one control. A more expensive model or a rewrite can make sense if it actually reduces discarded work. The result belongs to this project, these settings and your own taste.",
+            "A different reader may care more about time. If you could repair a stray line of dialogue in fifteen seconds, a lengthy second pass might be a bad bargain even when it costs very little. Reserve a few turns for the final exchange before commissioning another set of portraits. A campaign notebook with a finished scene and one good image is something you can hand to a friend."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Copy this into a note before comparing two settings",
+            "text": "Scene and goal:\nModel and settings:\nOne control changed:\nCredits before and after:\nMinutes spent waiting or editing:\nPassages generated / passages kept:\nMost common reason for discarding a passage:\nCredits spent ÷ passages kept:\nSetting I would use for the next similar scene, and why:"
+          }
         }
       ],
       "sources": [
@@ -718,9 +1341,9 @@
     },
     {
       "slug": "deep-realms-vs-infinite-worlds",
-      "title": "Deep Realms or Infinite Worlds for a custom mystery?",
+      "title": "Deep Realms vs Infinite Worlds for building a playable mystery",
       "category": "Comparison",
-      "summary": "If your mystery depends on a lock that opens exactly once, I’d reach for Deep Realms. For a cast full of incompatible alibis, I’d begin in Infinite Worlds.",
+      "summary": "Choose Deep Realms to script exactly when a clue changes hands. Choose Infinite Worlds to manage a cast, its secrets and the evidence the storyteller sees in one world editor.",
       "date": "2026-12-01",
       "games": [
         "deep-realms",
@@ -728,23 +1351,74 @@
       ],
       "sections": [
         {
-          "heading": "How should the desk open?",
+          "heading": "Build a lock in Deep Realms or a cast of suspects in Infinite Worlds",
           "paragraphs": [
-            "A clerk has vanished. His desk is locked, and his assistant swears she saw him leave. Before picking an engine, decide which part of this scene you most want to build. The desk needs a reliable answer to a small question. The assistant needs enough room to give an unreliable answer to a large one.",
-            "Deep Realms is my pick for building the desk. A Python hook can check whether the player has the key, change the lock state and make that result available to the next continuation. It leaves space for a botched search or an unexpected conversation without giving the model the last word on whether the drawer is open. If you ask the AI to infer a successful search from a paragraph instead, you give up some of that certainty."
+            "A witness improvising an unconvincing excuse can make for a very good scene. A locked drawer spontaneously opening because the player says they already have the key can spoil an entire evening. Before choosing a mystery engine, I’d decide which error the game absolutely has to prevent. The distinction matters because these two tools give you different places to enforce a decision and different ways to repair an answer.",
+            "Deep Realms suits an author who wants a hard boundary between a rule and the words describing it. Infinite Worlds is my choice for the author who already has little biographies of all six suspects and would like a place to put them. Both let you go beyond those starting points. Infinite Worlds can run scripted rules. Deep Realms can produce an excellent exchange with a reluctant assistant. It’s the work you’ll spend Tuesday night doing that differs."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "World-building decisions for a fixed-solution mystery",
+            "columns": [
+              "Decision",
+              "Deep Realms",
+              "Infinite Worlds"
+            ],
+            "rows": [
+              [
+                "Lock the evidence",
+                "Use Python hooks, a saved value and an explicit choice to release the letter.",
+                "Use a tracker with a trigger or PawScript when exact ownership matters."
+              ],
+              [
+                "Separate the accounts",
+                "Write relevant lore and decide which facts the continuation receives.",
+                "Organize character information, concealed turn information and tracker visibility in the world."
+              ],
+              [
+                "Handle a mistaken accusation",
+                "A hook can leave the solution untouched while the narrator writes a consequence.",
+                "Keep the agreed solution in design material and inspect whether suggestions disclose it."
+              ],
+              [
+                "Repair during a playtest",
+                "Edit the available story text or the rule that allowed the bad transition.",
+                "Storyteller Mode can edit the current turn or running design. New runs use the source design."
+              ],
+              [
+                "Best first project",
+                "One physical puzzle whose possible states you can enumerate.",
+                "Three witnesses with overlapping knowledge and a small list of persistent facts."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Deep Realms can make opening the desk a one-time event",
+          "paragraphs": [
+            "Say the missing clerk kept a letter in a locked desk. In Deep Realms you can use the World Engine’s Python hooks to give the desk a state and the key a holder. A choice tied to an action can check both conditions before moving the letter into the investigator’s possession. An author writing that rule can also decide what happens on the second attempt: an empty drawer with a fresh scratch in it makes a better answer than a second copy of the letter.",
+            "The hard part is deciding which words count as an action. “I wonder who unlocked the desk” contains most of the same words as an attempt to open it. If the script asks the AI to decide whether something happened, you've reintroduced interpretation exactly where the case needed certainty. Tie the irreversible event to an explicit interaction. Leave the assistant free to lie about the scratch, offer a bribe or walk out. Those are worthwhile places for a language model to surprise its author."
           ]
         },
         {
-          "heading": "Interviewing the assistant",
+          "heading": "Infinite Worlds gives the alibis a home in the campaign",
           "paragraphs": [
-            "I’d choose Infinite Worlds for a mystery that lives in interviews. Write what the assistant saw, what she believes and what she has agreed to conceal. Use the world’s instructions and concealed information to keep that material available to the storyteller. Add one tracked item for the current holder of the key. You get a useful case file without having to implement an inventory system first.",
-            "Infinite Worlds also gives a keen author triggers and PawScript. If the key must change hands under an exact condition, disable automatic AI updates for its tracker and make the trigger responsible. Once someone starts your mystery, that game holds its own copy of the world. Fixing an alibi for new players won’t quietly repair a friend’s half-finished interrogation."
+            "The assistant saw someone leave the office at dusk. The driver who collected that person saw their coat but never their face. On paper these accounts fit together neatly. In improvised dialogue they can converge into two eyewitness identifications by the time the investigator reaches the garage. Infinite Worlds lets you put a distinction like that into character material and keep concealed information alongside the turn. Its storyteller receives recent turns and a summary of older events, so the exact wording of a remote interview may eventually drop out of the recent dialogue.",
+            "A short record of the driver’s limited view is worth more here than a sumptuous description of the car. Reserve a tracker for a fact that has to remain inspectable, such as the current holder of the office key. Declare its visibility deliberately. If you give the storyteller access to a secret, you still need to explain which people could have learned it. The visibility setting governs access to the field. A witness still needs a reason to know what it contains."
           ]
         },
         {
-          "heading": "Give the player permission to be wrong",
+          "heading": "Let scripts settle ownership and testimony remain disputable",
           "paragraphs": [
-            "For either version, ask a friend to accuse the assistant before finding the key. The interesting result is an angry witness, a lost opportunity or a worse relationship. If the assistant becomes guilty simply because the player said so, the case needs more work. I’d make that accusation my first test, well before commissioning portraits of the suspects."
+            "For a fixed-solution case, give the two kinds of evidence different jobs. A dated receipt in the player’s possession should be available when needed. A bookkeeper’s claim that the receipt is genuine can be mistaken. In Infinite Worlds a trigger or PawScript can own the transfer of the receipt, with automatic AI updates disabled for that field. In Deep Realms you can keep the transfer in a story-level value and pass its outcome to the narration. Neither arrangement needs to prewrite the interrogation.",
+            "If every remark must match a plotted answer, prepare for some work in either editor. An innocent guess may be echoed back as truth, and a suggested action can reveal something the investigator hasn't discovered. Read the choices offered after a scene as carefully as the scene itself. A menu that proposes confronting the *real* thief is a spoiler even when every witness kept quiet."
+          ]
+        },
+        {
+          "heading": "Test an innocent accusation before inviting the first detective",
+          "paragraphs": [
+            "Ask a friend who hasn’t read the solution to accuse the assistant before opening the desk. In a fair version they can damage the relationship, frighten the witness or lose access to the room. Their accusation alone should leave the contents of the drawer and the identity of the culprit intact. Let the tester describe the reasoning in their own words. An unexpected but sound deduction might be the best thing your mystery produces.",
+            "If the drawer misbehaves, choose the engine whose rule you can inspect and repair. If every interview sounds as if the same person is answering, choose the one in which you enjoy editing the cast. I’d also start a fresh test whenever I change a published Infinite Worlds alibi. An existing run has its own copy of the design, and the driver in that run may still give the old alibi."
           ]
         }
       ],
@@ -777,32 +1451,60 @@
     },
     {
       "slug": "isekai-zero-summarize-a-chapter",
-      "title": "The motive a recap can lose in Isekai Zero",
+      "title": "How to edit an Isekai Zero chapter without losing the motive",
       "category": "Guide",
-      "summary": "Chapter summaries make long chats easier to carry forward. Here’s how to keep a character’s reason for saying yes.",
+      "summary": "Condense twenty messages into a chapter, then restore the motive, witness and unfinished promise behind its most important decision. Recheck those details when ten chapters become an arc.",
       "date": "2026-12-01",
       "games": [
         "isekai-zero"
       ],
       "sections": [
         {
-          "heading": "Read the invitation twice",
+          "heading": "Summarize the facts the next scene will actually use",
           "paragraphs": [
-            "Imagine your court musician agrees to play at a ball. A chapter recap that says “The musician accepted an invitation to perform” sounds perfectly accurate. It also leaves out why the musician took the job. They need to get past the guard on the west stairs. Give the narrator only the first sentence and you can spend a pleasant evening discussing the orchestra while the plot waits upstairs.",
-            "Isekai Zero’s summarization tool, in the chat settings, condenses twenty messages into a chapter. Read the result while the bargain is still fresh in your head. The tool lets you edit or regenerate the chapter. If one motive is missing from an otherwise good recap, I’d edit the sentence. Regenerating makes you check all the good details again."
+            "Imagine your court musician agrees to play at a ball. A recap that says “The musician accepted an invitation to perform” sounds accurate. It leaves out the reason the next scene exists: the musician took the job to get past the guard on the west stairs. Give the narrator only the first sentence and you can spend a pleasant evening discussing violin solos while the plot waits upstairs.",
+            "A good test for a recap is to imagine the first choice after it. If you know where the musician will want to sit and whom they might try to avoid, the recap carries enough of the bargain. You can usually lose the colour of the invitation. Keep it if the colours distinguish real invitations from forgeries. A detail earns its place by changing what a character can do or reasonably believe."
           ]
         },
         {
-          "heading": "Write the version the characters know",
+          "heading": "Open each twenty-message chapter while the bargain is fresh",
           "paragraphs": [
-            "For the musician, two sentences will do. “The musician accepted the ball engagement to reach the west stairs. They believe a guard still watches the landing.” Both belong in the record even if you, as author, already know the guard has left. The musician’s mistaken belief should still shape the route they choose through the ballroom.",
-            "Check promises, witnesses and unfinished business the same way. Who agreed to wait outside? Who actually heard the promise? A list of names is less useful here than one sentence connecting the right two people."
+            "In the chat settings, open the summarization tool. Isekai Zero builds a chapter from twenty messages. Selecting a chapter lets you inspect, regenerate or edit its text. Read one chapter before condensing several more. If you catch a missing name while the conversation is familiar, repairing it takes a sentence. Hunting through a long history to find which of two guards heard a promise is a less agreeable use of the evening.",
+            "Read once for the outcome and once for its limits. Saying yes to an invitation doesn’t mean the musician performed, got past the guard or found what they were looking for. If the recap quietly turns a plan into an accomplished act, remove the invented result. The next narrator still has a staircase, a guard and an interesting decision to work with."
           ]
         },
         {
-          "heading": "When ten chapters become one arc",
+          "heading": "Edit one missing motive and regenerate a genuinely garbled record",
           "paragraphs": [
-            "With ten chapters available, the tool can condense them again into an arc. Could someone reading just the summary explain why the performer wants a seat near the west door? After resuming play, you can inspect a message’s usage details if cost was the reason you summarized. The selected model and caching also affect the bill, so one cheaper reply tells you less than whether the story still gets the musician upstairs."
+            "For a chapter that mostly works, an edit is the economical choice in attention. Add the purpose of the performance, who overheard the acceptance and which part remains unresolved. Regenerating a polished but incomplete recap gives you a different version to proofread for every other fact. I’d regenerate when the actors are mixed up across several sentences or when the summary has chosen the wrong scene as its centre of gravity.",
+            "Preserve disagreement where it belongs. The musician believes the guard will be at the landing. The host believes the guard has left early. You can record both positions. Replacing them with an omniscient sentence about where the guard really is saves a few words and gives away a reveal the player might have enjoyed."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A chapter record that keeps a motive and a mistaken belief",
+            "text": "Mira accepted the quartet engagement so she can reach the west stairs during the interval. Ivo overheard her acceptance but has no idea why she wants the job. Mira still expects a guard at the landing. She has promised to return the borrowed key before sunrise. The key has not yet been used."
+          }
+        },
+        {
+          "heading": "A ten-chapter arc needs another continuity edit",
+          "paragraphs": [
+            "Ten chapters can become an arc. This second compression can drop a small fact that survived every individual chapter, especially when eight chapters passed between a promise and its deadline. Before generating the arc, note a few outstanding debts, unreturned objects or assumptions that could still affect play. Compare the arc against that short list. Leave resolved business out unless its consequences are still with the character.",
+            "Resume with an ordinary action, such as asking the host where the quartet should set up. You want the character’s motive to influence the answer without feeding the whole explanation back in. If the narrator misses once, inspect the saved text before editing again. It helps to know whether the motive disappeared from the chapter or was present and simply didn’t influence this generation."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "Three checks before accepting an arc",
+            "items": [
+              "Find one promise made early and payable late. Confirm both the debtor and the deadline survive.",
+              "Locate one character who was wrong. Make sure the arc preserves what they believed at that point.",
+              "Find the most recent owner of a disputed object. Confirm the arc does not return it to its original holder."
+            ]
+          }
+        },
+        {
+          "heading": "Use the message receipt to judge the cost change",
+          "paragraphs": [
+            "Open the usage details on a reply before and after summarizing. Compare the same model and roughly similar replies. A long generated speech costs differently from a short aside, and cached context can change the charge as well. A cheaper reply is welcome. Keeping a useful, compact record also gives you a better chance of getting the musician all the way to those stairs."
           ]
         }
       ],
@@ -825,25 +1527,69 @@
       "slug": "isekai-zero-branching-dialogue",
       "title": "Keep both answers to a difficult question in Isekai Zero",
       "category": "Guide",
-      "summary": "A branch can keep the confession and the lie. Choose the message where their histories still agree.",
+      "summary": "Branch from the last message the two outcomes share. Use editing and redos for repairs, and save both chats when the choice itself is worth revisiting.",
       "date": "2026-12-01",
       "games": [
         "isekai-zero"
       ],
       "sections": [
         {
-          "heading": "Where the two stories separate",
+          "heading": "Branch from the question to keep the confession and the lie",
           "paragraphs": [
-            "Imagine an old friend asks whether you opened a letter meant for them. You want to admit it. You also want to see how long you can live with the lie. Open the controls on the friend’s question and choose Create Branching Message. Isekai Zero makes a new chat that includes the conversation up to the message you selected. You still have the original conversation.",
-            "The choice of message matters more than the button. Branch from your confession and both versions will contain it. That’s exactly right if you’re deciding whether to apologize afterward. It’s one message too late if you want to deny opening the envelope.",
-            "In one version, admit that you read the letter and name the line you wish you hadn’t seen. In the other, hand it back unopened and ask where it came from. For a fair comparison, leave the persona, model and writing style alone for a little while. A quieter narrator can make the lie feel more convincing for reasons that have nothing to do with the friend.",
-            "I’d follow each route at least as far as the friend’s next request. Whether they still trust you to deliver a second envelope is a more interesting consequence than whether their first reply says “furious” or “disappointed.”"
+            "An old friend asks whether you opened a letter meant for them. You want to admit it. You also want to see how long you can live with the lie. Open the controls on the friend’s question and choose Create Branching Message. Isekai Zero starts a separate chat containing the conversation up to the selected message. The original conversation still has a future of its own.",
+            "Selecting the question is what makes this particular experiment work. Branch one message later, after you admitted opening the envelope, and the confession is part of both histories. That is exactly the right place for a different question: what if you apologize, or insist you had every right to read it? It is too late for a story about keeping the envelope secret. Scan the last exchange before you start generating a second life for it."
           ]
         },
         {
-          "heading": "When a branch is too much",
+          "heading": "A redo replaces one reply and a branch keeps two futures",
           "paragraphs": [
-            "Fix a spelling mistake with Edit. Redo a reply if the narrator mistook the letter for an invitation. Keep two chats for the choice you care enough about to return to. Save Message gives you a quick way back to a particular exchange. Before resuming a long branch, glance at its own chapter summary. An apology made in the confession chat belongs to a different friendship."
+            "A misspelled name is a poor reason to maintain a whole second conversation. The message editor can fix a name or an AI reply. Redo can generate another version of the latest response. There is also a control that takes what you type as instructions for how to redo the message. That is useful when the character heard the wrong word or the narrator skipped over the action you wanted to play.",
+            "Save Message gives you a way back to a particular exchange. Saving the friend’s question makes it easier to find later, but it doesn't itself create an alternative history. Decide whether you need a bookmark, a correction or a second set of consequences before choosing the control. Long-running chats can accumulate enough forks that finding the version you wanted becomes a game of its own."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose an Isekai Zero control for the change you want",
+            "columns": [
+              "What needs to change",
+              "Control",
+              "What to check afterward"
+            ],
+            "rows": [
+              [
+                "A name in an existing exchange",
+                "Edit Message",
+                "The speaker and all stated actions still make sense."
+              ],
+              [
+                "The final generated reply misread your action",
+                "Redo, optionally with instructions",
+                "The replacement begins after the correct player action."
+              ],
+              [
+                "You need a quick route back to a turning point",
+                "Save Message",
+                "You can find the original exchange again."
+              ],
+              [
+                "Two incompatible decisions both deserve a future",
+                "Create Branching Message",
+                "The final copied message precedes the disagreement."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Change the player's decision before changing the model",
+          "paragraphs": [
+            "In one version, admit to reading the letter and name the line you wish you hadn't seen. In the other, say that the envelope was still sealed when you found it. Keep the model, persona and writing style the same while you compare. A quieter narrator can make the lie feel more convincing for reasons that have nothing to do with the friendship.",
+            "Give the friend room to act. You can continue a scene without supplying another player action, or put a short response in character and see what they do with it. If you follow the confession with an out-of-character instruction demanding forgiveness, you’ve already decided most of the consequence. Let the friend decide whether to entrust a second letter to the same courier. That choice tells you more about the relationship than a particularly eloquent adjective in the first reply."
+          ]
+        },
+        {
+          "heading": "Keep later apologies and chapter summaries with their own branch",
+          "paragraphs": [
+            "When you return a week later, reread the saved exchange and the current chat’s recap. In one branch the friend may know the contents have leaked. The friend in the other branch could still be entirely in the dark. Give each version one distinguishing line in your own notes if the chats look alike. “Still trusted to deliver the second letter” is much more useful than “good ending.” You might change your mind about which ending is good.",
+            "If a branch behaves as if the confession happened in both, first check where you forked. Next check any reminder or chapter text you’ve supplied in this chat. Finally, consider whether the friend reached a reasonable suspicion from a different clue. Suspicion is a lovely consequence of a lie. A friend quoting a confession never made in this timeline is a continuity problem. Only the latter calls for a repair."
           ]
         }
       ],
@@ -864,32 +1610,71 @@
     },
     {
       "slug": "isekai-zero-visual-novel-assets",
-      "title": "Stage a bookshop scene in Isekai Zero’s Visual Novel Mode",
+      "title": "Build an Isekai Zero visual novel scene with three images",
       "category": "Guide",
-      "summary": "One background and two portraits are enough to find out whether a reader can follow a conversation without looking at the speaker labels.",
+      "summary": "Start with one room, two transparent portraits and distinct captions. Turn on generated voices and artwork only after an ordinary exchange reliably picks the right pictures.",
       "date": "2026-12-01",
       "games": [
         "isekai-zero"
       ],
       "sections": [
         {
-          "heading": "Set the scene with three images",
+          "heading": "Three images can tell you whether the scene is readable",
           "paragraphs": [
-            "For a first visual novel, give the bookshop owner a problem small enough to fit on the counter. A regular has returned the wrong journal. The owner recognizes the handwriting. The customer realizes what they have done. Nobody has to move an inch for the scene to change.",
-            "Use one picture of the shop as your background. Put each speaker in a separate foreground image. The creator guide recommends transparent PNGs for those portraits. If the counter and shelves are already painted behind each face, changing speakers can feel like jumping to another shop every few lines."
+            "Give a bookshop owner a problem small enough to fit on the counter. A regular has returned the wrong journal. The owner recognizes the handwriting. The customer realizes what they have done. Nobody has to move an inch for the scene to change. It’s a better first Visual Novel Mode test than an escape across seven districts, where a wrong picture could be the setting, speaker or action recognition going astray.",
+            "Prepare one background of the counter and separate portraits of the owner and customer. Transparent PNGs let the foreground sit over the same shop. If every portrait comes with its own shelves, switching speakers can look like moving the conversation to another building. Look at the images at phone size before using them. A tiny change in an eyebrow that conveys everything on your monitor may disappear by the time the reader sees it."
           ]
         },
         {
-          "heading": "Give the pictures cues the text can use",
+          "heading": "Caption a visible cue that can occur naturally in dialogue",
           "paragraphs": [
-            "Caption the setting with a description you would naturally put in the story, such as “the narrow counter in the secondhand bookshop.” For a portrait, identify the character and the expression the image actually shows. “Mara looks down, embarrassed” gives the system a better cue than a paragraph explaining how Mara got hold of the journal.",
-            "Let the owner greet Mara, then let Mara recognize the handwriting. Watch what happens to the setting and foreground at that turn. If the background keeps changing while the pair stand still, inspect the setting captions. If the wrong expression appears, compare that portrait’s caption with the words used at the reveal. A small caption edit can save the cost of drawing the same face again."
-          ]
+            "Describe the place or expression each image actually depicts. “Narrow counter at the back of the secondhand bookshop” gives the scene a recognizable setting. “Mara looks down, embarrassed” ties a visible reaction to a particular person. A caption that includes the stolen journal’s whole history offers many ways to match, most of them unrelated to the picture.",
+            "Now write the exchange without mentioning pictures. Perhaps the owner opens the cover and Mara asks for the book back without meeting the owner's eye. Would a reader recognize the corresponding image without knowing your plan? If the caption requires the narrator to reproduce an obscure phrase word for word, try a simpler caption before commissioning a replacement portrait. The match can still be imperfect, so judge the result on a short run of exchanges."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A three-asset brief for the bookshop test",
+            "text": "Background: Narrow secondhand bookshop. A single wooden counter separates the owner from the customer.\nForeground 1: Jo, the owner, looks up calmly from an open book. Transparent background.\nForeground 2: Mara looks down and averts her eyes. Transparent background.\nCue for the first switch: Jo opens the journal to the dedication. Mara asks if she can have it back."
+          }
         },
         {
-          "heading": "What’s worth generating?",
+          "heading": "Enable Visual Novel Mode with the supplied assets first",
           "paragraphs": [
-            "Visual Novel Mode offers generated narration and can fill gaps in the artwork. Those options use credits. Begin with the supplied portraits, your shop and the text. If the whole scene works until Mara looks up, you have a specific reason to add one expression. Buying a second bookshop would add variety. It wouldn’t help the reader see what Mara has just understood."
+            "Open settings, find Play Mode and select Visual Novel Mode. For the first pass, leave voice narration and automatic creation or editing of backgrounds and characters off. This gives you a baseline with your own three assets. A missed portrait is easier to diagnose when the system has not invented another face for the same person in the meantime.",
+            "Start with a greeting, switch speakers, then reveal the journal. Make a note of the first point at which the wrong image appears. If it is already wrong at the greeting, the dramatic reveal is innocent. Compare the character names, captions and the wording of that first line. If everything works until a reference to the railway station changes the picture, check whether you accidentally described a move to the station when the owner was merely talking about it."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Fix the first visual mismatch before changing the whole scene",
+            "columns": [
+              "What you see",
+              "First thing to inspect",
+              "Isolate it with this line"
+            ],
+            "rows": [
+              [
+                "Shop disappears during a reminiscence",
+                "Wording that treats a remembered place as the present location",
+                "“Still at the counter, Jo describes the station.”"
+              ],
+              [
+                "Customer’s face appears when the owner speaks",
+                "Character labels and overlapping caption cues",
+                "“Jo, the owner, asks for the receipt.”"
+              ],
+              [
+                "New expensive images arrive during a static scene",
+                "Auto-create and auto-edit settings for characters and backgrounds",
+                "Replay a brief exchange with those settings off."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pay for the one missing effect the reader will notice",
+          "paragraphs": [
+            "Automatic background creation has a clear job if Mara leaves the shop. Editing the existing background makes sense if she stays until the light changes. The guide distinguishes those settings and notes that editing a background can cost more than creating one. Likewise, a generated expression might earn its keep at the moment Mara recognizes the handwriting. A polite greeting can use a portrait the reader already knows.",
+            "Voice is a separate choice. Listen to the reveal once before enabling automatic playback for new messages. A pause before the owner gives the journal back may be more intelligible as a line break than a performed pause. If the scene already reads well in silence, spend the next bit of your budget on the one expression or location your test showed was missing. You have a functioning visual novel to build on either way."
           ]
         }
       ],
@@ -910,38 +1695,82 @@
     },
     {
       "slug": "infinite-worlds-track-a-debt",
-      "title": "Let an Infinite Worlds shopkeeper remember the change",
+      "title": "Build an Infinite Worlds debt tracker that survives a promise",
       "category": "Guide",
-      "summary": "Build a twelve-coin debt, repay five, then try promising the rest. The promise should make for good dialogue and leave seven coins outstanding.",
+      "summary": "Give the debt a numeric field, choose one mechanism to update it and test actual payment separately from a promise. The amount should stay exact even when the shopkeeper changes their mind.",
       "date": "2026-12-01",
       "games": [
         "infinite-worlds"
       ],
       "sections": [
         {
-          "heading": "Give the debt its own place on the sheet",
+          "heading": "Name the outstanding balance before creating its tracker",
           "paragraphs": [
-            "Suppose a lantern maker lets your character take a light home on credit. The next visit is much better if the shopkeeper can ask for seven coins with absolute confidence. Start with a numeric tracked item named “Owed to the lantern maker” and an initial value of twelve. “Coins” alone is too easy to confuse with cash in the player’s pocket.",
-            "Decide who gets to see the balance. A player-facing value makes sense for an ordinary bill. You might hide a repayment counter if it measures the patience of a lender the character barely understands. Either way, the narrator having access to the figure gives no other character a reason to know it. A stranger at the inn still needs to see the receipt."
+            "Suppose a lantern maker lets your character take a light home on credit. The next visit is much better if the shopkeeper can ask for seven coins with absolute confidence. Start with a numeric tracked item named “Owed to the lantern maker,” with an initial value of twelve. “Coins” alone is too easy to confuse with cash in the player’s pocket. Choose a short, unique variable name if a PawScript will need to read it.",
+            "Put the units and direction in the description: a payment reduces the amount still owed. A new purchase on credit increases it. Decide whether zero closes the account or just leaves it empty for next time. Those details may feel overcareful for twelve coins. They become less fussy when a later storyteller has only a summary of the original purchase and a player asks for a second lantern."
           ]
         },
         {
-          "heading": "Who has the pencil?",
+          "heading": "Give exact arithmetic to one updater",
           "paragraphs": [
-            "For a debt that affects play, give a trigger or PawScript responsibility for payments and switch off the tracker's automatic AI updates. Otherwise two parts of the game can try to make sense of the same five coins. A meticulously written description won’t help if both subtract them."
+            "Infinite Worlds can let the storyteller update a tracker from the developing fiction. That can suit a field whose meaning is a judgment, such as a shopkeeper’s attitude. For a debt that determines what a player can afford, I’d use a trigger or PawScript, then turn off automatic AI updating for that tracker. You can have the narrator describe a payment and a rule settle the money without asking both of them to write the balance.",
+            "Specify a distinct event for payment. Handing over five actual coins and offering to pay five after dark share nearly all their vocabulary. If your rule depends on an interpreted event, keep an eye on how it tells those two acts apart. A deliberate payment choice makes that distinction easier to check. The shopkeeper can still threaten to cut off credit, ask about a missing customer or forgive part of the debt. Give forgiveness its own operation if it is allowed to change the amount."
           ]
         },
         {
-          "heading": "Three visits to test the ledger",
+          "heading": "Set visibility for the player and storyteller. Scripts can still read hidden debt",
           "paragraphs": [
-            "First, hand over five coins and check that twelve becomes seven. Next, promise the remaining seven tomorrow. The lantern maker can soften or demand collateral, but the balance should hold. Finally, offer ten coins on that seven-coin balance. Decide whether the character receives change or the shopkeeper refuses the excess. Putting that decision in the design now saves an argument with the next scene."
-          ]
+            "An ordinary customer should usually be able to see their bill. An investigator secretly measuring a lender’s patience might want that second value kept out of sight. Infinite Worlds distinguishes who can see a tracker and who updates it. A trigger or script can access a value even when an ordinary player cannot see it. Use those options deliberately: hiding the only record the player has of a routine payment can make a fair system feel capricious.",
+            "A storyteller that can read the amount also needs to know which fictional people are entitled to act on it. The lantern maker recognizes the debtor. A stranger at the inn has no reason to know the exact balance. For a scene about a creditor selling the debt, establish that the ledger changed hands. A visibility switch alone won’t give the stranger a convincing reason."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "A twelve-coin account, before the first scene",
+            "columns": [
+              "Field or choice",
+              "Example setting",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Player-facing label",
+                "Owed to the lantern maker",
+                "Distinguishes outstanding debt from cash in hand."
+              ],
+              [
+                "Data type and start",
+                "Number, initially 12",
+                "Partial payments should leave a calculable balance."
+              ],
+              [
+                "Update authority",
+                "Payment trigger or PawScript with automatic AI updating disabled",
+                "Gives one mechanism responsibility for the arithmetic."
+              ],
+              [
+                "Visibility",
+                "Player and storyteller for an ordinary bill",
+                "Lets the customer inspect the account and the merchant refer to it."
+              ]
+            ]
+          }
         },
         {
-          "heading": "Let the lantern maker have an opinion",
+          "heading": "Test refusal, overpayment and a second collection",
           "paragraphs": [
-            "Seven coins can mean different things to different people. A wealthy adventurer might shrug off that sum. For the person whose stock is walking out the door, it could be the rent. Keep the amount exact and leave the reaction open. I’d rather see a shopkeeper remember a late payment with a little frost in their voice than listen to them explain the arithmetic all over again."
-          ]
+            "Play the ledger through several visits before adding other shop stock. Record the expected number before advancing the scene, then inspect the value afterward. If the figure is wrong, look at its updater and the event that fired. If it is right but the prose demanded the original twelve, the arithmetic worked. Give the storyteller the correct value and clearer guidance about which number to say aloud.",
+            "My favourite outcome is an unimpeachable balance and a very prickly relationship. A poor adventurer paid promptly, while the wealthy customer tried to wriggle out of the same seven coins. The lantern maker can remember both differently. Keeping the amount exact has made more room for characterization, and a return visit will give the player a reason to care about both."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "Four moves to try on a sample account",
+            "items": [
+              "Pay 5 of the original 12. Expect a remaining balance of 7.",
+              "Promise another 3 tomorrow. Expect 7 until money changes hands.",
+              "Offer 10 against the remaining 7. Check the intended change or refusal rule.",
+              "After settling, revisit the merchant. Check the tracker and the amount mentioned aloud."
+            ]
+          }
         }
       ],
       "sources": [
@@ -963,30 +1792,69 @@
       "slug": "infinite-worlds-fix-an-active-run",
       "title": "Why an Infinite Worlds edit misses your saved game",
       "category": "Guide",
-      "summary": "Fixing the world in your library helps the next player. Rescuing the adventure already open in your browser takes a second edit.",
+      "summary": "A running game has its own copy of the world. Repair the active turn in Storyteller Mode and update the library design separately so old and new players see the intended change.",
       "date": "2026-12-01",
       "games": [
         "infinite-worlds"
       ],
       "sections": [
         {
-          "heading": "Which weather station did you repair?",
+          "heading": "Edit the copy that your player is actually using",
           "paragraphs": [
-            "Say you’re making a mystery set at an abandoned weather station. In your first run, an operator answers the door. You change the station description in the world editor, reopen the detective’s adventure and the same operator is there. That needn’t mean the edit failed. Infinite Worlds copies a world’s design when a game starts. You’ve repaired the building that the next detective will visit.",
-            "If nobody has started playing yet, the simplest check is a fresh run from the corrected version. For a friend, check which link you sent. A link to the current published world and a snapshot shared from your worlds can lead to different versions of the station."
+            "Say you’re making a mystery set at an abandoned weather station. In your first run, an operator answers the door. You change the station description in your library, reopen the detective’s adventure and the same operator is there. That needn’t mean the edit failed. Infinite Worlds copies a world’s design when a game starts. You’ve repaired the building that the next detective will visit.",
+            "First decide who needs the repair. If nobody has begun playing, launch a fresh test from the revised design. If a friend is ten turns into a case they want to finish, work with that existing run. If you shared a snapshot, check which version the link actually opens. Asking a friend to play another hour before establishing which copy they have is a slow method of finding a version mismatch."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Pick the repair that reaches the right audience",
+            "columns": [
+              "Symptom",
+              "Where to work",
+              "First verification"
+            ],
+            "rows": [
+              [
+                "One bad line in an active chapter",
+                "Storyteller Mode, current-turn editor",
+                "Advance once and check how the narrator remembers the exchange."
+              ],
+              [
+                "A repeated instruction is wrong in a saved run",
+                "Running world design",
+                "Revisit the affected setting in that same run."
+              ],
+              [
+                "New players meet the wrong cast",
+                "Library or published design",
+                "Start a completely fresh game from the link you share."
+              ],
+              [
+                "A fix exists only in your test instance",
+                "Save as new world or update the original authoring copy",
+                "Open the intended design outside the test run."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Use the current-turn pencil for a single bad exchange",
+          "paragraphs": [
+            "In the running game, enable Storyteller Mode from the menu. Save the game before making a consequential change. The pencil lets you inspect the current turn, including the player's action, the generated outcome and its concealed information. Keep the player’s chosen action where possible. If the detective knocked on the door, changing the answer to an old recorded greeting is a smaller repair than making them decide never to visit the station.",
+            "The current turn feeds into the next generation, so revise any internal contradiction at the same time. If the printed outcome calls it a recording and the concealed account still says a living operator waved the detective in, the next paragraph has two versions to choose from. Do this as the author when the mystery has a solution. Showing a first-time detective the concealed information can fix the continuity and spoil the case in the same click."
           ]
         },
         {
-          "heading": "Keep the detective you already have",
+          "heading": "Change the running design for a recurring fault",
           "paragraphs": [
-            "Save the running game before making changes. Storyteller Mode lets you use the pencil to edit the current turn. If the operator appeared just once, rewrite the greeting as a recorded announcement and continue. If the station keeps staffing itself, inspect the running world’s design too. A short instruction identifying it as locked and unstaffed is more useful than repeatedly removing a new operator from every visit.",
-            "Be careful with the history you are keeping. A trigger that already fired keeps its effects, and some character edits do not carry into a run already underway. Perhaps the operator handed the detective a brass key three scenes ago. You can remove the handover and the key, or decide someone left it there deliberately. I like the second solution when it preserves a deduction the player has already earned."
+            "If each new visit produces another station employee, look beyond the last passage. From the pencil interface choose the option to view or edit the in-progress world design. A short instruction identifying the building as unstaffed, with a recorded greeting triggered by the door, gives future turns an explanation they can use. An instruction consisting entirely of “stop inventing clerks” gives them little to work with.",
+            "There are practical limits. Edits to player characters or Other Characters in that editor do not change those characters in the current playthrough. A newly added tracked item won't appear there, and an event that already fired keeps its effects. If the operator previously handed over a brass key, revising the description leaves the detective with a key. Decide whether to remove the handover from a still-editable turn, accept it as established history or recast it as something planted deliberately."
           ]
         },
         {
-          "heading": "Publish the fix you mean to share",
+          "heading": "Save a lasting design fix and verify a fresh start",
           "paragraphs": [
-            "Try the station once in the repaired run and once in a new game. If the fix you prefer lives only inside the saved game, carry it back to the authoring copy before sharing an update. Your detective can finish the case, and the next one has a fair chance of finding an empty building."
+            "Saving and loading the repaired game can preserve that run’s changes. For future players, use Save as new world when you want to keep a separate revised design, or carry the relevant change back into the original authoring copy. Keep a note of the actual instruction you changed. It is remarkably easy to rescue a friend’s game, close it and forget that the published station still has a clerk.",
+            "Finish with two different checks. Continue the old detective’s story once: the key, facts already learned and next available choice should still fit together. Then start a new game from the version you intend to share, without any clues from the saved one. A quiet station in both is a good sign. A quiet station and a key the detective could never have acquired tells you exactly which half of the repair is unfinished."
           ]
         }
       ],
@@ -1009,30 +1877,69 @@
       "slug": "infinite-worlds-original-launch",
       "title": "The four-cent turn behind Infinite Worlds",
       "category": "News",
-      "summary": "When Friendly Fox Games opened its browser RPG in February 2024, the expensive part of an illustrated adventure was the text.",
+      "summary": "At its February 2024 launch, one Infinite Worlds turn cost the developer about four cents. GPT-4’s recurring work on the story accounted for far more of that bill than the illustration.",
       "date": "2026-12-01",
       "games": [
         "infinite-worlds"
       ],
       "sections": [
         {
-          "heading": "A tabletop game for an empty calendar",
+          "heading": "Four cents was the developer’s estimate for one launch-era turn",
           "paragraphs": [
-            "When Infinite Worlds launched on February 14, 2024, the player could read a scene, pick a suggested action, or type something the storyteller hadn’t offered. Its solo developer, Alex, wanted the pleasures of tabletop roleplay even when friends couldn’t get a game together. In a launch-day interview, Alex put a number on what it took to keep that invitation open. Each turn cost the developer about four cents.",
-            "Four cents was Friendly Fox’s estimate of the production cost. Players could try the game for free and buy credits for longer adventures. A new player could decide whether a world was worth another scene before making a purchase."
+            "On February 14, 2024, Friendly Fox Games introduced a browser adventure with an invitation a tabletop player could recognize. Here is the scene. Here are three things you could try. There is also a box for the fourth thing, the one the designer hadn’t considered. Its solo developer, Alex, wanted the pleasures of roleplay when friends couldn’t get a game together. In a launch-day interview with Decrypt, Alex put the production cost of keeping that invitation open at roughly four cents a turn.",
+            "The business question was immediate. A player might sample the opening and leave, or spend an evening following a minor character into a completely different story. Both were valid ways to play, but each additional turn generated another bill for Friendly Fox. The initial plan offered a stretch of free play and sold credits to players who wanted to continue. Four cents described the developer’s estimate for running a turn, so it cannot tell you what price an individual player paid."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "How to read the launch numbers against the current game",
+            "columns": [
+              "Decision",
+              "February 14, 2024 launch account",
+              "What a player can check today"
+            ],
+            "rows": [
+              [
+                "Cost figure",
+                "About US $0.04 per turn in developer costs.",
+                "Credit use over several actual turns in a chosen world."
+              ],
+              [
+                "What generated the scene",
+                "GPT-4 for story work and Stable Diffusion for pictures.",
+                "The model and settings selected for the present game."
+              ],
+              [
+                "Cost of a picture",
+                "The developer put images at about 5% or less of generation cost.",
+                "Which outputs and world features are enabled for this run."
+              ],
+              [
+                "How access worked",
+                "Try the game, then buy credits for continuing play.",
+                "Current account allowance and available credit packs."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "The text had more jobs than the paragraph on the screen",
+          "paragraphs": [
+            "GPT-4 received instructions about the genre, the character, their skills, recent actions and the adventure so far. It was also asked for material to support the next illustration and possible player actions. The visible paragraph was only part of the work. The fourth option mattered because an unscripted detour still had to become part of the continuing story.",
+            "Imagine an investigator taking one look at the three suggestions and choosing instead to speak to the station porter. The player supplies one sentence. The game has to work out where the porter fits, describe what the investigator learns and offer plausible actions after that conversation. The porter may come back several turns later. A fixed story can have that encounter written once. An improvised story pays to decide what the encounter means here, on this particular visit."
           ]
         },
         {
-          "heading": "The picture was the cheaper part",
+          "heading": "Fast, imperfect illustrations suited a turn-based game",
           "paragraphs": [
-            "At launch, GPT-4 supplied text and Stable Diffusion supplied illustrations. Alex said text cost more. It’s easy to miss why when a new illustration fills the page. A narrator needs the world’s instructions, the character and enough of the adventure so far to write a sensible next turn. After each paragraph the storyteller also has to suggest what the player might do next. A player can ignore every suggestion and type their own.",
-            "That fourth option is the part I’d hate to lose. In a mystery, there’s a real pleasure in asking to speak to the station porter when every suggested choice points toward the murderer’s study. Feeding that detour back into the game is part of what the credit buys."
+            "Stable Diffusion supplied the launch artwork. Alex estimated that images represented around five percent or less of the generation cost, with text the much larger expense. The portrait that fills the page can look like the expensive part. In this account, it was a small portion of the bill. The developer also described a trade between better pictures and the length of the wait before a player could enjoy the next beat.",
+            "An imperfect hand on a background character might be distracting. A long pause after an urgent decision changes the rhythm of the story itself. The choice of image generator therefore had two audiences: the reader judging the finished picture and the player still waiting to find out who opened the door. That's a more interesting piece of early AI game design than a list of the two models used at launch."
           ]
         },
         {
-          "heading": "What a turn costs now",
+          "heading": "Price a present-day world with its own settings",
           "paragraphs": [
-            "The original four-cent estimate cannot price a current campaign. The game has moved on, and its community documentation explains how the selected model and material processed contribute to credit use. If you’re deciding whether to stay in a world, price a short passage of the one you actually like. An illustrated kingdom carrying a large cast, several trackers and an old feud can ask quite a different amount of its storyteller from a two-person scene at a station."
+            "Current community documentation describes a credit-based system affected by the model, world instructions and generated material. Trackers, triggers and concealed story information can contribute to the work behind a turn. A short visible reply can still be part of a complicated world. The 2024 estimate is historical evidence about building the game, and today's credit display is the relevant place to check the price of your own adventure.",
+            "For a concrete budget, note your settings and balance, then play a representative stretch of the world you actually like. Include an ordinary conversation as well as an action that moves the plot. Divide the credit difference by the number of turns you took, treating the result as an estimate for that mix of play. A grand illustrated kingdom with a large cast, a feud and several tracked resources can ask a different amount of its storyteller from a two-person scene at a station. That difference is part of the original design bargain: the world you choose can change the work behind the next click."
           ]
         }
       ],

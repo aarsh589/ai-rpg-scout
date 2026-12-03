@@ -19,3 +19,9 @@ Choosing the same title twice now asks the reader to choose two games. The artic
 ## Limits
 
 Original play evidence is described in the field notes. Published accounts provide the evidence for other play observations. The launch selection spans several play styles and does not claim to measure market share. The five-viewport checks used the actual built Worker’s rendered pages and assets in Chromium. The managed preview relay was unavailable. The test suite checks subscriber collection and removal; delivery of a mailing requires a mail service.
+
+## Article and scorecard review, 3 December 2026
+
+A separate editorial reviewer read the expanded edition, including the 96 criterion judgments, eight head-to-head decision tables, pricing arithmetic and examples drawn from the two public demos. The edit clarified the limits of Karmic Dice, who can see an Infinite Worlds debt tracker and what another cent buys in AI Game Master. Every article retains its original source links. Each game profile links its eight scores to the corresponding explanations in the full review. The edition contains 49 tables, 17 worked examples and six checklists across 54 articles.
+
+A separate visual review caught dark column headings on a dark background and prices squeezed into unreadable columns on phones. The repaired table headers measured 9.32:1 against their background. Wide tables now scroll inside the article, with a hint above the table when needed. The overall rating and verdict precede the eight scored axes. Chromium checks covered six representative pages at widths from 320 to 1440 pixels, plus every article at both endpoints. The route and publishing suites checked rendered scores against structured metadata and exercised rich article editing, publishing and withdrawal.

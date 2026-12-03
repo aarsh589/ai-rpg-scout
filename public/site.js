@@ -38,3 +38,46 @@ if (menu) {
     }
   });
 }
+
+if (document.querySelector(".scorecard")) {
+  const openLinkedRating = () => {
+    const rating = document.getElementById(location.hash.slice(1));
+    if (rating?.matches("details.criterion")) rating.open = true;
+  };
+  openLinkedRating();
+  window.addEventListener("hashchange", openLinkedRating);
+}
+
+if (navigator.clipboard?.writeText) {
+  for (const button of document.querySelectorAll(".copy-example")) {
+    button.hidden = false;
+    button.addEventListener("click", async () => {
+      const example = button.closest("figure");
+      const status = example.querySelector("[role=status]");
+      try {
+        await navigator.clipboard.writeText(
+          example.querySelector(".example-text").textContent,
+        );
+        button.textContent = "Copied";
+        status.textContent = "Example copied to clipboard.";
+      } catch {
+        button.textContent = "Select the example to copy";
+        status.textContent =
+          "Clipboard unavailable. Select the example text to copy it.";
+      }
+    });
+  }
+}
+
+if (window.ResizeObserver) {
+  const tables = new ResizeObserver((entries) => {
+    for (const { target } of entries) {
+      const overflows = target.scrollWidth > target.clientWidth + 1;
+      target.previousElementSibling.hidden = !overflows;
+      target.tabIndex = overflows ? 0 : -1;
+    }
+  });
+  document
+    .querySelectorAll(".table-scroll")
+    .forEach((table) => tables.observe(table));
+}

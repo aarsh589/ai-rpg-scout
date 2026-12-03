@@ -26,6 +26,7 @@ const post = (path, fields, headers = auth) =>
     body: new URLSearchParams(fields),
   });
 const article = {
+  "editor-version": "3",
   slug: "test-log",
   title: "A campaign report",
   summary: "How a campaign holds together.",
@@ -138,6 +139,303 @@ if (base.length) {
     undefined,
   );
 }
+// Save exactly the rich values present in the GET form. These checks cover
+// both the stored representation and the editor's HTML serialization.
+const unescapeHtml = (text) =>
+  text.replace(
+    /&(amp|quot|lt|gt|#39);/g,
+    (entity) =>
+      ({ "&amp;": "&", "&quot;": '"', "&lt;": "<", "&gt;": ">", "&#39;": "'" })[
+        entity
+      ],
+  );
+const textareaValue = (html, name) =>
+  unescapeHtml(
+    html.match(
+      new RegExp(`<textarea[^>]*name="${name}"[^>]*>([\\s\\S]*?)</textarea>`),
+    )[1],
+  );
+const inputValue = (html, name) =>
+  unescapeHtml(
+    html.match(new RegExp(`<input[^>]*name="${name}"[^>]*value="([^"]*)"`))[1],
+  );
+const richBody = `## Which outcome changes
+
+Choose what you value.
+
+:::table Costs & tradeoffs
+Task | Result
+Move | Free\\|paid
+Save | Keeps your progress
+Return | Reopens last scene
+:::
+
+## Check the next turn
+
+Inspect the sheet.
+
+:::checklist Things to verify
+- Check the holder
+- Check the coin total
+- Check the date
+:::
+
+## Carry the prompt across
+
+Copy the following.
+
+:::example A reusable <prompt>
+## Prompt heading
+
+Ask who has the key.
+\\:::
+</textarea>
+:::`;
+const review = {
+  ...article,
+  slug: "test-rich-review",
+  category: "Review",
+  games: "ai-dungeon",
+  body: richBody,
+};
+const scoreValues = {
+  continuity: "3",
+  npc: "4",
+  agency: "4.5",
+  mechanics: "3.5",
+  fairness: "3",
+  visuals: "2",
+  access: "2.5",
+  xFactor: "4.5",
+};
+const rubric = {};
+for (const [criterion, score] of Object.entries(scoreValues)) {
+  rubric["score-" + criterion] = score;
+  rubric["reason-" + criterion] =
+    `The published example demonstrates ${criterion} with <visible> consequences.`;
+}
+const richPath = "/admin/articles/test-rich-review/";
+const storedDraft = async (slug) =>
+  JSON.parse(
+    await env.DB.prepare(
+      "SELECT draft_json FROM editorial_article WHERE slug = ?",
+    )
+      .bind(slug)
+      .first("draft_json"),
+  );
+// Partial ratings and unfinished blocks survive a draft, but cannot go live.
+const unfinished = {
+  ...review,
+  "reason-agency": "Evidence still to collect",
+  body: "## Working title\n\n:::checklist\n- First action\n:::",
+};
+assert.equal((await post("/admin/articles/new/", unfinished)).status, 303);
+const draft = await storedDraft(review.slug);
+assert.deepEqual(draft.ratings, {
+  agency: { reason: unfinished["reason-agency"] },
+});
+assert.equal(draft.sections[0].artifact.items.length, 1);
+assert.equal(
+  (await post(richPath, { ...unfinished, revision: "1", action: "publish" }))
+    .status,
+  422,
+);
+assert.equal(
+  (await post(richPath, { ...review, revision: "1", action: "publish" }))
+    .status,
+  422,
+);
+assert.equal(
+  (
+    await post(richPath, {
+      ...review,
+      ...rubric,
+      games: "",
+      revision: "1",
+      action: "publish",
+    })
+  ).status,
+  422,
+);
+assert.equal(
+  (
+    await post(richPath, {
+      ...review,
+      ...rubric,
+      "score-agency": "4.25",
+      revision: "1",
+      action: "publish",
+    })
+  ).status,
+  422,
+);
+assert.equal(
+  (
+    await post(richPath, {
+      ...review,
+      ...rubric,
+      "reason-access": "",
+      revision: "1",
+      action: "publish",
+    })
+  ).status,
+  422,
+);
+const missingAccess = { ...review, ...rubric, revision: "1", action: "publish" };
+delete missingAccess["score-access"];
+delete missingAccess["reason-access"];
+assert.equal((await post(richPath, missingAccess)).status, 422);
+for (const [before, after] of [
+  ["Move | Free\\|paid", "Move |"],
+  ["Save | Keeps your progress\n", ""],
+  ["Task | Result", "Task | Result | Extra"],
+  ["- Check the holder\n", ""],
+  [":::checklist Things to verify", ":::checklist"],
+  [":::example A reusable <prompt>", ":::unknown Caption"],
+  [
+    ":::table Costs & tradeoffs",
+    ":::table Costs & tradeoffs\nTask | Two | Three | Four | Five",
+  ],
+  [
+    ":::table Costs & tradeoffs",
+    ":::example Existing block\nPrompt\n:::\n:::table Costs & tradeoffs",
+  ],
+]) {
+  const invalid = {
+    ...review,
+    ...rubric,
+    body: richBody.replace(before, after),
+    revision: "1",
+    action: "publish",
+  };
+  assert.notEqual(invalid.body, richBody);
+  assert.equal((await post(richPath, invalid)).status, 422);
+}
+assert.equal(
+  (
+    await post(richPath, {
+      ...review,
+      ...rubric,
+      revision: "1",
+      action: "publish",
+    })
+  ).status,
+  303,
+);
+const live = (await publishedArticles(base, env.DB)).find(
+  (x) => x.slug === review.slug,
+);
+assert.deepEqual(Object.keys(live.ratings), Object.keys(scoreValues));
+assert.equal(live.ratings.agency.score, 4.5);
+assert.equal(live.sections[0].artifact.rows[0][1], "Free|paid");
+assert.deepEqual(live.sections[1].artifact.items, [
+  "Check the holder",
+  "Check the coin total",
+  "Check the date",
+]);
+assert.equal(
+  live.sections[2].artifact.text,
+  "## Prompt heading\n\nAsk who has the key.\n:::\n</textarea>",
+);
+const reopen = await (await get(richPath)).text();
+assert.match(reopen, /&lt;\/textarea&gt;/);
+assert.match(reopen, /data-insert="table"/);
+const fromPage = {
+  ...review,
+  body: textareaValue(reopen, "body"),
+  revision: inputValue(reopen, "revision"),
+  action: "draft",
+};
+for (const key of Object.keys(scoreValues)) {
+  fromPage["score-" + key] = inputValue(reopen, "score-" + key);
+  fromPage["reason-" + key] = textareaValue(reopen, "reason-" + key);
+}
+assert.equal((await post(richPath, fromPage)).status, 303);
+assert.deepEqual(await storedDraft(review.slug), live);
+assert.equal((await post(richPath, fromPage)).status, 409);
+const olderForm = { ...article, revision: "3" };
+delete olderForm["editor-version"];
+assert.equal((await post(richPath, olderForm)).status, 409);
+assert.deepEqual(await storedDraft(review.slug), live);
+assert.equal(
+  (
+    await post(richPath, {
+      ...fromPage,
+      category: "Feature",
+      revision: "3",
+      action: "publish",
+    })
+  ).status,
+  303,
+);
+assert.equal(Object.hasOwn(await storedDraft(review.slug), "ratings"), false);
+// A pre-migration D1 entry remains available while its creator starts a fresh assessment.
+const retiredRatings = {
+  agency: { score: 4, reason: "Earlier agency assessment" },
+  continuity: { score: 3, reason: "Earlier notes on memory" },
+  rules: { score: 4.5, reason: "Earlier combined rules judgment" },
+  usability: { score: 3.5, reason: "Earlier price and setup evidence" },
+};
+const legacy = { ...live, slug: "legacy-review", ratings: retiredRatings };
+await env.DB.prepare(
+  "INSERT INTO editorial_article(slug,draft_json,live_json,visibility,revision) VALUES (?,?,?,'published',1)",
+)
+  .bind(legacy.slug, JSON.stringify(legacy), JSON.stringify(legacy))
+  .run();
+const legacyPath = "/admin/articles/legacy-review/";
+const legacyForm = await (await get(legacyPath)).text();
+assert.match(legacyForm, /Read the previous four-axis assessment/);
+assert.match(legacyForm, /Earlier price and setup evidence/);
+for (const key of Object.keys(scoreValues)) {
+  assert.equal(inputValue(legacyForm, "score-" + key), "");
+  assert.equal(textareaValue(legacyForm, "reason-" + key), "");
+}
+assert.equal(
+  (await post(legacyPath, { ...review, "editor-version": "2", revision: "1" }))
+    .status,
+  409,
+);
+const partial = {
+  ...review,
+  "score-npc": "3.5",
+  "reason-npc": "NPC motives need an occasional reminder.",
+  revision: "1",
+};
+assert.equal((await post(legacyPath, partial)).status, 303);
+const partialForm = await (await get(legacyPath)).text();
+assert.match(partialForm, /Earlier price and setup evidence/);
+assert.equal(inputValue(partialForm, "score-npc"), "3.5");
+assert.equal(inputValue(partialForm, "score-continuity"), "");
+assert.deepEqual(
+  (await storedDraft(legacy.slug)).previousRatings,
+  retiredRatings,
+);
+assert.deepEqual(
+  (await publishedArticles(base, env.DB)).find((a) => a.slug === legacy.slug)
+    .ratings,
+  retiredRatings,
+);
+assert.equal(
+  (await post(legacyPath, { ...partial, revision: "2", action: "publish" }))
+    .status,
+  422,
+);
+assert.equal(
+  (
+    await post(legacyPath, {
+      ...review,
+      ...rubric,
+      revision: "2",
+      action: "publish",
+    })
+  ).status,
+  303,
+);
+const rescored = (await publishedArticles(base, env.DB)).find(
+  (a) => a.slug === legacy.slug,
+);
+assert.deepEqual(rescored.ratings, live.ratings);
+assert.equal(Object.hasOwn(rescored, "previousRatings"), false);
 assert.equal(
   (await post("/admin/community/", { invite: "https://example.com/invite" }))
     .status,
@@ -203,5 +501,5 @@ assert.equal(
 assert.equal((await get("/admin/")).status, 200);
 env.DB.close();
 console.log(
-  "Verified CMS authorization, drafts, publishing, revisions, withdrawal, newsletter signup, CSV export and unsubscribe.",
+  "Verified CMS authorization, drafts, rich section blocks, review scores, publishing, revisions, withdrawal, newsletter signup, CSV export and unsubscribe.",
 );

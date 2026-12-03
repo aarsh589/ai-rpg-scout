@@ -1,3 +1,4 @@
+import { criteria, overallRating } from "../lib/rubric.js";
 import { execFile } from "node:child_process";
 import { readdir, readFile } from "node:fs/promises";
 import { isIP } from "node:net";
@@ -70,6 +71,29 @@ function sources(item, label) {
   }
 }
 
+function checkArtifact(block, label) {
+  text(block.caption, label + " caption");
+  if (block.type === "table") {
+    const cols = list(block.columns, label + " columns");
+    const rows = list(block.rows, label + " rows");
+    if (cols.length < 2 || cols.length > 4 || rows.length < 3)
+      errors.push(label + " needs 2–4 columns and 3+ rows");
+    for (const cell of cols) text(cell, label + " column");
+    for (const row of rows) {
+      const cells = list(row, label + " row");
+      if (cells.length !== cols.length)
+        errors.push(label + " has a mismatched row");
+      for (const cell of cells) text(cell, label + " cell");
+    }
+  } else if (block.type === "checklist") {
+    const items = list(block.items, label + " items");
+    if (items.length < 3) errors.push(label + " needs 3+ checklist items");
+    for (const item of items) text(item, label + " item");
+  } else if (block.type === "example") {
+    text(block.text, label + " example");
+  } else errors.push(label + " has an unknown artifact type");
+}
+
 function checkIdentity(entries, kind, displayField) {
   const slugs = new Set();
   const titles = new Set();
@@ -122,6 +146,8 @@ for (const game of games) {
   for (const key of [
     "genre",
     "platform",
+    "playMode",
+    "accessSummary",
     "description",
     "bestFor",
     "tradeoff",
@@ -156,9 +182,33 @@ for (const article of articles) {
     if (category === "Review") reviewed.add(game);
   }
   const sections = list(article.sections, `${slug} sections`);
+  if (category === "Review") {
+    if (
+      overallRating(article.ratings) === null ||
+      Object.keys(article.ratings || {}).length !== criteria.length
+    )
+      errors.push(
+        slug + " needs a valid score and reason in each rubric criterion",
+      );
+    for (const { key } of criteria)
+      text(article.ratings?.[key]?.reason, slug + " " + key + " reason");
+  } else if (article.ratings)
+    errors.push(slug + " has a rating outside an individual review");
+  if (!sections.some((s) => s.artifact))
+    errors.push(slug + " needs an editorial artifact");
+  if (
+    category === "Comparison" &&
+    !sections
+      .slice(0, 2)
+      .some(
+        (s) => s.artifact?.type === "table" && s.artifact.columns?.length === 3,
+      )
+  )
+    errors.push(slug + " needs an early side-by-side decision table");
   if (!sections.length) errors.push(`${slug} has no article body`);
   for (const [index, section] of sections.entries()) {
     const label = `${slug} section ${index + 1}`;
+    if (section?.artifact) checkArtifact(section.artifact, label + " artifact");
     text(section?.heading, `${label} heading`);
     const body = list(section?.paragraphs, `${label} paragraphs`);
     if (!body.length) errors.push(`${label} needs a paragraph`);

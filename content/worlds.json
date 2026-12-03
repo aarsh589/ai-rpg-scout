@@ -31,7 +31,9 @@
           "label": "Old Greg’s Tavern | AI Dungeon play test",
           "url": "https://www.oldgregstavern.com/ai-rpg/tested/ai-dungeon"
         }
-      ]
+      ],
+      "playMode": "Solo or shared multiplayer adventure",
+      "accessSummary": "Free play with paid plans for more models and longer context."
     },
     {
       "slug": "friends-and-fables",
@@ -72,7 +74,9 @@
           "label": "Arcanum RPGs | Friends & Fables review",
           "url": "https://arcanumrpgs.com/clients/friends-and-fables/"
         }
-      ]
+      ],
+      "playMode": "Solo or multiplayer tabletop campaign",
+      "accessSummary": "Free for up to three players with a daily turn cap. Paid hosts can bring larger parties."
     },
     {
       "slug": "novelai",
@@ -109,7 +113,9 @@
           "label": "Arcanum RPGs | NovelAI review",
           "url": "https://arcanumrpgs.com/blog/novelai-review/"
         }
-      ]
+      ],
+      "playMode": "Solo text adventure and collaborative writing with AI",
+      "accessSummary": "Limited free trial. Paid text generation starts at US$10 per month."
     },
     {
       "slug": "hidden-door",
@@ -150,38 +156,88 @@
           "label": "Arcanum RPGs | Hidden Door review",
           "url": "https://arcanumrpgs.com/clients/hidden-door/"
         }
-      ]
+      ],
+      "playMode": "Character-led adventures in published and creator-made worlds",
+      "accessSummary": "Free catalog play. Creator access unlocks building and sharing worlds."
     }
   ],
   "articles": [
     {
       "slug": "ai-dungeon-review",
-      "title": "AI Dungeon review: Let the quest leave without you",
+      "title": "AI Dungeon review: freedom to rewrite a quest comes with a cost",
       "category": "Review",
-      "summary": "AI Dungeon is my pick for the player who hears about a missing prince and would sooner ask the messenger where she got her horse.",
+      "summary": "Pick AI Dungeon for a campaign that can change direction whenever you do. Its editor lets you repair the story, and its freeform narrator leaves the hard work of enforcing costs to you or the scenario author.",
       "date": "2026-12-01",
       "games": [
         "ai-dungeon"
       ],
       "sections": [
         {
-          "heading": "Take the side road",
+          "heading": "A side job can become the whole adventure",
           "paragraphs": [
-            "I’d start AI Dungeon with a very small ambition. Find a room above an inn. Get a job in the kitchen. Spend a shift listening to the people who come through. An ordinary game has to budget for the possibility that you might ignore its royal kidnapping. Here the narrator can keep going for as long as you and the kitchen have something to say to each other.",
-            "The input buttons make that freedom quite legible. Do lets you attempt an action. Say lets you speak for your character. Story lets you write what happens in the room. When the kitchen conversation runs dry, you can have a guest return a perfectly good dinner untouched. Suddenly the cook has a mystery of her own."
+            "The part of a roleplaying game I always want more of is the ten minutes after the quest ends. Someone has to take the prisoners home, tell the relatives and decide who gets the horse. AI Dungeon will let you stay for that bit. A person you meant to thank in passing can become the most important character in the next chapter. The game has no expensive cutscene waiting for you to finish talking.",
+            "You can start with someone else’s scenario or bring a premise of your own. The first is a good choice when a blank page gives you nothing to push against. Read the opening for a person who wants something and an obstacle you could plausibly make worse. A scenario that gives you both is easier to play than a page of invented geography. If you already have a character who won't leave you alone, a custom adventure lets you put them to work immediately."
           ]
         },
         {
-          "heading": "Give the innkeeper a decent memory",
+          "heading": "Do and Say attempt a move. Story can declare the outcome",
           "paragraphs": [
-            "I’m less keen on leaving a whole campaign in the narrator’s hands. It can describe an empty purse rather beautifully and still allow its owner to buy a horse. Even a friendly shopkeeper ought to remember who ran up a tab yesterday. Your patience with this sort of muddle will depend on whether the debt was a joke or the whole point of the scene.",
-            "The repair tools are good. Plot Essentials gives a handful of persistent facts a place in every turn. A Story Card can bring back the innkeeper’s terms when her name crops up. For a permanent change, edit the card. For a single bad line, it is quicker to edit the line itself. Elaborate scenarios may add scripts for rules or inventory. Check the scenario description before trusting the game to count anything valuable."
+            "Do frames an attempt by your character. Say frames a line of dialogue. Story lets you add events and prose directly. Consider what happens if a chandler refuses to sell your sailor any more lamp oil. In Do, you might search the dock for another seller. In Say, you can ask who settled yesterday’s bill. In Story, you could establish that someone already bought every barrel in port. Each move makes sense. Only the last one decides a fact about the entire harbor.",
+            "I like being able to slide between those positions without starting a new adventure. A reader who wants genuine uncertainty should watch that last button. If you can write yourself a fortune after every failed negotiation, the price of oil will stop being interesting. Some scenario authors add scripts to supply stricter rules. Find out what a particular scenario tracks before staking an afternoon’s play on a shortage or a deadline."
           ]
         },
         {
-          "heading": "The best reason to come back",
+          "heading": "Keep the current problem short enough to fit in memory",
           "paragraphs": [
-            "There are bigger models to consider and settings to tinker with. I’d leave them alone until a particular adventure earns the trouble. If an evening spent inventing regulars for that inn sounds like a good use of your time, the free game can settle the question. If the excitement lies in spending exactly your last coin and knowing the decision is irreversible, find a campaign with a rules engine you can inspect."
+            "The game builds each new reply from a selection of past text. Plot Essentials is a sensible home for the facts you want with the narrator turn after turn. A Story Card can bring in something narrower when its trigger appears. Story Summary can carry the broad shape of earlier events. Even material marked important can be trimmed when the required fields take up too much space.",
+            "The useful distinction is between a fact the story needs all day and one it needs when someone walks through a door. The sailor owes money by sunset. Everyone in the chapter needs that. The chandler refuses foreign coins. Only a purchasing scene needs the detail. If both go in an ever-growing account of everything the sailor has ever done, yesterday’s gossip competes with the day’s one genuinely urgent problem.",
+            "When a scene contradicts your notes, inspect the context that produced the reply. A missing card needs a different trigger or more room. A visible card describing the old situation needs an edit. If the correct fact was present, fix the sentence and move on. Retrying six times can be a particularly slow way to discover a misspelled surname.",
+            "Keep the automatic Story Summary in mind when you make a correction there. Automatic summarization can revise that field later. If one condition must persist even when the broad account changes, give the condition its own short line in Plot Essentials and check the Context Viewer after the next turn."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where to record a change in an AI Dungeon adventure",
+            "columns": [
+              "Change",
+              "Useful home",
+              "When to revisit it"
+            ],
+            "rows": [
+              [
+                "A ransom falls due tomorrow",
+                "Plot Essentials",
+                "Remove the deadline when someone pays or defaults."
+              ],
+              [
+                "A recurring examiner takes bribes",
+                "Story Card with the examiner’s surname",
+                "Update the entry if their position changes."
+              ],
+              [
+                "A week of travel has ended",
+                "Story Summary",
+                "Check that later automatic updates preserve the important outcome."
+              ],
+              [
+                "An NPC spoke with the wrong name once",
+                "Edit that passage",
+                "Read the next exchange before changing campaign-wide notes."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "See mode can illustrate the harbor, but a clue belongs in the text",
+          "paragraphs": [
+            "A sailor rounding a headland is a good occasion to try See. You can describe the view yourself or leave the prompt empty and let AI Dungeon draw on the recent adventure. The resulting illustration appears with the story. It does not feed new facts back to the narrator. If the artist puts a black sail on the horizon, nobody aboard has sighted a pirate simply because the reader can see one.",
+            "I like that freedom for a scene you want to share with friends. For a mystery, I’d make a deliberate decision about the sail. Enter a Do action to have the lookout examine the horizon if the sighting is uncertain. Use Story if you want to establish its presence outright. That gives the next player a piece of evidence they can actually question."
+          ]
+        },
+        {
+          "heading": "Try the free game if you enjoy improvising your own consequences",
+          "paragraphs": [
+            "There is a difference between the narrator accepting an unusual decision and the world continuing to respect its cost. AI Dungeon is generous about the first. A missing object, a forgotten debt or an enemy suddenly willing to forgive you can puncture the second. Its tolerance for player assertions is lovely for comic improvisation and troublesome in a survival game where the last candle ought to matter.",
+            "I’d try the free game before choosing a subscription. Make a promise, do something else for several turns, then return to the person who heard it. Decide whether the result feels interesting enough to play out or whether you feel obliged to repair it. An upgrade may give the model more context. It cannot decide on your behalf whether forgiving the debt makes for a better story. If making that call is part of the fun, AI Dungeon is easy to recommend. If having someone else make it fairly is the whole appeal, examine the scenario’s rules before settling in."
           ]
         }
       ],
@@ -213,38 +269,122 @@
         {
           "label": "Arcanum RPGs | AI Dungeon play report",
           "url": "https://arcanumrpgs.com/blog/ai-dungeon-review/"
+        },
+        {
+          "label": "Latitude | How to play and use See",
+          "url": "https://help.aidungeon.com/faq/how-to-play"
+        },
+        {
+          "label": "AI Dungeon | Memberships",
+          "url": "https://play.aidungeon.com/pricing"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "Plot Essentials and triggered Story Cards give you somewhere to keep a debt or a promise. The context viewer shows whether that fact actually reached the narrator."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "A commander can challenge your loyalties in a negotiation, yet a merchant in another adventure greeted the customer who had cheated him without a trace of resentment."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "You can abandon the quest and choose what to do or say next. In a published playthrough the narrator still supplied the hero’s actions after being asked to leave them to the player."
+        },
+        "mechanics": {
+          "score": 2,
+          "reason": "Scenario scripts can roll dice or enforce a quest condition. In an ordinary unscripted adventure, tracking purchases, damage and possessions falls largely to the player."
+        },
+        "fairness": {
+          "score": 2,
+          "reason": "A character can talk an invented fortune into existence and lose it on the next inventory check. That makes a shortage a shaky basis for a fair challenge."
+        },
+        "visuals": {
+          "score": 2.5,
+          "reason": "See mode can illustrate the scene in the middle of the adventure. The picture adds atmosphere, while position, movement and consequences still have to be read from the text."
+        },
+        "access": {
+          "score": 4.5,
+          "reason": "Quick Play lets a guest start immediately, and the free tier supports an ongoing adventure once saved to an account. Longer context and some models cost extra."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "Compared with NovelAI’s author-centered workflow, AI Dungeon gives friends a common adventure they can join and shape together from an existing scenario."
+        }
+      }
     },
     {
       "slug": "friends-and-fables-review",
-      "title": "Friends & Fables review: Give a small party a proper table",
+      "title": "Friends & Fables review: a shared tabletop campaign with an AI referee",
       "category": "Review",
-      "summary": "Franz brings dice, maps and a character sheet to the conversation. I’d pick Friends & Fables for a group willing to look up from the chat and use them.",
+      "summary": "Choose Friends & Fables if your party wants 5e-inspired combat, shared maps and someone to run the opposition. Leave time to set up the sheets and to correct Franz when the numbers and the narration part company.",
       "date": "2026-12-01",
       "games": [
         "friends-and-fables"
       ],
       "sections": [
         {
-          "heading": "Who gets the last spell slot?",
+          "heading": "Shared sheets give the party a reason to debate its last spell slot",
           "paragraphs": [
-            "A cleric has one spell slot left. The rogue wants healing now. The fighter thinks the party needs to save it until they reach the quarry. That argument is half the fun of a tabletop evening, and Friends & Fables gives the players good reasons to have it. Characters occupy places on a map, wounds show up on a sheet and a spent spell slot can be inspected afterward.",
-            "Franz, the game master, can look up an item or a person the world’s author put there before your party arrived. I like what that does for a small errand. Suppose the quarry foreman lends the cleric a pick. Put it in the cleric’s inventory and the foreman has a perfectly good reason to ask for it back next week."
+            "A cleric has one spell slot left. The rogue wants healing now. The fighter wants to save it until the party reaches the quarry. Half the pleasure of a small tabletop group is hearing the arguments for both positions, particularly when the player asking for healing caused the problem in the first place. Friends & Fables gives the group enough common ground to have that disagreement. Positions sit on a map, wounds show up on a sheet and a spent slot can be checked afterward.",
+            "Franz acts as game master. A world can come with its own people, equipment and locations, so an expedition has somewhere specific to go when the party asks who might know the way to the quarry. I’d choose an existing world for the first session. A host learning how to start a turn already has a job. Building a town and writing a dozen complete strangers before the others log in is a separate hobby."
           ]
         },
         {
-          "heading": "Keep an eye on initiative",
+          "heading": "World maps and character records give Franz places and people to draw on",
           "paragraphs": [
-            "The combat system gives Franz tools to roll dice, update a creature’s position and record effects that last several turns. There is considerably more to check than the paragraph describing the blow. That is welcome the first time someone asks whether the last enemy can still act.",
-            "A visible turn order also gives the players a way to challenge a call. If a defeated enemy comes up next, check its hit points and encounter entry before anyone rolls. Ask Franz to correct the entry that’s wrong. It’s a manageable interruption while everyone still knows whose turn it is. Three turns later you may be unwinding a fight somebody had every right to think they’d won."
+            "A named location on a world map can lead to a local map. A person the world’s creator has written can enter a conversation carrying a relevant possession. That gives a social scene more potential than a line of plausible dialogue. If a reluctant foreman lends the party a lamp, it has a reason to remember both the lamp and the foreman next time it goes underground.",
+            "There is also a maintenance cost to all these moving parts. Franz uses a working context containing scene information, context blocks and a plot and plan. Players can inspect much of this material. If the party keeps returning to a foreman who moved away, check whether an old block or an outdated world entry keeps bringing him back. Editing the plan can help a host untangle a campaign, although a player who enjoys surprises may prefer to leave that particular drawer closed.",
+            "For a crowded scene, check the status of an essential block. Active material is available, while an idle block can have lost a place in the available budget. Moving a short, relevant fact up the list is a better first response than asking Franz to reread the entire campaign."
           ]
         },
         {
-          "heading": "Who buys a seat?",
+          "heading": "Combat tracks initiative and effects, but Franz can need a correction",
           "paragraphs": [
-            "One host can bring friends. Free allows a three-player campaign and up to 25 Franz replies a day. Paid party limits rise through four, five and six. Unlimited standard turns and the credits for premium options are separate allowances. Count the people who will actually attend before you pick a plan.",
-            "I’d try one short encounter with premade characters. Pay attention to what happens during the other player’s turn. If everyone is leaning over the map to discuss the cleric’s decision, I’d book a second session. If they would happily miss the fight to hear the innkeeper’s next line, most of what the host is buying will sit unused."
+            "Current combat tools can update a creature’s position, change initiative, add or remove a combatant and record an effect that lasts several turns. A thrown weapon can leave inventory. A player can enter a physical die result through the roll dialog. For a table accustomed to pointing at the map and counting the squares, these details give the party something more satisfying to discuss than whether a flourish in the narration sounds fair.",
+            "Franz has made consequential mistakes in published games, including continuing a fight against an enemy that had already died. Treat the encounter panel as part of the conversation. When a creature’s defeat is narrated, check its hit points and place in initiative before the next character commits a valuable action. Out-of-character requests can correct state. Cleaning up one defeated enemy takes much less diplomacy than asking the whole table to repeat the round.",
+            "Class features deserve particular scrutiny. The Combat V4 notes distinguish actions the rules support from class abilities players can describe to Franz. A permissive ruling one evening is a shaky basis for a character whose entire build depends on receiving the same ruling every week. Try the favorite ability in a one-shot before you plan the campaign around it."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "A host’s preflight for a Friends & Fables one-shot",
+            "columns": [
+              "Before everyone joins",
+              "What to verify"
+            ],
+            "rows": [
+              [
+                "Pick the world",
+                "Open the starting location and identify an actual destination on the world map."
+              ],
+              [
+                "Choose a test character",
+                "Find the attack, slot or inventory item its player expects to use."
+              ],
+              [
+                "Set up one encounter",
+                "Enable turn-based combat and identify the turn-order and effect records."
+              ],
+              [
+                "Decide on corrections",
+                "Choose one player to address Franz out of character if a roll and the sheet disagree."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "An ally’s character sheet can give them a part beyond dialogue",
+          "paragraphs": [
+            "Franz has something unusually useful to work with when a friendly stranger enters a fight. A world author can supply that character with a history, skills, spells and equipment. In a published multiplayer campaign, a local contact first helped the party find its way around town and later used a healing spell on an ally. He had a reason to be in the scene and a particular thing he could do once there. A second, interchangeable voice delivering directions would have been much less interesting.",
+            "I’d still give an important ally a reason to say no. Ask what the contact stands to lose by entering the quarry or parting with the last potion. Then revisit the request once circumstances change. Knowing that a companion can cast a spell tells you what help is possible. Whether they still want to spend it on you is the more revealing question."
+          ]
+        },
+        {
+          "heading": "Three can start free. Larger parties need a paid host",
+          "paragraphs": [
+            "The free plan lists a three-player campaign and up to 25 Franz turns a day. Paid party limits rise through four, five and six players. Friends can join under the host’s plan. A turn is a reply from Franz, which means a sequence of individual exchanges can use an allowance sooner than a group conversation. Paid plans distinguish unlimited standard turns from credits spent on premium options.",
+            "Count actual seats before comparing those extras. A fourth player is a good reason for a host to look at Starter. A larger inventory of lovingly detailed swords is a less persuasive reason to upgrade before everyone has managed to schedule a second meeting. Try a premade party, give it one decision with a cost and watch what happens when someone else takes their turn. If three people lean toward the map to discuss the cleric’s options, the table is earning its keep. If everyone would prefer to skip ahead to the next conversation, you can run that kind of game with considerably less furniture."
           ]
         }
       ],
@@ -272,38 +412,127 @@
         {
           "label": "Arcanum RPGs | Friends & Fables review",
           "url": "https://arcanumrpgs.com/clients/friends-and-fables/"
+        },
+        {
+          "label": "Friends & Fables | Combat maps and tools",
+          "url": "https://fables.gg/patch-notes/combat-v3"
+        },
+        {
+          "label": "Friends & Fables | Player chat and input modes",
+          "url": "https://fables.gg/patch-notes/input-bar-redesign-player-chat-mode-toggles"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4,
+          "reason": "Working Context exposes the lore and memories Franz drew on, and the sheets retain changes such as borrowed equipment. A wrong encounter update can still need a manual correction."
+        },
+        "npc": {
+          "score": 4,
+          "reason": "A world’s local contacts can guide the party, and an allied healer can act on its relationship and abilities in combat. How well a personal grievance survives several sessions is less clear."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "A party can choose an unexpected destination, discuss it privately and decide when Franz may continue. Published sessions show the party redirecting play, with thinner evidence on whether Franz always leaves a hero’s words and movements to their player."
+        },
+        "mechanics": {
+          "score": 4.5,
+          "reason": "Position, initiative, spell slots, lingering effects and damage resistances give the party tactical decisions with consequences on the sheet. Some class features still depend on how Franz interprets a description."
+        },
+        "fairness": {
+          "score": 3.5,
+          "reason": "Visible rolls and a shared turn order let players challenge a ruling. Reports of an inappropriate die and a defeated enemy still taking turns keep that oversight necessary."
+        },
+        "visuals": {
+          "score": 4.5,
+          "reason": "World maps lead to local battlemaps where the group can inspect tokens and movement. A token can still land in an implausible place even when the map makes the problem obvious."
+        },
+        "access": {
+          "score": 3,
+          "reason": "One host covers the party’s seats, but the free three-player campaign is capped at up to 25 Franz replies a day. Paid plans lift the standard-turn cap while premium options can still spend credits."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "AI Game Master also seats a party. Friends & Fables is a stronger substitute for a prepared tabletop campaign when the host wants to give players a populated world built and maintained between sessions."
+        }
+      }
     },
     {
       "slug": "novelai-review",
-      "title": "NovelAI review: For the roleplayer with a red pencil",
+      "title": "NovelAI review: strong editing tools for solo roleplay",
       "category": "Review",
-      "summary": "NovelAI gives a solo player the last word on every sentence. That freedom is delightful right up until you need someone else to make a ruling.",
+      "summary": "Use NovelAI for solo roleplay when revising a sentence is part of the pleasure. It offers strong editorial control, unusually inspectable memory and little independent enforcement of a risky move.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "A working manuscript",
+          "heading": "The editor makes changing your mind part of play",
           "paragraphs": [
-            "The most interesting question about NovelAI comes just after a character says the wrong thing. Do you want to deal with the consequences, or reach into the sentence and fix the dialogue? I’d recommend NovelAI without hesitation to the second player. You can revise a passage directly, retry a continuation or take the reins for a paragraph before giving the model another turn.",
-            "Text Adventure mode has Do and Say controls for playing from a character’s point of view. There is no obligation to stay there. If a novelist wants to rewrite the first meeting between two rivals without abandoning the whole setting, the editor makes that a perfectly ordinary afternoon’s work."
+            "NovelAI invites an unusually personal question after a character says something foolish. Do you want to live with the consequences, or reach into the sentence and improve the dialogue? I’d recommend it to the player who finds the second option irresistible. Text Adventure accepts actions and speech. At any point you can return to the manuscript, revise a passage and let the next response continue from the revision.",
+            "Suppose two sisters meet at a will reading after years apart. A novelist might want to keep four versions of the moment they recognize each other. A solo player may want to discover what one of them does and commit to the result. NovelAI gives the first writer an excellent desk. For the second, the ever-present possibility of retrying can drain some of the tension. Agree with yourself before you open the scene whether the first bad decision stands. The interface is happy either way."
           ]
         },
         {
-          "heading": "A place to look for the mistake",
+          "heading": "A Lorebook pays off when the same place matters twice",
           "paragraphs": [
-            "The Lorebook is the feature I’d miss most in another editor. Give a recurring venue an entry and a couple of names people actually use for it. Those names can bring its details back into context when the story returns. Memory can hold a premise that matters everywhere. The Context Viewer lets you see which material the model received.",
-            "Suppose a retired judge suddenly appears on the bench again. Look in the viewer. An absent entry suggests a faulty key. An entry that still calls her the presiding judge needs an edit. If her retirement is there clearly, you can fix the paragraph and carry on. Being able to distinguish the three saves a lot of fruitless tinkering."
+            "A Lorebook entry has text and activation keys. Write something the model can use when a name recurs, such as the solicitor’s relationship to the family, and give it the names by which the characters actually address her. Memory can hold a premise needed throughout the story. Author’s Note is a shorter, influential place for a current emphasis or stylistic preference. A long description of everybody present at the reading will eventually compete with the material in the scene itself.",
+            "The Context Viewer is the real selling point here. Open Last Context to inspect the material used for a particular response. You can see whether the solicitor’s entry was included, whether it fit and which key called it up. A note that reached the model and was contradicted needs a different remedy from one the model never received. Many writers discover this distinction only after adding another thousand words to an already unwieldy family history.",
+            "The tools also create responsibilities. If the solicitor resigns, her old job should cease to be an unqualified fact in the Lorebook. If only one sister knows that she resigned, merely putting the fact in the context does not guarantee everyone in the room will respect the secret. You may want to hold that detail back until a character has cause to learn it."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Decide where one detail belongs in a NovelAI mystery",
+            "columns": [
+              "Detail",
+              "Put it here",
+              "Editorial reason"
+            ],
+            "rows": [
+              [
+                "The heirs must leave by noon",
+                "Memory",
+                "The deadline matters even in a scene without the family solicitor."
+              ],
+              [
+                "The solicitor refuses to handle jewelry",
+                "Lorebook",
+                "Her appearance provides a natural occasion for the fact."
+              ],
+              [
+                "Let awkward pauses last in this chapter",
+                "Author’s Note",
+                "A temporary direction for the shape of the prose."
+              ],
+              [
+                "A confession that only appears in a rejected ending",
+                "Private working branch",
+                "You can keep the experiment without feeding the confession into the surviving plot."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Text Adventure gives you actions, while stakes remain yours",
+          "paragraphs": [
+            "Do and Say make it possible to play from a character’s point of view for several pages. You can provide an opening paragraph, set a character in motion and let the prose carry the reader from one location to another. Model choice affects the instructions underneath the controls. Xialong, for example, receives a dedicated adventure move as an instruction. Templates built for older models can include control syntax you no longer need to type.",
+            "There is considerable agency here and very little obligation to accept a ruling. If a sister picks a locked drawer, a continuation might describe a snapped key or an easy success. Neither outcome tells you how difficult the lock was, what modifier applied or why a second try would differ. For a mystery where one character must fail a check fairly, I’d settle it with a die away from the editor, then write the result into the manuscript. A writer interested in what the sisters do after the drawer opens may be quite content to skip that work."
           ]
         },
         {
-          "heading": "Decide what you want to take home",
+          "heading": "Give the second sister a motive the Lorebook can put to work",
           "paragraphs": [
-            "A plain-text export gives a reader the manuscript. A native story file preserves working history, including alternate branches. Scenarios let another player begin with your setup. These options matter if your setting has a life beyond the next scene.",
-            "As a solo writing desk, NovelAI earns its complexity. As an impartial referee it asks too much of you. The duel goes your way the moment you write that it does. I’d use it to perfect the conversation that follows a defeat. I’d roll the decisive blow somewhere else."
+            "A note that both sisters wore black to the will reading will help with wardrobe continuity. It gives the younger sister almost nothing to do. Try giving her a practical interest instead. She needs the house sold before the end of the month, and her sister believes she wants to live there. When the solicitor proposes a delay, the reader now has a reason to pay attention to who speaks first.",
+            "A keyed Lorebook entry can bring that motive back when the sister returns. Read the resulting dialogue as an editor would. An eager agreement to delay might be a contradiction, a stalling tactic or a far more interesting lie. Keep it if the next exchange makes the intention legible. If she has simply switched sides, revise the sentence. Getting a remembered motive into the room and getting a character to act on it remain two different accomplishments."
+          ]
+        },
+        {
+          "heading": "Export plain text for readers and a scenario for other players",
+          "paragraphs": [
+            "NovelAI can deliver a plain-text manuscript, a native .story file with working history, or a scenario configured to start another player’s adventure. An exported working file can include discarded alternatives. If the first draft named the killer, think twice before handing the whole project to someone who asked to read chapter one. Open the plain-text export yourself and see exactly what they will receive.",
+            "The practical cost is a subscription once the limited trial runs out. I’d spend that trial on a paragraph you genuinely want to keep, an entry you want the model to retrieve and a scene you have to repair. If you enjoy refining all three, the editor has a place in your routine. If setting up the family solicitor already feels like doing the referee’s homework, a more structured roleplaying game is likely to give you more pleasure for the evening.",
+            "A good trial includes an export you can open in another editor. Read the scene away from NovelAI for ten minutes. If you still like it after the buttons for retry and continue have disappeared, you have made something you can take with you."
           ]
         }
       ],
@@ -339,37 +568,120 @@
         {
           "label": "NovelAI | Models and input handling",
           "url": "https://docs.novelai.net/en/text/models/"
+        },
+        {
+          "label": "NovelAI | Storyteller and Text Adventure modes",
+          "url": "https://docs.novelai.net/en/faq/"
+        },
+        {
+          "label": "NovelAI | Image generation and writing tools",
+          "url": "https://novelai.net/"
+        },
+        {
+          "label": "NovelAI | Subscription tiers",
+          "url": "https://docs.novelai.net/en/subscription/"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4,
+          "reason": "Lorebook keys bring recurring details back and Last Context exposes exactly which entry reached the model. The author still has to retire old jobs, loyalties and other stale facts."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "Keyed character notes can restore an identity or motive when a person returns. Remembering who owns the nightclub is better documented than its owner independently holding a grudge for several chapters."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "You can take the story anywhere and choose your own moves in Do or Say. Ordinary prose continuation can write the protagonist’s next words too, but you can revise that line or keep a different branch."
+        },
+        "mechanics": {
+          "score": 1.5,
+          "reason": "Text Adventure formats character actions, but the core writing tools supply no independent procedure for resolving an opposed roll, spending a spell slot or tracking injury."
+        },
+        "fairness": {
+          "score": 2,
+          "reason": "The author can preserve a bad outcome or replace it with a better continuation. A campaign that promises impartial stakes needs a separate way to adjudicate consequential moves."
+        },
+        "visuals": {
+          "score": 2.5,
+          "reason": "Separate image-generation tools can produce character illustrations and settings. The adventure itself is played on the manuscript page, where an illustration does not establish a character’s position or condition."
+        },
+        "access": {
+          "score": 3.5,
+          "reason": "A registered account can try 50 text generations. The entry subscription includes unlimited text for US$10 per month, while model access varies by tier."
+        },
+        "xFactor": {
+          "score": 4.5,
+          "reason": "I’d choose it over AI Dungeon for a manuscript with competing endings: its native story export keeps the discarded branches available for the next draft."
+        }
+      }
     },
     {
       "slug": "hidden-door-review",
-      "title": "Hidden Door review: Dracula already knows the rules of the house",
+      "title": "Hidden Door review: familiar worlds give player choices a history",
       "category": "Review",
-      "summary": "Hidden Door is at its best when a familiar cast has opinions about your arrival. Start with a setting you would gladly read another chapter of.",
+      "summary": "Start with Hidden Door if you want to test the limits of a fictional world you already love. Its curated settings and free catalog make it easy to enter, while the narrator keeps a hand on the direction of your story.",
       "date": "2026-12-01",
       "games": [
         "hidden-door"
       ],
       "sections": [
         {
-          "heading": "The pleasure of arriving late",
+          "heading": "A familiar cast gives your first decision some weight",
           "paragraphs": [
-            "A new face at a dinner in Dracula’s castle is interesting before anyone speaks. The host already has habits. The house already has a history. A visitor carrying bad news has to decide who should hear it first. That is the attraction of Hidden Door for me. A player can make one awkward decision and let a whole book’s worth of expectations do some of the work.",
-            "The catalog brings together public-domain worlds and partnerships, including The Crow. Each world gives you people, places and possible stories to enter. You can step aside for a private conversation with a character. A modifier card lets you propose a much bigger change. The Dracula setup, for instance, offers a Saturday Morning Cartoons remix. Whether a vampire survives cartoon physics is the sort of question the premise invites you to ask."
+            "An invitation to dine in Dracula’s castle is interesting before anyone speaks. The host already has habits, the building has a reputation and the guest has to decide whether it would be rude to leave before sundown. Hidden Door takes advantage of that head start. Its catalog mixes public-domain works with licensed partnerships, including The Crow. Each world gives a newcomer people and places with existing relationships. A little knowledge goes a long way here. You only need to know why accepting a drink from this particular host might be unwise.",
+            "That is a more promising opening than asking a narrator for a grand adventure in a gothic setting and hoping it invents a distinctive host on request. The price is a certain loyalty to the material. People who pick Oz usually want something to happen that feels recognizably like Oz. A good test of the fit is whether you can think of someone in the world whose honest opinion you would like to hear. Hidden Door offers private side conversations with characters, so you need not make every exchange into the next major plot event."
           ]
         },
         {
-          "heading": "How tightly does the narrator hold on?",
+          "heading": "A modifier can change the genre before you create the remix",
           "paragraphs": [
-            "Hidden Door has a sense of how a revelation or a reconciliation ought to unfold. Early versions could make distinct actions feel like different routes to the same conversation. The more recent engine can consult a world’s rules and its history, plan ahead, and draw on written guidance for particular scenes. It leaves more room for a detour, although the pull toward a satisfying ending is still part of the bargain.",
-            "I’d try a move that costs your character something. Give the invitation to a rival, disappoint an ally, or leave someone waiting. Come back to that relationship later. If the slight has a consequence you care about, the narrator is doing something worth keeping. A dozen variations on the same apology would be a poorer return."
+            "Scout’s signed-out visit to the Dracula world found location and character cards and an Add Modifier Card control. Selecting Saturday Morning Cartoons showed the choice on the page and changed the call to action to Create This Remix. The card proposed cartoon physics and the possibility that a ghost might be someone in disguise. That is a concrete change in the rules the player is being invited to imagine. The check ended at the creation button, before any generated Dracula scene.",
+            "For a first outing I would try the setting in its usual register. Once you recognize the shape of the social problem, a modifier has something to work on. A drawing-room accusation carries one risk in a gothic story and quite another in a comedy where the accuser might be publicly unmasked. If all you see is a new costume, ask the characters to make a decision that would have been costly under the old convention. How they respond is a much better indication of whether the premise has changed."
           ]
         },
         {
-          "heading": "Play first",
+          "heading": "The narrator prepares payoffs and can pull you toward them",
           "paragraphs": [
-            "Catalog play is free across the worlds. Creator opens the tools for building and sharing settings of your own. There is plenty to learn about your taste before paying for the latter. Play a character with a job, a friend and something to lose in one place you know well. If you find yourself sketching a house of your own for other players to explore, that’s a reason to open Atlas."
+            "Hidden Door’s current storytelling system can consult world information, the history of the scene and written guidance for dramatic events. Previous versions sometimes offered several actions that converged on much the same conversation. Newer accounts describe more room to steer. A story system with an interest in good reveals is still likely to pull differently from a sandbox that accepts each fresh assertion at face value.",
+            "That pull can be exactly what makes a visit worthwhile. I’d rather a character with a grievance bring it up at dinner than forget all about it because a new guest has arrived. It feels less generous when a character who owes you nothing repeatedly waits around to deliver the next plot clue. During a longer run, give someone a reason to end a conversation. Watch how the story handles an unfinished piece of business a few scenes later. Does the narrator respect the interruption and let that person act on it? The answer matters more than whether an individual paragraph has the right adjective for the wallpaper."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Three moves that reveal how a Hidden Door world handles agency",
+            "columns": [
+              "Try this in a story",
+              "What would count as a meaningful response"
+            ],
+            "rows": [
+              [
+                "Leave before a witness finishes speaking",
+                "The missed information carries a cost or can be sought through a different character."
+              ],
+              [
+                "Tell one character a confidence in private",
+                "Later dialogue distinguishes who heard it from who merely has reason to suspect it."
+              ],
+              [
+                "Choose a goal that conflicts with the expected ending",
+                "The narrator presents an intelligible obstacle or consequence for pursuing it."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Illustrated cards make a remixed cast easy to recognize",
+          "paragraphs": [
+            "Hidden Door’s character portraits use hand-drawn layers assembled into a face, body and outfit. Its location cards take a different approach, with painted spaces composed much like small stage sets. A courtroom can read as a courtroom on a phone without every person in the scene being individually painted into their seat. That gives a new arrival somewhere to stand in your imagination and leaves room for the story to put the wrong person in the judge’s chair.",
+            "I’d take that visual consistency over a fresh, unrelated illustration for every speech. There is a tradeoff when details matter to play. A cloak or an expression can help you place a character in this particular telling, but a backdrop offers little help determining who could overhear a confession. For that, pay attention to whom the scene actually brings into the room."
+          ]
+        },
+        {
+          "heading": "Free catalog play is enough to decide whether to build",
+          "paragraphs": [
+            "You can play across the catalog for free. Creator is for people who want to make and share worlds. Atlas lets a builder establish the setting, character archetypes, story hooks and the scope of its magic or technology. There is real design work in those decisions. An attractive description of a city may invite someone in, but it does little for a player who wants to know what counts as trespassing there or why a local would risk helping a stranger.",
+            "I’d use a catalog world for a whole short story before paying to create one. Try an arrival, an interruption and a return visit. If you have been quietly redesigning the town council in your head the entire time, Atlas is a sensible next stop. Check the cancellation terms too. The current pricing page says existing worlds stay available after cancellation, while editing, sharing and payouts stop. If your main ambition is to read another chapter with an old favorite, keep playing the worlds already on the shelf."
           ]
         }
       ],
@@ -401,38 +713,135 @@
         {
           "label": "Hidden Door | Early access announcement",
           "url": "https://www.hiddendoor.co/blog/early-access"
+        },
+        {
+          "label": "Hidden Door | Designing character art",
+          "url": "https://www.hiddendoor.co/blog/art-system-characters-behind-the-scenes"
+        },
+        {
+          "label": "Hidden Door | Designing location art",
+          "url": "https://www.hiddendoor.co/blog/location-art-design-inspiration-process"
+        },
+        {
+          "label": "Hidden Door | Character knowledge and secrets",
+          "url": "https://www.hiddendoor.co/blog/fractal-memory-narrative-storytelling-ai-context"
+        },
+        {
+          "label": "Hidden Door | Dialogue minigame",
+          "url": "https://www.hiddendoor.co/blog/hidden-door-transmedia-chat-dialogue-minigame-launch"
+        },
+        {
+          "label": "Hidden Door | How characters act between player visits",
+          "url": "https://www.hiddendoor.co/blog/simulate-worldbuilding-ai-player-interactive-game-development"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4,
+          "reason": "The world model tracks relationships and who learned a secret, while scene and chapter summaries keep older events available. What returns in a particular scene still depends on the narrator’s selection."
+        },
+        "npc": {
+          "score": 4,
+          "reason": "Private conversations draw on a character’s relationships and knowledge. When you revisit someone, the engine fills in their time away to suit the story, so a remembered slight can matter without an independently simulated life offscreen."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "You can write an intention, remix a setting or step aside for private dialogue. The narrator resolves those intentions and has supplied actions for the protagonist in published play, most clearly documented on the earlier engine."
+        },
+        "mechanics": {
+          "score": 3.5,
+          "reason": "A sword duel tests a move sequence and a group brawl tracks energy. Those local rules can change the next scene, while other decisions go back to the narrator."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "A minigame can hand the story a definite victory or loss. Outside it, the player has less information about why an intended action fails or which consequence will stick."
+        },
+        "visuals": {
+          "score": 4.5,
+          "reason": "Hand-drawn portrait layers keep the cast visually related across remixes, while painted location cards establish place at phone size. Cards suggest the scene without depicting every change in it."
+        },
+        "access": {
+          "score": 4.5,
+          "reason": "You can enter any catalog world and chat with its characters for free. Building, editing and sharing worlds of your own requires Creator access."
+        },
+        "xFactor": {
+          "score": 4.5,
+          "reason": "Compared with staging fan fiction from scratch in AI Dungeon, Hidden Door gives a reader an established cast and setting to remix before having to write anyone’s backstory."
+        }
+      }
     },
     {
       "slug": "ai-dungeon-story-cards",
       "title": "Make an AI Dungeon Story Card that shows up on cue",
       "category": "Guide",
-      "summary": "Give one recurring character a useful fact, pick a trigger you will actually type, and inspect what the narrator received.",
+      "summary": "Put the keeper’s name and duties in Entry, add a trigger you can use in dialogue, then inspect the context of a real turn. A fired card and a narrator that obeys its contents are two different things to check.",
       "date": "2026-12-01",
       "games": [
         "ai-dungeon"
       ],
       "sections": [
         {
-          "heading": "Write the part the narrator gets to read",
+          "heading": "Put the fact in Entry so the narrator receives it",
           "paragraphs": [
-            "In your Adventure settings, open Story Cards and add a card. Let’s make Vale Neris the keeper of a lighthouse. Use the character’s name in the Name field so you can find the card later. For Entry, write “Vale Neris tends the west lighthouse. On Sundays, Vale goes to town and leaves the lamp with an apprentice.”",
-            "Entry is the text sent to the model. The display name and your private Notes stay out of it. Putting only “Tends a lighthouse” in Entry leaves the narrator to guess who the sentence describes. Two plain sentences are plenty for this experiment."
+            "In the settings for your Adventure, open Story Cards and add one for a recurring character. Use the Name field to identify the card in your collection. I’ll use Vale Neris, a lighthouse keeper with a regular day away. The Entry field is the part sent to the model. Include the name again in that text. Otherwise a well-organized card collection can be sending the narrator a dozen little biographies with no names attached.",
+            "Write two facts that might alter a player’s next decision. Knowing which light Vale tends gives the player a destination. Knowing when an apprentice takes the shift gives a reason to choose one day over another. Vale’s favorite biscuits can wait until someone has cause to bake them. Notes are useful for the author’s own reminders. A detail that must affect the narrator belongs in Entry."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A compact Story Card for a recurring harbor character",
+            "text": "Name: Vale Neris\nEntry: Vale Neris tends the west lighthouse. Every Sunday Vale hands the lamp keys to the apprentice, Olin, and walks into town.\nTriggers: Vale Neris,Keeper Vale\nNotes: Introduce Olin on a Sunday visit."
+          }
+        },
+        {
+          "heading": "Pick triggers that players will say without prompting",
+          "paragraphs": [
+            "Go to Triggers and enter the name and a distinctive alias, separated by a comma. Capitalization is forgiving. Leading and trailing spaces matter. A trigger can also match part of a word. Someone who uses light as a trigger will keep calling a lighthouse keeper into adventures about candlelight. A title like Keeper Vale is less likely to accompany the wrong guest to dinner.",
+            "Read your opening aloud. Do the characters call this person Vale Neris, Keeper Vale or simply the keeper? If you only ever use a pronoun, a carefully designed surname trigger will spend the evening untouched. Give the player an introduction where they hear a usable name and have a reason to repeat it. Avoid adding every conceivable synonym. Several competing triggers can fill a small context window with facts you needed three scenes ago.",
+            "Give your test port a second place name that contains none of those triggers. Mention it several turns after leaving the keeper. If the keeper keeps appearing across town, you have a useful lead on a trigger that fires too broadly."
           ]
         },
         {
-          "heading": "Call the keeper by name",
+          "heading": "Inspect the response after the name first appears",
           "paragraphs": [
-            "In Triggers, enter Vale Neris and Keeper Vale, separated by a comma. Leave out extra spaces around the comma. Matching ignores capitalization, but leading or trailing spaces in a trigger can change what it catches. Resist the urge to add light. You will be calling the keeper back whenever a traveler mentions a candlelight supper.",
-            "Go back to the Adventure. Type a Do action asking for Vale Neris at the lighthouse. Inspect the Context Viewer for the resulting turn and look for the text about the apprentice. If the narrator introduces the name in the middle of its own paragraph, wait until the following response to check. A newly triggered card cannot change a paragraph already in progress."
-          ]
+            "Play a Do action in which the character asks for Vale Neris at the west lighthouse. Inspect the Context Viewer for the reply and look for the actual Entry text. Seeing the name in the generated prose proves very little on its own. The model may have picked up the name from your question and guessed the rest. The context shows whether it received the Sunday arrangement.",
+            "Timing matters when the narrator says a trigger first. It cannot stop halfway through generating a paragraph, pull up a card it just triggered, and revise the sentence it began with. Give it another turn. If the card is still absent, check the literal trigger, the amount of competing material and the length of the entry. A triggered card still has to fit in the portion of the context available to Story Cards."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Find the next check from the symptom on screen",
+            "columns": [
+              "Symptom",
+              "Check this first"
+            ],
+            "rows": [
+              [
+                "The right name appears, but the entry is absent",
+                "Read the trigger exactly as saved, including spaces and punctuation."
+              ],
+              [
+                "The name first appeared in the narrator’s last paragraph",
+                "Inspect the following generation."
+              ],
+              [
+                "An unrelated scene keeps pulling in Vale",
+                "Look for a short trigger contained in ordinary words."
+              ],
+              [
+                "A valid trigger and a lengthy entry never fit together",
+                "Shorten the entry and check which other cards are active."
+              ],
+              [
+                "The entry appears correctly and the output contradicts it",
+                "Correct the passage and check for a conflicting fact in recent history."
+              ]
+            ]
+          }
         },
         {
-          "heading": "Find out what failed",
+          "heading": "Update the card only when the world itself changes",
           "paragraphs": [
-            "If the entry is missing, check the exact name in the recent text, then the trigger as you saved it. Keep the entry short because other material competes for the same context. If the entry is present and the apprentice is still off duty on a Sunday, the card did its job. Edit the faulty line in the adventure.",
-            "When a permanent change comes along, give it one home. If the apprentice buys the lighthouse, update the card. If Vale is merely ashore for the afternoon, leave the regular schedule alone. Plot Essentials can carry a temporary exception that needs to be available every turn."
+            "Suppose the apprentice buys the lighthouse. That is a change to the permanent record. Revise the Entry and consider whether a second card for Vale’s new occupation would be more useful. A one-day absence calls for a lighter touch. If it matters to every scene in the current chapter, put a short note in Plot Essentials and remove it when Vale returns.",
+            "When the card arrives correctly and the narrator still sends Vale on a Sunday shift, edit the mistaken sentence. Rewriting the whole card can spread a one-turn problem into a dozen future scenes. I’d keep the original two facts and add a third only after the story supplies a real reason to remember it."
           ]
         }
       ],
@@ -455,31 +864,69 @@
       "slug": "ai-dungeon-do-say-story",
       "title": "When to use Do, Say, and Story in AI Dungeon",
       "category": "Guide",
-      "summary": "Three ways to handle a locked office at the station, depending on who should decide what happens next.",
+      "summary": "Use Do for an attempt, Say for words spoken aloud and Story when you want to establish what happens. Switching modes at the right moment gives a locked-room scene stakes without forcing you to stay there all night.",
       "date": "2026-12-01",
       "games": [
         "ai-dungeon"
       ],
       "sections": [
         {
-          "heading": "You want to try the lock",
+          "heading": "Choose Do when the outcome should be uncertain",
           "paragraphs": [
-            "Select Do at the input, then enter “slide the timetable under the office door to feel for the key.” Do normally supplies the character’s perspective and turns the input into an action. Starting with the verb gives it a clean sentence to work with. You have told the game what you are trying. What you find on the floor is still an open question.",
-            "Details in the action can settle more than you intend. “Unlock the door with the key in my pocket” establishes that you already have a key. That might be fine in a light adventure. If the point of the scene is to find a way inside, write the attempt and let a splinter, a lost ticket or the stationmaster complicate your life."
+            "A station office is locked and the last train has gone. Set the input to Do and enter “slide the timetable under the office door to feel for the key.” Do normally supplies a second-person action. A bare verb is enough. You have told the game where your character is standing and what they are trying. The key might be missing, the timetable might push it further away, or someone on the other side might grab the paper.",
+            "The wording matters as much as the button. “Open the office with the key in my pocket” quietly gives the protagonist a key. In an adventure about catching a late train, that may be a perfectly reasonable bit of shorthand. In a mystery about getting into a sealed room, the sentence answers the interesting question before the narrator has a turn. Decide which part of the attempt you want the game to resolve."
           ]
         },
         {
-          "heading": "You want the porter to speak",
+          "heading": "Put only spoken words in Say",
           "paragraphs": [
-            "Switch to Say and enter “Who was the last person in that office?” Say wraps the input as dialogue for your character. There is no need to type “I say” or enclose the line in quotation marks. Give the porter a chance to answer before describing your next move.",
-            "If you also want to hold out a coin, that stage direction belongs in a Do action. Putting “and I offer him a coin” after the question in Say can make it part of what your character says aloud. Enter the two separately when the difference matters."
+            "Switch to Say and enter “Did the evening porter leave a parcel for me?” The control frames this as a line spoken by your character. No quotation marks or speech tag are needed. Give the porter a question with something at stake. Asking for a parcel by name might make the porter an ally, reveal that someone else has already collected it, or put your character under suspicion.",
+            "A conversational exchange goes wrong surprisingly easily if you mix the dialogue and a stage direction in this field. Adding “and I offer him a coin” can put those words in your character’s mouth. If discreetly slipping the porter a coin matters, give that its own Do action. The order changes the scene too. The porter who has accepted a bribe before you ask the question has a different decision to make from one who has just refused to answer."
           ]
         },
         {
-          "heading": "You have had enough of this station",
+          "heading": "Use Story to advance time or add a shared fact",
           "paragraphs": [
-            "Select Story and write a transition of your own. “By dawn, half the town knew what was in the lost-property office.” Story applies very little formatting. You have advanced the clock, supplied a fact and raised a question someone can answer in the next scene.",
-            "A mistaken name in a good reply rarely needs a new generation. Edit the name. If the whole reply goes nowhere, try Retry. I’d switch back to Do as soon as the protagonist has a reason to act again. It puts the next interesting bit of uncertainty back in the game’s hands."
+            "By the third exchange about keys it may be clear that the missing parcel is the adventure and the station lock was only a way into it. Select Story and write a transition. “At dawn a boy came to the platform carrying the parcel’s torn brown wrapping.” Story applies very little formatting. You have given the world a new arrival and left the narrator plenty to decide about the boy.",
+            "There is nothing wrong with supplying the resolution to a scene yourself. The trouble usually comes from forgetting that you exercised that authority. If your intent was to scare the porter, Do leaves room for him to refuse to budge. Writing that he handed over his keys in Story settles the matter. In a shared game, give the others a chance to act before writing a transition that takes the whole party into the next morning."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Four inputs for the same missing-parcel scene",
+            "columns": [
+              "Intent",
+              "Mode",
+              "Text to enter"
+            ],
+            "rows": [
+              [
+                "Attempt something the porter might prevent",
+                "Do",
+                "put one foot in the doorway before the porter closes it"
+              ],
+              [
+                "Give the porter a chance to lie",
+                "Say",
+                "Who signed for the parcel yesterday?"
+              ],
+              [
+                "Introduce evidence that everyone can see",
+                "Story",
+                "A strip of blue sealing wax lay beneath the counter."
+              ],
+              [
+                "Move to the encounter that interests the group",
+                "Story",
+                "Two mornings later, the porter knocked on the same door from the other side."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Make the smallest repair that lets you continue",
+          "paragraphs": [
+            "Read the action as it appears in the transcript. A doubled speech tag points to Say formatting. An action described as settled fact may have been entered as Story. One misspelled name in an otherwise good reply is a reason to edit that line. A reply that takes a promising question in a dull direction is a reason to try another continuation.",
+            "You can also let a misunderstanding stand when it makes the story better. A porter who thinks the parcel belongs to your sister has just given you something to investigate. I’d change the stationmaster’s name if the narrator had it wrong and keep the case of mistaken identity. The controls are there to help you choose which accidents stay in the story."
           ]
         }
       ],
@@ -502,32 +949,55 @@
       "slug": "friends-and-fables-session-zero",
       "title": "Your group’s first evening in Friends & Fables",
       "category": "Guide",
-      "summary": "Choose a short job and a usable party size before anyone spends an evening designing the perfect character.",
+      "summary": "For a first Friends & Fables session, match the host’s party limit to the head count, use a small existing world, and let one person check the sheet whenever Franz resolves a consequential action.",
       "date": "2026-12-01",
       "games": [
         "friends-and-fables"
       ],
       "sections": [
         {
-          "heading": "Put the host in charge of the head count",
+          "heading": "Count the seats before anyone builds a character",
           "paragraphs": [
-            "Friends & Fables ties party capacity to the host’s plan. Three people fit a Free campaign. The current Starter, Pro and Legend limits are four, five and six players. Friends can join under the host’s plan. Settle that before asking a fifth player to build a character.",
-            "A turn is counted when Franz sends a reply. The free host gets up to 25 a day. You can spend several of those finding out who is approaching the innkeeper if everyone calls for a separate answer. Let the party agree on an opening move before the first person asks Franz to resolve it."
+            "Friends & Fables uses the host’s plan to determine how many people can play in a campaign. Free lists three-player campaigns, Starter four, Pro five and Legend six. Friends can join under the host’s plan. Check the number of people who will genuinely be there on the same evening. A host trying to introduce a fourth player to a three-player campaign has a scheduling problem a better character portrait cannot fix.",
+            "Free allows up to 25 Franz turns per day. Each reply sent by Franz counts as a turn. In a group conversation, three characters can discuss an approach before asking Franz to resolve it. Three players independently asking what they can see can use several replies to establish roughly the same view. Have one player volunteer to call for the next response once everyone who wants to act has spoken."
           ]
         },
         {
-          "heading": "Give the first session an ending",
+          "heading": "A published world and a single delivery keep the opening playable",
           "paragraphs": [
-            "Pick a published world. Have everyone use a premade character if one suits them. Each player needs to know where to find their sheet, which resource they care about and what their character wants tonight. Write down one job the group can finish. Delivering a disputed letter to an abbess before supper gives the party a destination, a deadline and a respectable reason to quarrel.",
-            "On arrival, let one character make a social approach and a second do something the sheet can settle. A failed check is particularly revealing. Give the failure time to change the party’s plans before someone tries the same move again."
+            "For an introduction, I’d use a world somebody has already populated. Ask each player to look at one premade character that might suit them. They need a reason to take the job and one feature of their sheet they hope to use. A full history of the character’s childhood can wait until the game has established that the group likes the character’s company.",
+            "Give the first job an ending you can recognize. Delivering a disputed letter to an abbess before supper provides a destination, a deadline and a reason for a traveling companion to change their mind on the road. Pick a starting location visible in the selected world and change the recipient or destination to match. An objective that names a place on the map gives everyone a quick way to see whether movement is being recorded."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "A 15-minute host setup for a first Friends & Fables session",
+            "items": [
+              "Confirm the host’s party limit covers the people coming tonight.",
+              "Pick a published world and one starting location the players can find on its map.",
+              "Identify a premade character and one usable feature for each player.",
+              "Write one sentence naming the job, recipient and deadline.",
+              "Agree on who prompts Franz once everyone has declared an action."
+            ]
+          }
+        },
+        {
+          "heading": "Test one social choice and one ruling while the job is small",
+          "paragraphs": [
+            "Let somebody else speak first if the host chose the world. The player whose character owes the abbess money might have an opinion about handing over a sealed letter. Give that opinion room to alter the plan. Then introduce a situation the group genuinely wants the game master to resolve. If every missed check immediately gets another roll, the party will learn very little about how the game handles a setback.",
+            "For a tactical encounter, enable turn-based combat in the campaign settings. Ask one player to watch movement and another to watch the resource being spent. They can look for who has the next turn, what actually changed on the sheet and where the group stands after the action. That takes one round. You don't need a full dungeon to find out whether everyone likes reading the battle map."
           ]
         },
         {
-          "heading": "Agree on a correction while everyone is friendly",
+          "heading": "Agree on an out-of-character correction before there is an argument",
           "paragraphs": [
-            "For an encounter, enable turn-based combat in the campaign settings. Decide who will check initiative and the sheet if the narration gets muddled. When the panel and the prose disagree, pause. A player can start a message with “OOC:” to address Franz outside the fiction. Ask for one correction, name the affected character and wait for the sheet or panel to reflect it.",
-            "Finish by writing down one resource spent and one decision left open. On the next visit, check them before the group starts telling the story of last week’s game from memory. It is an inexpensive way to discover how much housekeeping this particular table is willing to do."
-          ]
+            "Use the “OOC:” prefix at the start of a message to ask Franz about the current state or request a correction outside the scene. The message should carry an OOC badge. If a potion was consumed twice, have one person name the potion, its owner and the expected count. Read the resulting inventory before continuing. Four explanations of the same error can leave the table debating which correction is the latest.",
+            "Stop the session while there is still a small open decision. Record who has the letter, whose favor the group owes and which resource is gone. On the next visit, check the panel and notes for those facts before recounting events from memory. If the players are eager to argue about opening that letter and comfortable spending a minute correcting a sheet, the first evening has told the host what they needed to know."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A three-line note to carry into session two",
+            "text": "Letter: [current holder] has the sealed copy.\nUnfinished decision: [character] promised [person] an answer before [event].\nResource to verify: [character] ended with [number] uses of [item or ability]."
+          }
         }
       ],
       "sources": [
@@ -557,31 +1027,80 @@
       "slug": "friends-and-fables-encounter-repair",
       "title": "Repair a broken encounter in Friends & Fables",
       "category": "Guide",
-      "summary": "A defeated creature still has a turn. Find the last correct state, make one change, and check the result before the next character acts.",
+      "summary": "Pause on the first impossible turn and compare the narration with the encounter record. A single named correction to Franz is easier to verify than replaying an entire fight.",
       "date": "2026-12-01",
       "games": [
         "friends-and-fables"
       ],
       "sections": [
         {
-          "heading": "Stop on the first impossible turn",
+          "heading": "Freeze the encounter on the last agreed action",
           "paragraphs": [
-            "If a defeated enemy gets called to act, leave the dice alone for a moment. Read the last attack that everyone agrees happened. Was the enemy defeated in the narration, reduced to zero on the encounter panel, or both? Note the exact creature and whose turn should follow it. Two guards with the same description are a good reason to check their map positions as well.",
-            "Franz uses tools to roll, maintain initiative, and change combatants’ hit points and positions. Those operations and the prose can disagree. Saying that a guard lies still might fix a paragraph while leaving a very lively guard on the next initiative count."
+            "A defeated opponent gets called back into initiative. Someone’s last spell slot is still on the sheet after they cast the spell. A player sees a dagger listed in their inventory and lying across the map at the same time. Whatever the symptom, ask the next player to hold their action. Every extra turn creates more choices that depend on the disputed state.",
+            "Find the last action on which everybody agrees. Read the prose and look at the recorded hit points, participants and initiative. A guard who flees the scene is a different case from a dead guard left on the turn list. A second guard with the same description may still be entitled to act. Write down an unambiguous identifier such as the creature’s displayed name and its north-gate position before telling Franz what to change."
           ]
         },
         {
-          "heading": "Send a correction Franz can carry out",
+          "heading": "Repair the record that will determine the next turn",
           "paragraphs": [
-            "Start the message with “OOC:” and ask for the smallest change that would resolve the disagreement. For example, “OOC: Remove the defeated north-gate guard from this encounter. The south-gate guard is still fighting.” The names and the scope give the game master something specific to update. Look for the OOC badge on the message.",
-            "Check the encounter panel when Franz replies. Is the right guard gone? Is the surviving one still on the map? Does the next turn belong to the right character? Only ask for a turn-order correction if that last problem remains. Restarting a fight from scratch can discard perfectly good positions and damage from the earlier round."
-          ]
+            "Combat V4 gives Franz tools to change positions, hit points, teams and turn order and to add or remove a participant. If the issue is purely descriptive, the encounter panel may already be right. Ask for the narrative correction you need and carry on. If the panel still includes a defeated figure, correcting a sentence about its funeral will leave the creature free to take another turn.",
+            "Start a message with “OOC:” to address the game master outside the fiction. Include the affected figure, the one change to make and, if there are near-identical names, the figure to leave alone. Look for the OOC badge. Keep a request to remove someone separate from a request to reorder initiative. Removing a figure may settle the ordering problem without a second instruction."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Match an encounter error to the state worth checking",
+            "columns": [
+              "What looks wrong",
+              "Check",
+              "Smallest useful change"
+            ],
+            "rows": [
+              [
+                "Vanquished creature can still act",
+                "Participants, hit points and initiative",
+                "Remove the specific defeated combatant."
+              ],
+              [
+                "An effect stays active after expiry",
+                "Encounter notes",
+                "Update or remove its expired condition."
+              ],
+              [
+                "A dagger returns without being picked up",
+                "Character inventory",
+                "Restore the agreed carried quantity."
+              ],
+              [
+                "A second creature stands in the wrong hex",
+                "Map token and creature identity",
+                "Correct only the affected position."
+              ],
+              [
+                "A resource disappears twice",
+                "Sheet and last agreed cast or use",
+                "Restore the difference and inspect the resulting balance."
+              ]
+            ]
+          }
         },
         {
-          "heading": "Look where the lasting effect lives",
+          "heading": "Check the actual state before accepting another roll",
           "paragraphs": [
-            "For an ongoing spell, open the encounter notes and inspect its duration, target and end condition. Those notes are editable. A dagger thrown across the room calls for an inventory check instead. For a disputed roll, the roll dialog also supports entering a result from physical dice through its top-right toggle.",
-            "If an error comes back after the correction, let the group record a ruling and move on. Keep the remaining spell slots, wounds and survivors in the record. An evening spent deciding who escaped is usually worth more than an evening asking a dead guard to stay down."
+            "Read the encounter panel again after Franz acknowledges the request. Find the surviving combatants and identify whose turn is next. If a cleric already spent a resource on the disputed turn, look at that character’s sheet before asking for a second payment. The point of repairing an encounter is to preserve the parts the party earned. Restarting it can erase sensible movement, damage and difficult choices alongside the error.",
+            "For a rules disagreement, establish which die, modifier or target was in dispute. The roll dialog supports entering a result from physical dice through the top-right toggle. That can help a group that trusts its own roll or wants to use its table dice. Moving the roll offscreen does not settle whether a character was entitled to make it. Agree on the ruling first."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A repair request the table can verify",
+            "text": "OOC: Remove the defeated north-gate guard from this encounter. The guard beside the wagon is still fighting. Keep the party’s current positions and damage."
+          }
+        },
+        {
+          "heading": "Put continuing effects in encounter notes with an expiry",
+          "paragraphs": [
+            "A spell may correctly affect the first blow and still be forgotten two turns later. Encounter notes record effects with conditions and durations, and a player can edit them. Read the note for the caster, target and end condition. If the effect has already ended, a stale note can be as misleading as a missing one. For a thrown weapon, check inventory instead. The position of a creature belongs on the map.",
+            "If the same error survives a targeted correction, agree on a table ruling and record it in words the party can carry to the next scene. Capture the surviving creatures, remaining resources and any effect that outlasts the fight. A recurring wrong slot count is a reason to keep the ruling close to the sheet. It is rarely a reason to spend the rest of the evening putting the same figure back into initiative.",
+            "For a recurring failure, record the input, the expected update and the state left behind. A short sequence of events is much easier to bring back to a later session than a long complaint about the whole combat system."
           ]
         }
       ],
@@ -612,31 +1131,75 @@
       "slug": "novelai-lorebook-first-entry",
       "title": "Your first NovelAI Lorebook entry, from key to context",
       "category": "Guide",
-      "summary": "Set up a ferry with an inconvenient rule, then use the Context Viewer to find out exactly when the rule reached the story.",
+      "summary": "A NovelAI Lorebook entry is worth keeping when its key activates naturally, its text fits, and the next generation receives the fact you intended. Last Context lets you check each part.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "Give the ferry a rule worth remembering",
+          "heading": "Begin with one detail that can alter a decision",
           "paragraphs": [
-            "Open your story’s Lorebook and create an entry. Set the Entry Title to Reed Ferry. In Entry Text, put “The Reed Ferry sails only at low tide. Mara pilots it and refuses upriver coins.” Include the name in the text itself. The title is there to help you organize entries and stays outside the material sent to the model.",
-            "In Activation Keys, add Reed Ferry. Add Mara the pilot if people in the story are likely to call her that. Keep Enabled on and leave Always On off for now. This lets you see whether a natural mention can call up the entry. A key such as water would leave the ferry competing for attention whenever someone washed a dish."
+            "Choose a recurring element with a useful constraint. For this exercise, use a small astronomical observatory where the lens is uncovered only after the town bell sounds. The astronomer, Senn, keeps the key. A protagonist who arrives too early must find the bell ringer, wait outside or persuade Senn to bend the rule. That gives the detail a job.",
+            "Open the Lorebook and add an entry. Use Bellglass Observatory as the Entry Title. In Entry Text, repeat the observatory’s name and write the rule in ordinary prose. The title helps you navigate the editor and is invisible to the model. A body that begins “It opens at dusk” gives the model a pronoun without a reliable subject. Check that the Enabled toggle is on and leave Always On off while you test the keys."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A first entry you can adapt for a different setting",
+            "text": "Entry Title: Bellglass Observatory\nEntry Text: Bellglass Observatory keeps its lens covered until the town bell sounds. Senn, the astronomer, carries the only cabinet key.\nActivation Keys: Bellglass Observatory, Bellglass\nEnabled: on\nAlways On: off"
+          }
+        },
+        {
+          "heading": "Give each activation key a fair chance to appear",
+          "paragraphs": [
+            "Add Bellglass Observatory as an activation key. Add Bellglass if it is the name the characters actually use. Avoid assigning the generic word bell unless practically every mention of a bell in this setting ought to bring back the telescope. Ordinary keys ignore case. There is seldom a reason to begin a first entry with regular expressions or to adjust insertion stages merely to make a proper name work.",
+            "Write a scene in which someone asks for admission to Bellglass Observatory before the bell. Supply a reason your character cannot afford to wait. The narrator now has an interesting choice to make with the constraint. Avoid restating the lens rule in the same paragraph. Otherwise, a correct answer tells you nothing about whether the Lorebook contributed the information."
           ]
         },
         {
-          "heading": "Inspect the actual generation",
+          "heading": "Use Last Context for the reply you just received",
           "paragraphs": [
-            "Write a scene in which a passenger reaches the Reed Ferry at high tide. Generate a response. In the Advanced tab, choose Last Context to inspect the material used for that response. Current Context shows the material being assembled now, which can differ after you edit the story.",
-            "In the Context Viewer, find the ferry’s identifier and read Inclusion, Reason and Key. If the entry is missing, enable Show non-activated entries. Check the Enabled switch in the Lorebook if it still fails to appear. Read the actual inserted text too. Context limits can trim material, particularly when several entries demand space at once."
-          ]
+            "Generate one response. Open the Advanced tab and choose Last Context. Current Context shows how the material looks now, which can differ after an edit. If you have just corrected a key and want to diagnose the reply that came before the correction, the distinction matters.",
+            "In the Context Viewer, locate the identifier for your entry. Check Inclusion, Reason and Key, then read the portion of the entry that actually made it into context. Show non-activated entries can reveal enabled entries whose keys did not fire. If the title still does not appear, return to the Lorebook and check whether the entry is disabled or hidden. Leave it visible for this exercise so that you can inspect it easily."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Read your NovelAI context check before changing settings",
+            "columns": [
+              "What you see",
+              "Likely issue",
+              "Try next"
+            ],
+            "rows": [
+              [
+                "Enabled entry is listed as inactive",
+                "No recent key match",
+                "Use one natural alias in the manuscript and generate again."
+              ],
+              [
+                "Identifier is present, but the useful line is missing",
+                "Entry is longer than the available room",
+                "Move the constraint forward and remove incidental description."
+              ],
+              [
+                "The full fact is present, but the scene contradicts it",
+                "Conflicting prior text or poor continuation",
+                "Read recent prose, then edit or retry the passage."
+              ],
+              [
+                "The viewer shows your correction after an earlier bad reply",
+                "You are examining a different context",
+                "Select Last Context to inspect the generation in question."
+              ]
+            ]
+          }
         },
         {
-          "heading": "Fix the right problem",
+          "heading": "Change the key, body or passage according to the failure",
           "paragraphs": [
-            "A missing entry calls for a better key or room in context. A present entry with an ambiguous sentence calls for a rewrite. A clearly stated rule that the narrator disregards calls for an edit to the scene. You can make that edit immediately without turning a short ferry note into a shipping manual.",
-            "Later, if Mara sells the boat, revise the ferry’s entry and give the new pilot a useful key. Mara may have a story of her own ashore. She deserves a separate entry if her name starts calling that boat into every room she visits."
+            "A missing entry calls for an inspection of the trigger and the recent story. An activated entry can still lose text when other entries and recent prose compete for available space. If the important line did not survive, shorten the entry or move the essential fact earlier. Some models, including Xialong, lack the finer placement controls available on others. Check the selected model before hunting for a menu your screen cannot show.",
+            "If the correct line arrived and the narrator opens the lens at noon anyway, check whether a recent paragraph already established an exception. Edit a genuine contradiction in the manuscript. Turning on Always On is a poor remedy for something the model already saw. Later, if the bell is taken down and the observatory changes its practice, update the original entry. An obsolete rule that activates perfectly is still obsolete.",
+            "To reuse the setting, export the Lorebook once the test works. Import it into a short, fresh story and mention Bellglass naturally. A successful transfer gives you a portable setting detail. It also exposes a key that only seemed effective because the original chapter repeated the rule elsewhere."
           ]
         }
       ],
@@ -661,32 +1224,76 @@
     },
     {
       "slug": "hidden-door-modifier-cards",
-      "title": "Remix Dracula with one Hidden Door modifier card",
+      "title": "How to use Hidden Door modifier cards in Dracula",
       "category": "Guide",
-      "summary": "Saturday Morning Cartoons brings cartoon physics to Dracula. Pick the card, then give a player a reason to check whether the ghost is wearing a mask.",
+      "summary": "Open Dracula, select Saturday Morning Cartoons, and check the remix preview. A single card gives you a playable question: can this particular haunting be explained by someone in a mask?",
       "date": "2026-12-01",
       "games": [
         "hidden-door"
       ],
       "sections": [
         {
-          "heading": "Open Dracula’s starter deck",
+          "heading": "Select Saturday Morning Cartoons on Dracula’s world page",
           "paragraphs": [
-            "Follow Play Dracula from the Hidden Door homepage. On the world page, look over the Victorian locations and the character cards, then choose Add Modifier Card. Select Saturday Morning Cartoons. A tick marks the selection. Back on the world page, look for the card alongside the new Create This Remix button.",
-            "Those are the steps we took while signed out on December 1. The card preview promised cartoon physics and suggested a ghost could be somebody in disguise. We stopped at Create This Remix. Everything below is an idea for playing the resulting story."
+            "Follow Play Dracula from Hidden Door’s homepage. The world page identifies Bram Stoker and Victorian England and lays out some of the characters and places you can play with. Look at those first. They give you the unmodified cast and setting against which the new card has to do its work. Open Add Modifier Card, select Saturday Morning Cartoons, and look for the tick. The card should now appear on the world page alongside a button labeled Create This Remix.",
+            "That sequence worked in our signed-out walkthrough on December 1. We stopped on the preview screen. The card’s description mentions cartoon physics and the possibility that a ghost is wearing a mask. You can decide whether that premise appeals to you before committing to the remix. It says nothing about whether a particular ghost will actually turn out to be human."
           ]
         },
         {
-          "heading": "Give the monster something to explain",
+          "heading": "Give Dracula’s cartoon rules a choice they can change",
           "paragraphs": [
-            "Take the ghost at its word for one scene. Ask it what happened to the last guest in the house. When the two of you meet again, try to catch the hem of its sheet in a door. The gag works either way. A real ghost might pass straight through. A person in a mask suddenly has to account for the story they told you.",
-            "I like this card for a first remix because it gives the player a fresh suspicion about an old monster. An extra adjective in the description of the castle would barely register. A different explanation for the haunting changes what you do in the corridor."
-          ]
+            "A modifier that changes what you try is more interesting than one that changes the adjective before “castle.” Saturday Morning Cartoons gives an investigator permission to entertain an absurd explanation. If a white figure appears in the passage, let your character see where it goes. Try to catch the back of its sheet in a closing door. A human in a hurry, a real ghost and a cartoon villain running on the spot all give you somewhere different to take the encounter.",
+            "Phrase the action as an attempt. “I pull his mask off and prove it was the butler” spends the whole mystery in one line and assigns a culprit in advance. A move that leaves the answer open gives another character a chance to surprise you. If the scene takes the disguise idea literally, the interesting question becomes who needed the haunting and what happens to that person now."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A first action for a cartoon Dracula remix",
+            "text": "I leave my lantern on the floor, hold the passage door half open, and wait for the white figure to pass. When the trailing cloth reaches me, I try to catch the hem in the door. Who else can see this?"
+          }
         },
         {
-          "heading": "Pick a different card for a different question",
+          "heading": "Use one starter card to isolate the kind of story you enjoy",
           "paragraphs": [
-            "Try Back to School if you want to find out who the Count would invite to his table. Try Rivals to Lovers if you have two characters in mind and an errand that forces them to cooperate. For a first outing, keep the same cast and use one modifier. It’s much easier to decide whether you want a second episode when you can remember what made the first one fun."
+            "Hidden Door’s starter deck offers several ways to move the same cast. Back to School changes the institution around the characters. Rivals to Lovers changes what two people stand to lose when an alliance breaks. Modern Day changes the tools available to a protagonist who needs to contact somebody before dark. Pick the card that affects the decision you want to make in the first ten minutes.",
+            "Save a big combination for a second outing. A modern school romance in which everybody is also a vampire sounds delightful, but it’s hard to tell which part made the first scene sing. With a single modifier, you can learn something quite precise about your taste. Perhaps you love the original power struggle and want a new way to play it. Perhaps you’d happily lose the castle altogether to keep those two rivals in the room."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Four starter cards and the decision each puts on the table",
+            "columns": [
+              "Modifier",
+              "A move to try",
+              "A consequence to follow"
+            ],
+            "rows": [
+              [
+                "Saturday Morning Cartoons",
+                "Look for a practical trick behind an apparition.",
+                "Who benefits if the household believes in ghosts?"
+              ],
+              [
+                "Back to School",
+                "Ask a rival for an invitation to a private gathering.",
+                "Who paid a social price for letting you in?"
+              ],
+              [
+                "Rivals to Lovers",
+                "Trust a rival with a task you could do alone.",
+                "Does the rival keep that trust in public?"
+              ],
+              [
+                "Modern Day",
+                "Warn a friend before the antagonist can reach them.",
+                "Who sees the warning and can act on it?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Carry one consequence from the remix into the next scene",
+          "paragraphs": [
+            "After a satisfying encounter, write down one thing a witness has reason to remember. A guest who loaned you the key to the costume cupboard might want it back before the Count notices. Take that guest aside later and ask for another favor. A refusal, a bargain, or an offer to help cover your tracks all make the debt playable. A second elaborate description of the ghosts’ outfits contributes rather less.",
+            "If the consequence vanishes, introduce it once in the next action through something your character could really say. Repeating “remember our deal” at every turn is a chore. When the best part turns out to be how the existing characters respond under new circumstances, try another card in the same world. If what you really wanted was to build an entirely different institution with its own hierarchy and rules, Hidden Door’s Atlas creator tools are a better home for that idea."
           ]
         }
       ],
@@ -715,9 +1322,9 @@
     },
     {
       "slug": "ai-dungeon-vs-friends-and-fables",
-      "title": "AI Dungeon or Friends & Fables for your next party?",
+      "title": "AI Dungeon vs Friends & Fables for solo and group campaigns",
       "category": "Comparison",
-      "summary": "For a party that wants spell slots, positions, and disputed rolls to count, pick Friends & Fables. AI Dungeon gets the nod for improvised adventures where the best idea can change the whole premise.",
+      "summary": "Choose Friends & Fables for a party that wants spell slots, positions, and disputed rolls to count. Choose AI Dungeon for a serial that any player can steer into a new genre between turns.",
       "date": "2026-12-01",
       "games": [
         "ai-dungeon",
@@ -725,23 +1332,74 @@
       ],
       "sections": [
         {
-          "heading": "The last spell slot on the bridge",
+          "heading": "Choose Friends & Fables for tracked encounters and AI Dungeon for open fiction",
           "paragraphs": [
-            "Picture a rope bridge coming apart under the last member of the party. The wizard has already cast her best spell. Can she cast it again to get everyone across? If you can hear four people asking to see her character sheet, book the session in Friends & Fables. During turn-based combat its game master, Franz, has tools to track spell slots, move participants, and update the order of play. A player can even roll physical dice and enter the result.",
-            "That machinery earns its keep when somebody proposes a wild rescue. Throw a weapon, for instance, and the combat system can remove it from your inventory. Having to go back for a favorite blade gives the next scene a reason to exist. It also gives the group a record to inspect if a move goes wrong. Someone has to be willing to pause and sort it out."
+            "Friends & Fables is the better home for a party that enjoys arguing about what its characters can legally do. A ruling changes the next person’s options. If the wizard uses the last available spell slot on a rescue, somebody else must find a way out of the next fight. Franz, the game master, has encounter tools for the roll, the spend, and the characters left on the field. The party gets a record it can inspect together.",
+            "AI Dungeon makes a different promise. You can give a character almost any intention you can put into a sentence, or step into Story mode and write part of the world into existence yourself. I’d take that freedom for a two-person pirate serial. For a party banking its plan on the wizard having precisely one spell left, I want the character sheet."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which game should host this campaign?",
+            "columns": [
+              "Campaign decision",
+              "AI Dungeon",
+              "Friends & Fables"
+            ],
+            "rows": [
+              [
+                "A player wants to invent a new faction mid-scene",
+                "Story can establish it immediately.",
+                "Franz and the campaign’s world records provide the setting to expand."
+              ],
+              [
+                "A player throws their only weapon",
+                "The narrator and players maintain that fact in ordinary play.",
+                "Combat can remove the thrown item from inventory."
+              ],
+              [
+                "The party disagrees about a lasting spell",
+                "Agree on the fiction or supply custom scenario rules.",
+                "Inspect the slot, encounter notes, and affected characters."
+              ],
+              [
+                "The group wants to roll at the table",
+                "Set a house procedure and narrate the outcome.",
+                "Manual roll entry supports physical dice."
+              ],
+              [
+                "A fifth player wants a regular seat",
+                "Start from which collaborative adventure the group wants.",
+                "Check host capacity; Pro lists five-player campaigns."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Friends & Fables makes a spent resource everybody’s problem",
+          "paragraphs": [
+            "Turn-based combat is the choice that matters here. Franz can update hit points, participants, positions and turn order. Thrown weapons can leave inventory, summoned creatures can join an encounter, and spell slots can run out. Encounter notes give lasting effects somewhere to live between actions. If the outcome sounds wrong, look at the state where the disagreement began. When the prose says the spear is on the floor, check the inventory before someone throws it a second time.",
+            "There is room to improvise within that structure. The game supports an attempt with an improvised weapon, for instance, and offers a manual roll option for players attached to their own dice. The judgment call is whether your group enjoys settling a small correction. If the narration and the sheet disagree, the nicest sentence in the world won’t tell the next player which target still has hit points. Someone needs to stop, reconcile the record and resume from a shared position."
           ]
         },
         {
-          "heading": "How much rope does the story need?",
+          "heading": "AI Dungeon lets a player change the premise in the same turn",
           "paragraphs": [
-            "AI Dungeon is my pick for the group that hears “rope bridge” and immediately wants to know who built it, who burned the other one, and whether the toll collector can be persuaded to join a traveling circus. A player can attempt any of that through Do and Say. Story lets a collaborator add a detail both sides of the table like. Give the toll collector a Story Card if he’s coming along for the season.",
-            "You can design a scenario with scripted rules in AI Dungeon. Counting arrows in an ordinary adventure still takes more care than putting the archer on a Friends & Fables sheet. In return, nobody needs to build the circus before the party runs off to join it."
+            "Do asks for an action and Say supplies dialogue. Story makes the big difference between these games. A player can introduce a letter from the crown, establish that a villain has a sister or skip a tedious crossing in a line of narration. The group effectively has a second set of authors sitting on the player side. The best collaborators use that power to leave somebody else an opening. A pirate who finds a sealed letter is more fun to follow than a pirate whose player supplies the letter, solves the mystery and crowns himself king in the same message.",
+            "A long-running improvisation still benefits from bookkeeping. Put a recurring name and a small set of stable facts in a Story Card. Use a trigger that the party actually types. Keep an urgent shared fact, such as who currently holds the charter, in Plot Essentials. A scenario author can add scripted rules. Picking an ordinary community adventure because the cover promises a dungeon is a poor way to guarantee a particular rule will be enforced."
           ]
         },
         {
-          "heading": "Count the guests before choosing a host",
+          "heading": "In Friends & Fables, the host’s plan sets the party size",
           "paragraphs": [
-            "Friends & Fables caps party size by the host’s plan. A fifth player changes which tier you need, even for one evening. Settle that before the group puts time into their characters. For a pair of friends trading scenes whenever their schedules allow, start an AI Dungeon adventure instead. Give yourselves a destination and see whether either of you still cares about reaching it by the second session."
+            "For four people, check campaign capacity before anybody spends an evening creating a backstory. The Friends & Fables price list allows three players on Free, four on Starter, five on Pro and six on Legend. The host’s plan can cover the friends who join. A fifth regular player therefore changes the hosting decision even if the group meets infrequently and sends few messages. Standard turns and premium credits are separate details to review once you know everybody fits.",
+            "Preparation has a social cost as well. A group coming back after a week in Friends & Fables can look at the party and encounter state. Players who primarily enjoyed inventing rival shipping companies may remember neither the order of initiative nor why the archer used her reaction. In an AI Dungeon serial, ending the evening with one sentence about the latest betrayal can be enough to bring that particular group back. Ask what your players actually want to find waiting when the next session opens."
+          ]
+        },
+        {
+          "heading": "Try a disputed move in each game before committing a campaign",
+          "paragraphs": [
+            "Give the party one loose weapon, an injured companion, and a narrow escape. Make a player choose between retrieving the weapon and helping the companion. A Friends & Fables group should be able to point to who moved, what was spent, and what remains to be done. If the players are happily discussing those details, the overhead has bought them something worth keeping.",
+            "Give the same situation to AI Dungeon and let somebody invent the person who picks up the abandoned weapon. If the table would rather follow that stranger for the next hour, start the campaign there. One evening with a small, genuinely disputed move is a cheaper way to learn this than discovering six sessions in that half the party expects a referee and the other half wants to write the show."
           ]
         }
       ],
@@ -778,9 +1436,9 @@
     },
     {
       "slug": "ai-dungeon-vs-novelai",
-      "title": "AI Dungeon or NovelAI for a text adventure?",
+      "title": "AI Dungeon vs NovelAI for players and fiction writers",
       "category": "Comparison",
-      "summary": "Play AI Dungeon when you want to question the witness. Reach for NovelAI when you also want to rewrite the witness’s line until you can hear who’s speaking.",
+      "summary": "Start in AI Dungeon to play other people’s adventures or improvise one with friends. Choose NovelAI for a story you plan to revise, troubleshoot line by line, and export as a manuscript.",
       "date": "2026-12-01",
       "games": [
         "ai-dungeon",
@@ -788,23 +1446,74 @@
       ],
       "sections": [
         {
-          "heading": "Who gets the next line?",
+          "heading": "AI Dungeon gets players moving and NovelAI gives writers an editable draft",
           "paragraphs": [
-            "A detective has thirty seconds before the last train pulls out. In AI Dungeon, choose Say, ask the witness who bought the second ticket, and leave the reply to the narrator. Do gets the detective onto the train. If a partner has a better exit for the witness, Story lets them write the departure straight into the adventure. The verbs keep the action moving.",
-            "NovelAI’s Text Adventure offers Do and Say too. Its stronger case is the minute after the reply appears. Suppose a witness in a 1930s mystery says she’ll text you the receipt. Edit the line to say she left it at the telegraph office and continue from there. A writer can make that single sentence do two jobs. It restores the period voice and gives the detective somewhere to go."
+            "Choose AI Dungeon when you want to be the detective. Its directory of scenarios and clearly separated action verbs can get you from browsing to asking the first witness a question without deciding how the whole mystery should work. Choose NovelAI when you want the witness to speak in a voice you can revise across three chapters. The manuscript, its alternate branches and the material used to generate each reply are things the writer can examine.",
+            "Both products can continue a text adventure. An excellent opening paragraph would be a poor tiebreaker. Think about a more common moment in the middle of a story. A character gives the wrong answer for a plausible reason and you want to fix exactly one detail while keeping the rest. The two products make different habits of that work."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Pick the editor or adventure space you will use most",
+            "columns": [
+              "What you want to do",
+              "AI Dungeon",
+              "NovelAI"
+            ],
+            "rows": [
+              [
+                "Start with somebody else’s premise",
+                "Explore published scenarios and take a role.",
+                "Start from a story or import a scenario package."
+              ],
+              [
+                "Speak as the protagonist",
+                "Say and Do keep the player in the scene.",
+                "Text Adventure also supports action and speech."
+              ],
+              [
+                "Write from outside the character",
+                "Story adds narration directly to the shared adventure.",
+                "Edit the passage and generate from the revised text."
+              ],
+              [
+                "Investigate a recurring contradiction",
+                "Check Plot Essentials, Story Card triggers, and context allocation.",
+                "Compare Last and Current Context, including Lorebook activation."
+              ],
+              [
+                "Send a finished chapter",
+                "Its main draw here is continuing the adventure in the game.",
+                "As Plaintext exports the visible prose without the native branching history."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "AI Dungeon gives the next move to whichever player has an idea",
+          "paragraphs": [
+            "Say lets you ask the stationmaster when the last train left. Do lets you run for it. Story lets a collaborator add a detail from outside the protagonist’s immediate reach, perhaps the sound of the signal box telephone ringing behind a locked door. A scene can move at the speed of the most interested person in it. The price is that everybody needs some agreement about how much of the plot a player is allowed to supply in a single turn.",
+            "For a casual mystery, use that flexibility. If a companion has invented a better suspect than the one in your opening, take the detour. The practical tool for a recurring suspect is a Story Card. Give the entry the actual identifying facts and use the name the players put in dialogue as a trigger. The AI sees the entry when it comes into context. Hiding a vital clue in the card’s private Notes field leaves the narrator without the clue."
           ]
         },
         {
-          "heading": "Look inside the alibi",
+          "heading": "NovelAI makes a wrong line of dialogue cheaper to investigate",
           "paragraphs": [
-            "Both games let you associate background material with a name. An AI Dungeon Story Card for the stationmaster can carry the detail that he locks the parcel room at nine. Plot Essentials can hold the running deadline for catching the train. In NovelAI, the Lorebook and Memory field cover much the same ground. NovelAI’s context viewer is particularly handy when a line rings false. Look for the stationmaster’s entry among the text supplied to the model. A fact left out of the input needs a different fix from a fact the model received and ignored."
+            "Suppose a witness in a period thriller offers to text a photograph of the evidence. Edit her line so she left the print at the station and carry the generation forward from there. You have repaired the period voice and introduced a location for the next scene. In a project full of such revisions, NovelAI’s editor is the more valuable piece of design. Earlier attempts can survive in the working history even when only the corrected passage is visible on the page.",
+            "If the same error returns, open Last Context. Look at the text the model received for the previous generation. Was the entry for the witness included? Did the story’s recent pages establish the period clearly? Compare Current Context after changing one entry. Seeing whether the right material arrived helps you decide if you need a more useful trigger, a shorter note, or simply a better sentence. A model can still disregard a fact it received. Rewriting the whole Lorebook in response to that one bad line would make future diagnosis harder."
           ]
         },
         {
-          "heading": "What do you want to keep?",
+          "heading": "Use Plot Essentials for an adventure premise and NovelAI’s Memory for recurring context",
           "paragraphs": [
-            "For an evening of playing somebody else’s scenarios, choose AI Dungeon. Its library gives you somewhere to go when this particular train reaches the terminus. For a detective serial you intend to finish and give to a reader, choose NovelAI. Export the current prose to plain text, or keep the native story file when you want the discarded branches too.",
-            "If both sound appealing, try the same short interrogation in each. Give the witness one awkward line to correct. The tool you prefer for that small, frequent job deserves more weight than whichever narrator happened to write the flashier opening."
+            "Use short, durable facts in either system. In AI Dungeon, the current deadline belongs in Plot Essentials if it needs to influence the adventure even when nobody mentions a particular name. A named station can live in a triggered card. Past actions, cards and other material share limited context. A single paragraph of relevant background is easier to retain and check than an essay on the national rail network.",
+            "NovelAI’s Memory can hold the setting and the current predicament. A named location can have its own keyed Lorebook entry. Author’s Note is a stronger, more recent influence by default and suits a short direction about the current writing. Put enduring geography in one place and the temporary mood of an interrogation in another. When the detective leaves the interview room, you can clear the instruction to keep every answer evasive without losing the location of the parcel office."
+          ]
+        },
+        {
+          "heading": "NovelAI wins for a manuscript and AI Dungeon wins for another evening’s play",
+          "paragraphs": [
+            "For a story you will eventually hand to someone, NovelAI offers an unusually clear end to the job. Export plain text for a reader. Keep a native .story copy for a collaborator who needs the branches and history. A playable scenario is a third possibility with a description and placeholders. Those are different things a writer might genuinely want after a month’s work.",
+            "For a player who would rather leave this case closed and try somebody else’s space opera tomorrow, choose AI Dungeon. The scenario library matters at the end of one adventure as much as at the beginning of the next. If you remain split, run a short interrogation in each product, make one deliberate correction, and pick up the story the next day. Notice whether the more enjoyable return is making a character’s next move or improving a sentence you couldn’t quite get right the first time."
           ]
         }
       ],
@@ -845,9 +1554,9 @@
     },
     {
       "slug": "hidden-door-vs-ai-dungeon",
-      "title": "Hidden Door or AI Dungeon for a story worth returning to?",
+      "title": "Hidden Door vs AI Dungeon: pick a familiar cast or a freeform campaign",
       "category": "Comparison",
-      "summary": "Hidden Door suits a player with a favorite cast. AI Dungeon suits a player liable to abandon the cast for the stranger who delivers a letter halfway through dinner.",
+      "summary": "Choose Hidden Door for a story in a recognizable world whose characters and relationships you want to explore. Choose AI Dungeon if you want to invent the setting, change genre mid-adventure, or write the outcome of a scene yourself.",
       "date": "2026-12-01",
       "games": [
         "hidden-door",
@@ -855,23 +1564,74 @@
       ],
       "sections": [
         {
-          "heading": "Bring one unwelcome guest",
+          "heading": "Hidden Door wins for fan fiction and AI Dungeon wins for improvisation",
           "paragraphs": [
-            "An estranged cousin arrives at dinner with the deed to the family house. A good reason to choose Hidden Door is that you already know exactly whose face you want to see when the deed comes out. Pick a catalog world whose loyalties mean something to you. Its existing cast, item cards, and locations give the player a social order to disturb. Catalog play is free under the current terms.",
-            "A modifier can put that same family under a different kind of pressure. Modern Day brings contemporary technology into the picture. Setting the dinner at school with Back to School changes who gets invited and whose favor matters. One tweak can carry a whole evening when everyone at the table knows the original."
+            "For a book club, take Hidden Door. Someone who has opinions about Elizabeth Bennet can act on them within minutes of choosing a familiar world. The cast and social order give even a small choice a charge. An invitation from a character you distrust is already a scene. You can spend the first evening deciding whether to accept, without writing the names, history and motives of every person at the party.",
+            "For a homebrew serial, take AI Dungeon. The stranger delivering the invitation can become the protagonist’s business partner, the venue can turn out to be a customs house, and the next chapter can start six years later. You can supply any of those turns yourself. A group that buys a game precisely so a referee will resist its wildest ideas should weigh that authority carefully. Some of the fun in Hidden Door is finding a way to get what you want out of a world another author has given you."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Hidden Door and AI Dungeon by the decision a player controls",
+            "columns": [
+              "Decision",
+              "Hidden Door",
+              "AI Dungeon"
+            ],
+            "rows": [
+              [
+                "Where the cast comes from",
+                "Enter a catalog world with existing character and location cards.",
+                "Choose a published scenario or introduce a cast in your own opening."
+              ],
+              [
+                "How to change genre",
+                "Select a modifier such as Saturday Morning Cartoons and create a remix.",
+                "Use Story to introduce a new premise directly in the adventure."
+              ],
+              [
+                "Who supplies the outcome",
+                "A narrator draws on the world, history, and dramatic guidance.",
+                "You can attempt an action through Do or write the result in Story."
+              ],
+              [
+                "Where to find a recurring character’s background",
+                "Open the world’s character card. A private conversation gives you a way to revisit that character.",
+                "A triggered Story Card can bring the relevant background into context when a name appears."
+              ],
+              [
+                "What to try before investing time",
+                "Play a catalog world for free before considering Atlas creation.",
+                "Play a short scenario, edit a turn, and add a single recurring fact."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hidden Door’s modifier cards put one deliberate twist on a familiar world",
+          "paragraphs": [
+            "In our signed-out look at Hidden Door’s Dracula setup, selecting Saturday Morning Cartoons added the card to the world page and changed its creation button to Create This Remix. The preview described cartoon physics and the possibility that a ghost might be someone in disguise. We stopped there. Even on that screen, the advantage over starting a fresh prompt was clear. You can agree on the twist while the original world and its character cards remain visible beside it.",
+            "For players who care about the source, this is a useful scale of intervention. Keep the Count, the house and the visitors, then see how an investigator armed with cartoon logic might read the same disturbance. Other cards can shift the period or the relationship between rivals. Private character conversations offer a reason to revisit a person who disappeared from the main scene. The poor fit is the player who finds the most interesting person in every work of fiction is a minor figure and wants to throw the rest of the cast away. AI Dungeon grants that wish more directly."
           ]
         },
         {
-          "heading": "Follow the messenger instead",
+          "heading": "AI Dungeon’s Story input gives the player final say over a detour",
           "paragraphs": [
-            "AI Dungeon is the easier choice if the dinner exists mainly to get you onto the road. Send your character after the courier. Invent a port where the deed was forged. Switch to Story and write the first sentence of the captain’s testimony yourself. The town can grow in whichever direction the players find interesting.",
-            "That freedom has an ordinary housekeeping cost. Put ownership of the house in Plot Essentials while the dispute drives the story. Give the cousin a Story Card with the name you actually use in dialogue. Otherwise a beautifully delivered confession may hinge on the wrong relative owning the place."
+            "Do and Say express what a character attempts. Story allows you to author part of the narration. If an adventure begins with dinner at a manor house and all you really want is a detective story about the staff, write the detail that puts the keys to the house in a servant’s hands. Keep the next action small enough to leave the narrator something to answer. Choosing an entirely new direction and choosing every event along it are two quite different amounts of work.",
+            "The cost of a long detour is keeping the new cast straight. Put an enduring premise in Plot Essentials, such as the staff having one day before the owners return. Give a recurring witness a short Story Card with the name you intend to use as its trigger. Facts in the entry can enter context when that name recurs. When a contradiction turns up, repair its source before adding a second competing explanation in dialogue. A coherent side plot is well within reach, but one of the writers at the table has to care enough to maintain it."
           ]
         },
         {
-          "heading": "The better book-club game",
+          "heading": "Hidden Door plans story payoffs. AI Dungeon lets you rewrite an outcome",
           "paragraphs": [
-            "For a book club, I’d choose Hidden Door. The pleasure is seeing how much trouble one player can cause among people everyone recognizes. Its narrator draws on prepared arcs and world history, so expect some resistance if you try to throw the plot away entirely. If your collaborators generally cheer when the messenger steals the show, choose AI Dungeon. A detour there can become next week’s premise with a few lines of writing."
+            "Hidden Door’s revised narrator can look up world facts and past events and consult guidance for particular dramatic situations. That design suits a player who wants an established rival to carry a grudge for reasons the player didn’t have to invent. Early launch impressions predate the revised narrator. Treat a specific refusal from the old version cautiously. The present design still aims to bring a dramatic thread somewhere, so a player is negotiating with the storyteller as well as with the cast.",
+            "In an ordinary AI Dungeon adventure a dispute can often be settled by editing or rewriting the disputed passage. That’s splendid for collaborators who want to agree on a more interesting consequence. It can undermine a campaign where failure only feels meaningful if the referee gets the last word. Decide who may change an outcome before players get invested in winning one. A scenario with custom scripts can impose its own rules, so read the setup if a particular mechanic is central to the choice."
+          ]
+        },
+        {
+          "heading": "Start with Hidden Door’s catalog before buying worldbuilding tools",
+          "paragraphs": [
+            "Try a catalog world first if an adaptation is the reason you came. Hidden Door lists catalog play as free. Atlas creation and sharing are a different commitment, worthwhile if you want to prepare a setting for other people to enter. The book club can settle the immediate question by picking one character and making a choice that risks losing their trust. If everyone wants to find out what the relationship looks like an episode later, stay there.",
+            "For AI Dungeon, try a public scenario or start a premise in a few lines. Change one consequential fact in Story mode. If deciding what the adventure becomes is the pleasure you hoped to find, you have your answer before building a library of lore. Choose Hidden Door for the people you want to meet again. Choose AI Dungeon when the most attractive part of that invitation is the address nobody has invented yet."
           ]
         }
       ],
@@ -916,32 +1676,66 @@
     },
     {
       "slug": "hidden-door-early-access-to-atlas",
-      "title": "How Atlas changed who can build a Hidden Door world",
+      "title": "Hidden Door’s Atlas opened worldbuilding to players in May 2026",
       "category": "News",
-      "summary": "Hidden Door opened Atlas on May 21, 2026. A player who once needed a world from the catalog can now turn campaign notes into a setting for somebody else to play.",
+      "summary": "Atlas, released May 21, 2026, lets creators turn an outline or campaign notes into a playable world. Returning players can still play catalog worlds for free and pay separately if they want to build and share their own.",
       "date": "2026-12-01",
       "games": [
         "hidden-door"
       ],
       "sections": [
         {
-          "heading": "The notebook became a way in",
+          "heading": "Atlas turned existing campaign notes into a playable starting point",
           "paragraphs": [
-            "Atlas accepts the sort of material a game master might already have lying around. Paste in a world outline, a character sheet, or notes from a tabletop session. Starting from a rough idea works too. A sequence of questions gives the creator a first draft to edit. The interesting controls come afterward. A creator can set the character archetypes a player can choose, objects to unlock, story hooks, and rules for technology or magic.",
-            "Consider a world in which crossing a river costs a year of the traveler’s life. In someone else’s adventure you might bargain with the ferryman once. With Atlas you can give that same rule to every new arrival and find out which players decide to stay on the bank. That is a much bigger change in what the audience can do than adding another published book to the shelf."
+            "The interesting new piece of Hidden Door on May 21 was the box where a game master could paste an old character sheet. Atlas accepts notes, an outline, a world bible or just an idea. A guided set of questions produces a draft the creator can edit. Someone who already had a good setting in a notebook could now decide what another player would find there, without coding an adventure.",
+            "That changes what it means to finish a project. A reader remixing a catalog world can call it a good evening when one story reaches a satisfying ending. An Atlas author is making a place in which several people might reach different endings. The useful unit of preparation is smaller than a novel and bigger than a single opening scene. A playable role, a reason to travel, and an object two people need are a better foundation than twenty pages of family history."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Three milestones for a returning Hidden Door player",
+            "columns": [
+              "When",
+              "What Hidden Door added",
+              "Who gained a new option"
+            ],
+            "rows": [
+              [
+                "August 13, 2025",
+                "Browser early access with published and public-domain worlds.",
+                "Readers could play with casts they recognized."
+              ],
+              [
+                "May 21, 2026",
+                "Atlas worldbuilding from notes or a guided idea.",
+                "Creators could prepare a setting for other players."
+              ],
+              [
+                "October 2, 2026",
+                "A revised turn engine with world context, history and dramatic guidance.",
+                "Authors gained a clearer explanation of how prepared material can enter play."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "The 2025 catalog gave readers characters they already cared about",
+          "paragraphs": [
+            "Hidden Door’s browser early access began on August 13, 2025. Public-domain worlds included Pride and Prejudice and The Wizard of Oz. Partnerships brought in works under copyright, including The Crow. Familiarity was part of the appeal. A player with a strong feeling about a particular character could enter the story with an agenda before seeing the first prompt. Established settings also gave the studio and its partners a say in what made a world recognizable.",
+            "Atlas brought a second route onto the same platform. A creator can set character archetypes, story hooks, unlockable items, and rules for technology or magic. A new player arriving from the catalog may know none of those things. An author has to show where it’s fun to push. “Nobody may open the observatory after winter begins” gives a stranger both a rule and a possible first transgression. A list of six historical directors asks them to do the author’s work before there’s anything to play."
           ]
         },
         {
-          "heading": "What the launch catalog contributed",
+          "heading": "Atlas authors can test the first role before making a world public",
           "paragraphs": [
-            "Browser early access began on August 13, 2025, with a different invitation. A reader could enter Pride and Prejudice or The Wizard of Oz, meet recognizable characters, and change what happened to them. Partnerships also brought works under copyright into play, including The Crow. A fan came with an opinion about what might happen next. The studio and its partners supplied the world itself.",
-            "Both kinds of authorship now share a catalog. On the current pricing page, a player can enter worlds for free. Making and sharing a world of your own is a separate creator offering. Check those terms before budgeting a campaign around a membership mentioned at the original launch."
+            "Hidden Door’s launch materials describe creating a character, completing the origin story and playing through the arcs an author has prepared. Use that sequence as a practical editorial pass. If the role is a court astronomer, what does the opening let that person do that a palace guard cannot? If the observatory has a forbidden instrument, when does the player first have a reason to touch it? Two character roles that lead to the same unanswerable demand for a password need more design work.",
+            "The current pricing guide also describes friends-only publication. That gives the author a sensible early audience. Hand one person the link without the notebook that explains the premise. Ask where they first understood their job and which item they wanted to use. The resulting answers are more informative than inviting them to admire a finished encyclopedia."
           ]
         },
         {
-          "heading": "What runs the world after you publish?",
+          "heading": "The October narrator gave world authors more reasons to write consequences",
           "paragraphs": [
-            "On October 2, 2026, Hidden Door described a revised narrator able to consult world details, earlier events, and written guidance for scenes such as a secret coming out. Those are tools a creator can write for. Give the ferryman a reason to waive the fee, and give someone else a reason to object. A paragraph about the river’s water color has fewer chances to matter at the table."
+            "On October 2, 2026, Hidden Door described revising the turn-by-turn engine. The narrator can consult history and world facts, assess a scene, and use written guidance for dramatic situations including a reveal. Its account explains an intention to prepare material that can matter later. It offers no guarantee that every player will encounter a particular secret or beat an author had in mind.",
+            "For the returning player, the immediate choice is simple. Catalog access is currently free. Creating and sharing worlds belongs to a separate offering. For the prospective creator, the practical question is whether a player who knows nothing about the notebook can find an interesting decision in the first few minutes. Atlas supplies several places to put that decision. The person with the notebook still has to write it."
           ]
         }
       ],
@@ -978,32 +1772,71 @@
     },
     {
       "slug": "novelai-xialong-adventure-input",
-      "title": "Xialong changed how NovelAI reads a player’s move",
+      "title": "Xialong changed how NovelAI interprets adventure commands",
       "category": "News",
-      "summary": "NovelAI’s March 31, 2026 release made a small piece of adventure-writing advice obsolete for Xialong. Its dedicated adventure mode turns player moves into instructions for the model.",
+      "summary": "With Xialong selected in NovelAI’s dedicated Text Adventure mode, enter the move in its normal control and let the app format it. Authors writing commands directly in the editor should use the model’s opening-brace instruct syntax.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "Look at the model before fixing the prompt",
+          "heading": "Xialong replaced the old adventure marker with instructions",
           "paragraphs": [
-            "A greater-than sign turns up in plenty of older text adventures. It marks the place where a player asks to do something and the narrator takes over. A player importing an old example into NovelAI could reasonably assume the sign belongs at the front of every new move.",
-            "Xialong changed that convention. NovelAI released the fiction-tuned GLM-4.6 model for Opus subscribers on March 31. With Xialong selected in the dedicated Text Adventure mode, the application sends your move as an instruction. In the action control, an attempt as plain as “listen at the captain’s door” is enough. Typing the old prompt marker by hand only adds another thing to account for when you read the answer."
+            "On March 31, 2026, NovelAI released Xialong, a fiction-tuned version of GLM-4.6, to Opus subscribers. Amid the model-size figures was a detail worth flagging for anybody who maintains a text adventure. With Xialong in the dedicated adventure mode, the application sends the user’s move as an instruction. An older example showing a greater-than sign before the protagonist’s action is a record of how that example was written. It isn’t a direction to type an extra character into every move.",
+            "Why care about one character? A scenario maker often learns the interface by copying a working passage. A line intended to tell the narrator how to interpret an action can end up displayed as part of the adventure, or copied again into instructions for the next player. An unlabelled example can survive several model changes. Give the player the control they should use and the model the instructions apply to alongside any example you share."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "How to enter an adventure move after Xialong’s March release",
+            "columns": [
+              "Setup",
+              "What to enter",
+              "What to check"
+            ],
+            "rows": [
+              [
+                "Xialong in dedicated Text Adventure",
+                "Use the Do or Say input for a normal move.",
+                "The selected control matches an action or a line of speech."
+              ],
+              [
+                "Xialong in the prose editor",
+                "Use the documented opening-brace instruct syntax for an instruction.",
+                "The author is writing in the editor, outside dedicated adventure mode."
+              ],
+              [
+                "An older or unknown model in a shared story",
+                "Read that model’s guidance before adapting the old “>” example.",
+                "The Story tab and scenario directions identify the model and mode."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "The Xialong action control handles an ordinary move for you",
+          "paragraphs": [
+            "In dedicated Text Adventure, try a bounded action such as listening at the captain’s door while staying in the corridor. Leave the answer to the narrator. If the character bursts in and confronts the captain, there are two useful things to check before touching a model setting. Did you actually ask to open the door? Has the immediately preceding scene already put the protagonist on the other side of it? A clear position and intention cost much less to fix in the opening than a page of remedies in the preset.",
+            "Say gives you a different check. Address a character whose presence the story has established and give that character a question to answer. A speech input and a physical attempt exercise different parts of the scenario. Keep both when writing instructions for other players. An example in which the user supplies the question, answers it, and declares the mystery solved makes it difficult to see how the interface handles an actual turn."
           ]
         },
         {
-          "heading": "Where an old adventure needs attention",
+          "heading": "A Xialong adventure in the prose editor needs its own instructions",
           "paragraphs": [
-            "The distinction matters most to people writing adventures directly in the editor. Outside the dedicated mode, NovelAI’s Xialong reference points authors to the opening-brace instruct syntax. Check the model on the Story tab, then check whether the adventure is running in Text Adventure mode. Two apparently identical lines can be arriving through different controls.",
-            "Keep a copy of the original before updating a shared scenario. In the duplicate, leave the opening and its lore alone. Try an action at the captain’s door, then a line of speech. Once both reach the narrator in the expected form, make any larger changes to the prose or preset. Changing all three at once makes an unhelpful reply surprisingly hard to diagnose."
-          ]
+            "Outside the dedicated mode, NovelAI directs Xialong users to the opening-brace instruct syntax when writing an instruction. First look at the model selected in the Story tab. Then establish where the player is typing. A scenario that looks like a text adventure because its opening says “you stand at a hatch” can still be running in the ordinary editor. The model’s documentation and the general Text Adventure page are explaining different combinations of controls.",
+            "Make a duplicate before changing a shared opening. Keep the original lore, initial situation and prompt intact while you update the instructions. Give the duplicate to someone with only the old player-facing directions and ask where they would enter their first action. If they reach for a different control than the one the scenario expects, you’ve found a documentation problem even before a paragraph is generated."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Player instructions for a migrated Xialong adventure",
+            "text": "This opening was prepared for Xialong in Text Adventure mode. Start with Do and enter: Listen at the closed door without leaving the corridor. Then switch to Say and ask the watch officer: Who has the captain’s spare key?"
+          }
         },
         {
-          "heading": "Why the command change matters more than a demo paragraph",
+          "heading": "Start with Xialong’s default preset when an old adventure stops responding",
           "paragraphs": [
-            "NovelAI also trained Xialong to reduce repetition and give retries a better chance of going somewhere different. That ambition is hard to judge from one lucky continuation. The input change is easier to use immediately. Anyone maintaining a scenario can replace a misleading instruction to type “>” with the actual mode and model the opening was written for. The next player gets to start with the mystery behind the door."
+            "NovelAI described training Xialong to reduce loops and give retries more varied continuations. At release, it recommended trying the model’s own default preset and system prompt and discouraged using a prefill. Those are developer recommendations for this model. They are useful when a migrated story has inherited several layers of settings whose purpose nobody remembers. Start with one change at a time so a clearer reply tells you something.",
+            "Save the experimental copy. Write down the model, mode, action, and first point where the response diverges from the intention. A repeated paragraph with the right action understood is a different fault from the engine treating an instruction as spoken dialogue. The first invites a look at the supplied prose and preset. The second justifies another look at the command path. A single entertaining continuation cannot establish how often Xialong repeats itself, but a migration note that names the right control saves every future player a little guesswork."
           ]
         }
       ],
@@ -1032,34 +1865,76 @@
     },
     {
       "slug": "hidden-door-who-knows-the-secret",
-      "title": "Why a Hidden Door detective should know less than the narrator",
+      "title": "Hidden Door’s mystery design depends on who learns each secret",
       "category": "Feature",
-      "summary": "A good mystery needs a thief, a witness, and someone capable of drawing the wrong conclusion. Giving all three the same impeccable memory would ruin it.",
+      "summary": "Hidden Door says it tracks who learned each fact and when. A fair mystery should let a witness draw the wrong conclusion from the right evidence, while keeping an unseen confession out of their dialogue.",
       "date": "2026-12-01",
       "games": [
         "hidden-door"
       ],
       "sections": [
         {
-          "heading": "One ring, three stories",
+          "heading": "Hidden Door records the witness as well as the fact",
           "paragraphs": [
-            "Suppose a thief buries a ring beside a greenhouse. The gardener sees a figure digging after dark. The detective sees mud on a guest’s shoes the next morning. A novelist can put those three observations on one page and still leave room for doubt. An AI narrator with the full transcript at hand has an awkward temptation. The detective can announce what happened before anyone has had the pleasure of being wrong.",
-            "This is the most interesting claim in Hidden Door’s November 25 account of its memory system. The studio says it records who learned a fact and when. A tool preparing the betrayal can see information that the tool writing a conversation has no business repeating. That matters more to this particular detective than another dozen chapters of searchable dialogue."
+            "A thief buries a ring beside a greenhouse. The gardener sees a figure digging after dark. The detective sees mud on a guest’s shoes the next morning. A novelist can put those three observations on one page and still leave room for doubt. An AI narrator with the full transcript at hand has an awkward temptation. The detective can announce what happened before anyone has had the pleasure of being wrong.",
+            "This is the most interesting claim in Hidden Door’s November 25 account of narrative memory. The studio says its system records who learned a piece of information and when. Capturing that distinction makes a real difference to a player’s investigative work. The thief can know where the ring is, the gardener can be entirely honest, and the detective can reach a plausible wrong conclusion. All three are useful characters. Giving the whole truth to every speaker would make only the thief worth questioning."
           ]
         },
         {
-          "heading": "What gets lost in a good summary",
+          "heading": "Hidden Door’s scene planner can know more than the speaker",
           "paragraphs": [
-            "“The gardener looked suspicious” sounds economical. It might mean the gardener doubts the guest. It might mean the detective doubts the gardener. Get that distinction wrong and the interrogation changes direction for a perfectly grammatical, entirely unfair reason.",
-            "Hidden Door describes organizing the record at the level of individual turns, scenes, and chapters, alongside facts about people and objects. Its narrator can also draw on written guidance for a reveal. Together those design choices make it possible to give a witness one incriminating detail and stop there. A system diagram can explain how that ought to work. A player still has to find out if a particular mystery holds together."
+            "A storyteller arranging a reveal needs to know which fact will matter later. A character trying to answer a question in the moment may tell a better story with a much smaller briefing. Hidden Door describes giving different information to the tasks that plan a scene and write its individual turns. Its revised narrator can consult the world model, history, and written guidance for particular dramatic situations. Under that design, knowing where the ring is buried does not oblige every speaker to bring it up.",
+            "There is a nice distinction here between a clue and a spoiler. The gardener can point out that the greenhouse door was open during a frost. The detective can notice dead seedlings and infer that somebody was outside for a long time. A narrator planning a later accusation benefits from knowing why the door stayed open. A witness quietly remarking that the thief propped it open with the ring box would spend an entire investigation in one sentence, unless that witness had some believable way to know."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Knowledge ledger for an original greenhouse mystery",
+            "columns": [
+              "Character",
+              "Has direct evidence of",
+              "May reasonably infer",
+              "Would need a new source for"
+            ],
+            "rows": [
+              [
+                "Thief",
+                "The ring’s hiding place and the time of burial.",
+                "Someone may notice disturbed soil.",
+                "What the gardener later told the detective."
+              ],
+              [
+                "Gardener",
+                "A figure digging by the greenhouse after dark.",
+                "The fresh patch of earth may matter.",
+                "The object underground or the digger’s identity."
+              ],
+              [
+                "Detective",
+                "Mud on a guest’s shoes and damage to the seedlings.",
+                "Someone visited the grounds after hours.",
+                "A verbatim account of the private burial."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A vague memory can reverse the meaning of a Hidden Door clue",
+          "paragraphs": [
+            "“The gardener looked suspicious” could mean the gardener doubts the guest or the detective doubts the gardener. A summary concise enough to keep for several chapters can still reverse the direction of suspicion. Hidden Door describes maintaining records at several scales, from turns and scenes to chapters, alongside facts about people and objects. That gives the system a way to recover more detail when an old observation comes under scrutiny.",
+            "Read an interview with the same care you bring to a detective novel. Who is making the assertion? Did they see the event, hear an account, or merely suppose it? A friend who heard a rumor at breakfast has a legitimate reason to know part of the story. Put that route of transmission into the notes for your mystery. A contradictory witness may be exactly the complication you wanted, while a perfect witness who somehow knows everything can leave you with nothing to play."
           ]
         },
         {
-          "heading": "Ask each witness separately",
+          "heading": "Private interviews reveal whether a Hidden Door mystery keeps its evidence straight",
           "paragraphs": [
-            "If your next story offers a private conversation, choose two people who saw different parts of the same event. Ask the gardener what happened in the garden. Give the detective a chance to offer an explanation in their own words. An unsupported guess can make an excellent lead. A verbatim account of a private conversation deserves a follow-up question. Who told them?",
-            "Leave room for the answer to surprise you. A servant may have overheard something. The gardener may be lying. The really satisfying moment comes when you can return to an earlier scene and see how a character reached a perfectly sensible, mistaken conclusion."
-          ]
+            "When your story offers a private conversation, choose two people with different access to the same event. Ask the gardener what the figure looked like. Ask a second witness what they learned after breakfast. Give each room to be mistaken. Keep a note of the first reply that contains a detail the speaker could only have obtained offscreen, then ask where it came from. A servant may have overheard something, a friend may have told a lie, or the answer may be a genuine slip.",
+            "A single missing route for a fact is a better observation than a sweeping claim that a game “remembers everything.” It gives you something to repair in the scene and something fair to judge in the next one. My favorite outcome would be a detective who takes the wrong suspect into custody for reasons I can trace. It would leave the thief an opportunity, the gardener a hard decision, and the player some actual detective work."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A follow-up that tests where information came from",
+            "text": "You say the box was empty when it reached the house. When did you first hear that, and who was with you? Tell me what you saw yourself."
+          }
         }
       ],
       "sources": [
@@ -1083,33 +1958,86 @@
     },
     {
       "slug": "novelai-exports-what-you-share",
-      "title": "Which NovelAI export should you send a reader?",
+      "title": "NovelAI exports explained: save the project, share the manuscript",
       "category": "Feature",
-      "summary": "Plain text sends the manuscript. A native story file can send its abandoned endings too. The distinction matters the moment somebody else is about to open the attachment.",
+      "summary": "Use As Plaintext for a reader, To File for an editable backup, and As Scenario for a new player. A native .story file can expose abandoned branches and retries even when the editor only shows the ending you chose.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "The villain dies in the other ending",
+          "heading": "NovelAI’s plain-text export gives a reader the current manuscript",
           "paragraphs": [
-            "Suppose your first draft of a duel kills the villain and the second lets her walk away. The second ending is the one on the page today. Choose To File in NovelAI and the resulting .story file includes both branches, along with undo and retry history. That makes a good working backup. It also makes an unusually generous spoiler for a friend who only asked to read chapter four.",
-            "For the friend, use As Plaintext. Open the .txt file and skim from the first line through the end of the duel. It contains the current story text and travels easily to a different editor. The similarly convenient To Clipboard option carries extra story data. It’s worth taking the extra moment to pick the export by name."
+            "Suppose you drafted a duel twice. In the first version the villain dies and the protagonist pockets the murder weapon. In the second the villain escapes, leaving a different mystery for the next chapter. Your beta reader ought to see only the second ending. Select As Plaintext in the Story tab. The .txt export carries the current story text, which a reader can open without needing to understand NovelAI’s editor or your experiments with the plot.",
+            "Open the file before sending it. Read the transition just before the duel and find its final line. This catches a surprisingly ordinary drafting mistake: a paragraph from the abandoned ending might still be visible in the selected version. A plain-text export strips out working data. It cannot recognize a spoiler you accidentally left in the manuscript itself. If the reader needs only one chapter, take that chapter from the exported text in a separate file."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "NovelAI export and transfer options by recipient",
+            "columns": [
+              "Recipient",
+              "Control and output",
+              "Check before sending"
+            ],
+            "rows": [
+              [
+                "Beta reader",
+                "As Plaintext → .txt",
+                "Open the current text and trim to the requested chapters."
+              ],
+              [
+                "Co-writer who needs discarded versions",
+                "To File → .story",
+                "Confirm the recipient should receive the native project history."
+              ],
+              [
+                "New adventure player",
+                "As Scenario → .scenario",
+                "Test the description, placeholders, and opening in a duplicate."
+              ],
+              [
+                "Your own recovery archive",
+                "Account settings → Download All Stories",
+                "Store the ZIP separately from individual handoff files."
+              ],
+              [
+                "Someone asking for plain prose in a chat",
+                "Open the text file and copy the passage itself.",
+                "To Clipboard in the export menu carries additional project data."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A native NovelAI story preserves alternate branches for a collaborator",
+          "paragraphs": [
+            "To File saves a .story file with branches and history. That is exactly the right handoff for a co-writer who wants to compare the two duels, recover an earlier direction or see how retries diverged. It is also how the first villain’s death could travel to an unsuspecting beta reader. The version currently visible in the editor is only one part of the native project. To Clipboard is another easy mistake because it sounds like an ordinary copy command. NovelAI says this export carries full story data too.",
+            "When a collaborator really does want an editable file containing only the chosen branch, make a duplicate. Keep the unaltered working copy. In the duplicate, Trim Story removes the alternate undo, redo and retry branches. Flatten Story goes further and treats the remaining text as a starting prompt. Pick the narrower change for the collaborator’s actual job. Somebody revising the next chapter rarely needs the original author to throw away the private archive in order to hand over a clean copy."
           ]
         },
         {
-          "heading": "The player needs a different first page",
+          "heading": "A NovelAI scenario needs a first screen a stranger can understand",
           "paragraphs": [
-            "Someone borrowing your adventure needs the premise and a way to make it their own. Pick As Scenario for a .scenario file. On import, it can present a description, tags, and placeholders for the new player to fill. Give a placeholder a job a stranger can understand. “Name of the duelist who taught you” gives a player a relationship as well as a blank to complete.",
-            "Try Duplicate and Start as Scenario before you send it. Read the opening with the default values, then substitute a very different name. Does the first paragraph still make sense? Catching a line that calls every protagonist “Sir Edmund” is easier while the author still has the editor open."
-          ]
+            "As Scenario exports a .scenario file. Importing it can show a description, tags and placeholders for a player to fill. This is writing for somebody sitting down at the beginning, so provide information the protagonist needs before the first move. “Name of the duelist who taught you” gives the player a relationship to build on. “Name 2” assumes they already understand your notes. If one field determines who the other characters think they’re addressing, make that job clear.",
+            "Use Duplicate and Start as Scenario to test the package. It runs a new copy with the Lorebook and settings, activating the placeholders as an import would. Try an unexpected name and relationship. Does the next scene still call every protagonist Sir Edmund? Can the new player tell who challenged whom without reading a lore entry? A scenario can be perfectly valid as a file and still depend on background that only its author remembers."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "Scenario handoff check",
+            "items": [
+              "Try a name unlike the default in every character field.",
+              "Read the first paragraph without consulting the world notes.",
+              "Check whether the starting relationship appears as the player specified.",
+              "Keep the playable .scenario and the private .story backup separately named."
+            ]
+          }
         },
         {
-          "heading": "Save the working copy for yourself",
+          "heading": "A NovelAI account archive belongs with backups, away from reader copies",
           "paragraphs": [
-            "For an archive, keep the native file intact. Download All Stories in account settings creates a ZIP of your collection. If you genuinely mean to hand another writer a native file with the old branches removed, make a duplicate first and use Trim Story there.",
-            "NovelAI says saved stories and Lorebooks are encrypted in your browser and that it processes the passage for a generation without keeping the text prompt. Once you send an export, the recipient can read the material that format contains. Read the attachment yourself before sharing a manuscript with a surprise ending."
+            "Download All Stories in account settings creates a ZIP of your collection. Keep that archive as the recovery copy. When you need to supply a manuscript, scenario and editable project to different people, put them in separate folders and identify the intended recipient in the filename. A critique partner opening “duel-chapter-four.txt” should be able to do the job they agreed to do without deciding which of three similar attachments contains spoilers.",
+            "The privacy policy describes a separate boundary. Saved stories and Lorebooks are encrypted in your browser. The service processes the passage supplied for generation in readable form and says it does not keep those text prompts. Once you deliberately export a file and give it to another person, the recipient can read the material that format contains. Choosing the appropriate export and inspecting the attachment is the part of that transaction the writer still controls."
           ]
         }
       ],
@@ -1134,32 +2062,106 @@
     },
     {
       "slug": "friends-and-fables-count-what-a-turn-costs",
-      "title": "How many Friends & Fables turns will your party use?",
+      "title": "Friends & Fables turn costs: count Franz replies, seats, and credits",
       "category": "Feature",
-      "summary": "Count replies from Franz and count seats at the table. Three players can describe a single search, and the host may need a larger plan before anyone sends a message.",
+      "summary": "One message from Franz counts as one turn. Free lists up to 25 turns per day and three-player campaigns. For paid play, match the host’s plan to party size first, then budget premium features separately from unlimited standard turns.",
       "date": "2026-12-01",
       "games": [
         "friends-and-fables"
       ],
       "sections": [
         {
-          "heading": "One search, several possible replies",
+          "heading": "Each message from Franz counts as one Friends & Fables turn",
           "paragraphs": [
-            "Three adventurers enter the study. One checks the desk, another the chimney, and a third the loose floorboards. Friends & Fables counts a turn whenever Franz, its game master, sends a message. If Franz answers the three declarations in a single reply, the table has used one turn. A party that waits for the result of the desk search before choosing where to look next may draw several replies from the same small room.",
-            "As of December 1, the free plan lists up to 25 turns a day. Paid plans list unlimited standard turns and also come with monthly credits. Keep those figures in separate columns. A bundle of 100 monthly credits does not mean that ordinary conversation stops after the hundredth answer."
+            "A party of three searches a study. One checks the desk, another the chimney, and a third the loose floorboards. Friends & Fables defines a turn as a message from Franz, its game master. If Franz answers all three declarations in a single message, that sequence costs one turn. If the group waits for the result of the desk search before anybody touches the chimney, the same room can use several turns. An initiative round and a message from the narrator are different units.",
+            "For a free evening, start with the actual daily allowance remaining. The published plan lists up to 25 turns per day. For these session budgets, assume the group has all 25 available, uses standard narration, and receives exactly the number of replies shown. These are arithmetic examples, independent of how quickly people type or how many minutes they spend debating a move. A free campaign does not gain another 25 turns every time the party enters a new room."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Worked turn estimates, assuming the full 25-turn free allowance and standard narration",
+            "columns": [
+              "Session plan",
+              "Franz replies by scene",
+              "Total",
+              "Against 25 available"
+            ],
+            "rows": [
+              [
+                "Short investigation",
+                "4 introduction + 6 interview + 5 search + 3 close",
+                "18",
+                "7 left"
+              ],
+              [
+                "Tactical evening",
+                "4 introduction + 3 planning + 15 combat + 6 aftermath",
+                "28",
+                "3 over"
+              ],
+              [
+                "Same investigation after 8 earlier replies",
+                "8 earlier + 18 new",
+                "26 for the day",
+                "1 over"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A short Friends & Fables session can fit 18 replies with seven to spare",
+          "paragraphs": [
+            "An introduction with four Franz replies, a social scene with six, a search with five, and a closing exchange with three total 18 replies. On the stated full allowance, 25 minus 18 leaves seven. That is comfortable space for a follow-up conversation. If the group has already used eight replies earlier that day under the same allowance, only 17 remain. The very same outline would then exceed what remains by one.",
+            "Now consider a fight. Suppose the introduction still takes four replies, planning takes three, the combat produces 15 and the aftermath takes six. That totals 28, three over the 25-reply allowance. The calculation does not assume that a round costs one turn, that every attack gets a separate reply, or that combining player messages will always produce one answer. A group can make its own estimate dramatically better simply by counting Franz’s messages during the first real encounter."
           ]
         },
         {
-          "heading": "Seats can settle the purchase before credits do",
+          "heading": "Friends & Fables party capacity sets the minimum host plan",
           "paragraphs": [
-            "The listed campaign sizes are three players on Free, four on Starter, five on Pro, and six on Legend. Friends can join under the host’s plan. A four-person party meeting once a month still needs room for a fourth person. A solo player getting through a daily allowance has an entirely different reason to consider Starter. Put the names of the regular players on paper before comparing the optional extras."
-          ]
+            "The current plan page lists three-player campaigns on Free, four on Starter, five on Pro and six on Legend. Friends can play under the host’s plan. Decide who will be present at the same time. Four people free for only one short session still need a campaign with room for four. Hundreds of unused credits would do nothing to add a fifth seat to a four-player campaign.",
+            "The December 1 price check listed monthly US prices of $19.95 for Starter, $29.95 for Pro, and $39.95 for Legend. On those prices, moving from Starter to Pro for a fifth seat adds $10 per month, assuming monthly billing and excluding taxes. If five players voluntarily split one $29.95 Pro subscription equally, the arithmetic is $5.99 each per month. That is a possible private arrangement among friends. The listed subscription belongs to the host, and annual billing or a later price change would alter the comparison."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Published campaign sizes and monthly USD prices checked December 1, 2026",
+            "columns": [
+              "Host tier",
+              "Campaign size shown",
+              "Monthly price",
+              "Bonus monthly credits listed"
+            ],
+            "rows": [
+              [
+                "Free",
+                "3 players",
+                "$0",
+                "No paid-plan credit allowance listed"
+              ],
+              [
+                "Starter",
+                "4 players",
+                "$19.95",
+                "100"
+              ],
+              [
+                "Pro",
+                "5 players",
+                "$29.95",
+                "300"
+              ],
+              [
+                "Legend",
+                "6 players",
+                "$39.95",
+                "600"
+              ]
+            ]
+          }
         },
         {
-          "heading": "What did that fight actually cost?",
+          "heading": "Unlimited standard turns and bonus credits pay for different things",
           "paragraphs": [
-            "During the first encounter, note the narration option, the opening credit balance, and how many times Franz replies. Check the balance again after the fight. Keep separately any images you generated during the session. Repeat the count for a conversation in town. A fight full of decisions about movement, targets, and damage gives the game master a different amount of work from one shared question at the inn.",
-            "Those two figures make a better case for an upgrade than a guess about how many hours a campaign lasts. If your only constraint is the fifth chair, price that chair. If the host loves a particular premium narration option, use your own session figures to work out whether you can keep it for the scenes where everyone is listening."
+            "Starter, Pro and Legend each list unlimited standard turns alongside monthly bonus credits of 100, 300 and 600 respectively. A Starter host needn’t divide 100 by the number of ordinary replies to estimate how long a standard campaign can run. Likewise, a reader looking at a heavy premium session from a previous pricing period cannot safely convert its minutes of play into a current charge. Use the actual option and credit balance visible for your account.",
+            "Measure one of your own encounters. Write down the balance before play and what you chose for narration. Count Franz’s replies. If you request an optional image during the session, keep track of that separately. A hypothetical balance going from 100 credits to 88 means 12 credits were spent while the party played. Eighteen Franz replies in the same interval establishes 18 turns. With mixed actions in the interval it does not establish a per-reply tariff. Repeating the check with the same settings and no optional extras is a better next measurement. In the meantime, you already have enough information to choose the right number of seats and plan a sensible stopping point for the evening."
           ]
         }
       ],

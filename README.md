@@ -10,6 +10,19 @@ Use Node.js 22.13 or newer. Run `npm ci`, then `npm run dev` and open the URL on
 
 Open `/admin/` on the hosted site and sign in with the editor’s ChatGPT account. Create an article, enter a headline and summary, select its category and related games, and add sections and source links. Save a draft to keep a revision private or publish to update the public article, archive, search, and feed. Withdrawing an article takes it out of the public directory and sitemap. The desk also exports newsletter subscribers with their personal unsubscribe links. This release collects subscriptions; sending issues requires a mailing service.
 
+Start each section in the article text with `##` and a heading that states the takeaway. Leave a blank line between paragraphs. Use the editor’s insertion controls or copy a template from “How to add tables, checklists and examples.” Each block belongs to the preceding section. A table takes two to four column names, then at least three data rows, with a vertical bar between cells. A checklist takes at least three lines beginning with `- `. An example preserves prompt or character-card line breaks. Give every published block a caption. For example:
+
+```text
+:::table Campaign handoff checks
+When | What to verify
+Leaving a shop | Price deducted from the purse
+Giving away an item | Recipient recorded as the holder
+Returning to camp | Inventory still reflects the handoff
+:::
+```
+
+For a review, select the game and score World memory, NPC motives and reactions, Player control, Playable systems, Fair rulings, Visual design, Access and cost, and Distinctive play. Use half-star steps from one to five. Give one specific reason for each score. The public review takes the arithmetic mean of the rubric scores and rounds it to one decimal place. The editor displays earlier four-axis assessments as a reference while you rescore the game. A saved reassessment draft keeps those earlier notes until publication. A draft can hold incomplete scores or a table still awaiting rows. Changing the category to a guide, feature, comparison, or news removes the scorecard from that revision.
+
 Seed game profiles and articles are stored in `content/`. The CMS stores revisions separately in D1. Editorial source mapping and public-demo field notes live in `research/`. Illustrations represent editorial themes and do not depict game interfaces.
 
 ## Build and verify

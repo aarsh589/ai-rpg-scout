@@ -31,7 +31,9 @@
           "label": "Nikita Vorontsov’s campaign comparison for CharGen",
           "url": "https://char-gen.com/alternatives/ai-dungeon-master-apps"
         }
-      ]
+      ],
+      "playMode": "Solo or online multiplayer",
+      "accessSummary": "Free solo allowance. Larger allowances and multiplayer hosting depend on the plan."
     },
     {
       "slug": "ai-game-master",
@@ -68,7 +70,9 @@
           "label": "Google Play player reviews of AI Game Master",
           "url": "https://play.google.com/store/apps/details?gl=US&hl=en&id=com.aisuccess.ai_game_master"
         }
-      ]
+      ],
+      "playMode": "Solo, local group of up to four, or online group",
+      "accessSummary": "Free turn claims, optional packs and subscriptions. Online hosting requires a subscription."
     },
     {
       "slug": "everweave",
@@ -101,7 +105,9 @@
           "label": "UK App Store player reviews of Everweave",
           "url": "https://apps.apple.com/gb/app/everweave/id6747261740?platform=iphone&see-all=reviews"
         }
-      ]
+      ],
+      "playMode": "Solo with AI companions",
+      "accessSummary": "Free message allowance, with additional turns available through packs or subscriptions."
     },
     {
       "slug": "character-ai",
@@ -138,38 +144,93 @@
           "label": "Revtons’ Character.AI review",
           "url": "https://www.revtons.com/review/characterai/"
         }
-      ]
+      ],
+      "playMode": "Solo character chat with an adult open-ended mode",
+      "accessSummary": "Free messaging. Paid plans add premium styles or memory tools, depending on tier."
     }
   ],
   "articles": [
     {
       "slug": "ai-realm-review",
-      "title": "AI Realm review: bring a character you want to keep",
+      "title": "AI Realm review: character sheets and a cast you can carry between sessions",
       "category": "Review",
-      "summary": "A fifth-edition-style sheet, a recurring cast and a campaign you can put right yourself. Whether that last part sounds appealing is a good test of AI Realm.",
+      "summary": "Pick AI Realm for a custom solo campaign you enjoy tending between sessions. Its editable records give decisions a long life, provided you check consequential rulings and keep the notes current.",
       "date": "2026-12-01",
       "games": [
         "ai-realm"
       ],
       "sections": [
         {
-          "heading": "A sheet worth opening",
+          "heading": "A flawed character gives the GM something to work with",
           "paragraphs": [
-            "I would start AI Realm with a veteran adventurer who has a few debts and a terrible Dexterity score. Give the GM someone who might call in a favor. Then pick a lock. The debts bring old acquaintances into the story. The poor Dexterity gives you the pleasure of having to roll for something your character does badly. Click the skill on the sheet and the result goes straight into the conversation.",
-            "This is a good fit for a player who knows their way around fifth-edition fantasy. There are spells, equipment and ability modifiers to inspect between turns. The prose can turn a burglary into a chase, but if the numbers look strange you can open the sheet and find out what the character is actually carrying."
+            "AI Realm makes an excellent case for a character who is bad at something. A retired burglar might have a bad shoulder, a creditor who is losing patience and a professional reputation that makes asking for help embarrassing. The sheet can give that burglar poor Dexterity, and the backstory can give the GM someone who might show up uninvited. Now picking a lock is interesting before anyone rolls. You know why it matters and why this particular hero might fail.",
+            "Character creation lets you take the numbers rolled for you, reassign them or enter your own. There is no need to arrive with a mathematically tidy hero. I’d leave one inconvenient weakness intact and put a person who knows about it in the opening scene. That does more for a solo campaign than a page of history describing battles everyone has already won."
           ]
         },
         {
-          "heading": "The work between adventures",
+          "heading": "Solo play gives a homebrew setting room to grow",
           "paragraphs": [
-            "AI Realm’s best feature is rather unglamorous. Its Notes panel gives each important NPC a card, lets you write instructions for the GM and keeps a running campaign summary. If the purse you stole belongs to the town treasurer, you can make sure the right person still wants it back after a week in the woods. Disable that town’s cards while you travel and pull them up on the return journey.",
-            "Take the treasurer’s grudge. A summary that says “wanted for theft” gets the legal position right and loses the part that makes the chase personal. I’d give the treasurer a line on their card about what was in the purse. V2 makes that sort of repair easy. Remembering when to make it is the job you take on in a long campaign."
+            "The default fantasy setting is Al’Mundi, with a map and some background for a quick start. Solo players can also choose a custom world. Describe one thing that works differently there and one person whose living depends on it. If the city’s streetlights run on expensive magic and the burglar once maintained them, the GM has a trade, a neighborhood and an excuse for tonight’s darkness. You can let the game expand that description or keep the premise tightly yours.",
+            "That flexibility changes in multiplayer. The Player’s Guide describes multiplayer campaigns using Al’Mundi. A group that specifically wants to bring its home setting should check that restriction before anyone subscribes. For a solo player, the larger cost is deciding how much material to introduce before the first turn. I would start with a single district and let the next district earn its place through play."
           ]
         },
         {
-          "heading": "Who gets the best evening?",
+          "heading": "The sheet shows the roll, but you still own disputed rulings",
           "paragraphs": [
-            "I’d run a little stretch of road with an inn, a rival and a familiar stretch of bad country. Enough time for an old decision to catch up with you, few enough people that you remember why. AI Realm gives a player who enjoys that bookkeeping real influence over the campaign. If you have been the group’s GM for years and came here specifically for a night off, even this much responsibility might be too much."
+            "On the character sheet you can click a skill, stat or weapon in Dice Mode and send the result to chat. Switch to Edit Mode to change values. In practice the distinction matters most when a ruling sounds plausible and the arithmetic feels off. Read the actual modifier before asking the narrator for a new description. An older LowEndBox session caught an enemy’s damage being calculated with the player’s Strength. That single incident does not tell us how often the current build goes wrong. It is a useful example of the kind of mistake an experienced player can spot.",
+            "This is a less comfortable arrangement for someone hoping to learn fifth-edition rules from scratch. A learner may take a confident explanation at face value. A player who already understands the relationship between an attack roll, damage and an ability modifier has something to compare with the answer. Losing a fair roll is fun. Having to stop a scene to decide whose roll it was takes some of the pleasure out of it."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which AI Realm control handles the interruption?",
+            "columns": [
+              "During play",
+              "Open first",
+              "What it changes"
+            ],
+            "rows": [
+              [
+                "A result used the wrong skill",
+                "Character Sheet in Dice Mode",
+                "Shows the chosen stat and its modifier"
+              ],
+              [
+                "The burglar’s equipment is out of date",
+                "Character Data",
+                "Repairs the durable inventory record"
+              ],
+              [
+                "A block of local law keeps intruding",
+                "GM Guides",
+                "Disables that guide until the hero returns"
+              ],
+              [
+                "Only the narrator’s last line has the name wrong",
+                "Pencil under the AI reply",
+                "Repairs that message while preserving later turns"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "NPC Cards make returning relationships worth the upkeep",
+          "paragraphs": [
+            "V2’s Notes panel is the reason I would choose AI Realm for a second session. Character Data holds the hero’s current particulars. An NPC Card can carry the creditor’s motive. A GM Guide can hold the district’s customs. Between them sits a running Campaign Summary that you can edit when the game has remembered the event and missed its significance. A summary reading “wanted for theft” loses a great deal if the stolen purse happened to contain a family photograph.",
+            "You can disable cards and guides when the hero leaves town. The entry stays in your campaign while its contents come out of the active context. That is a more useful arrangement than endlessly lengthening a single biography. It does mean deciding, on the return visit, which people deserve to come back on stage. Keep the handful who want something from the player and leave the merely picturesque ones in storage."
+          ]
+        },
+        {
+          "heading": "Portrait Mode makes a crowded conversation easier to follow",
+          "paragraphs": [
+            "The most useful visual choice in AI Realm is giving a recurring speaker a recognizable face. In Portrait Mode, a name, color and expression sit beside the dialogue while narration stays between the lines. When three members of a council interrupt one another, you can pick out who objected without rereading the whole speech. Free stock portraits include expressions. Generating expressions for a custom portrait uses image credits, so I would save those for the handful of people the hero sees often.",
+            "Visual Novel Mode goes further and puts the cast against a background, with dialogue advanced one line at a time. That pace suits a confrontation you want to savor. For checking exactly who promised what three replies ago, switch to the full chat log. A worried expression gives a line another reading, but the promise you can hold a character to is still in the text."
+          ]
+        },
+        {
+          "heading": "A small recurring cast makes the best first campaign",
+          "paragraphs": [
+            "For the first outing, I’d take the burglar through one job and one consequence. Let the client get angry, let the bad shoulder spoil a plan, then come home to someone who remembers the agreement. If you like seeing how much can grow from that, expand the neighborhood. If you are repeatedly correcting the world and feeling obliged to make everyone interesting, another roleplaying game may give you a better night off.",
+            "The free entry is enough to discover whether tending a sheet appeals. Extra models or a bigger allowance cannot make that editorial responsibility disappear. What I’d pay for here is more time with a character whose history is starting to matter. The best sign is opening an old card because you’re genuinely curious how its owner will react."
           ]
         }
       ],
@@ -193,37 +254,135 @@
         {
           "label": "Arcanum RPGs’ AI Realm review and V2 retest",
           "url": "https://arcanumrpgs.com/blog/ai-realm-review/"
+        },
+        {
+          "url": "https://airealm.com/patch-notes/view/2",
+          "label": "AI Realm’s Portrait Mode and Visual Novel Mode release notes"
+        },
+        {
+          "url": "https://www.reddit.com/r/AIRealm/comments/1vsmiu3/how_to_stop_airealm_from_losing_the_plot/",
+          "label": "A player’s account of the AI Realm GM speaking for their hero"
+        },
+        {
+          "url": "https://www.reddit.com/r/AIRealm/comments/1ue9yyd/npcs_know_everything/",
+          "label": "AI Realm players discuss NPCs knowing private information"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/ai-realm-vs-everweave/",
+          "label": "AI Realm and Everweave compared for solo campaign play"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "A running summary, editable inventory and switchable NPC Cards make an old campaign recoverable. A compressed summary can still lose the reason a debt or a grudge mattered."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "NPC Cards can give a creditor a motive and a history with the hero. An enabled card helps bring those details back, though a returning character can still know things nobody told them."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "Solo players can invent a setting and revise a scene that goes off course. Player reports of the GM speaking for the hero explain why the edit control matters."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "A roll from the skill or weapon sheet carries its modifier into chat, and classes, spell slots and equipment give successive turns real constraints."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "The sheet lets you audit a disputed modifier. In an earlier build, the GM applied a hero’s Strength to an enemy’s damage, an error a novice could easily accept."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Portrait Mode ties expressions to speakers, and Visual Novel Mode stages their dialogue against a scene background. Missing expressions fall back to a single portrait."
+        },
+        "access": {
+          "score": 3.5,
+          "reason": "A browser account and the free solo allowance are enough to try a short campaign. Hosting a party and using more premium messages or generated portraits bring separate plan limits into play."
+        },
+        "xFactor": {
+          "score": 3.5,
+          "reason": "Everweave suits a solo fantasy outing too. AI Realm is the harder one to replace for a player who enjoys designing a homebrew setting and its GM instructions as part of the hobby."
+        }
+      }
     },
     {
       "slug": "ai-game-master-review",
-      "title": "AI Game Master review: pass the phone",
+      "title": "AI Game Master review: local play makes the best case for passing the phone",
       "category": "Review",
-      "summary": "One device, up to four local players and a quest everybody can argue about. AI Game Master makes its best case on the sofa.",
+      "summary": "AI Game Master is easiest to recommend to a group sharing one phone. Clear quests and visible encounter rolls keep everyone involved, while separate token balances make online plans trickier.",
       "date": "2026-12-01",
       "games": [
         "ai-game-master"
       ],
       "sections": [
         {
-          "heading": "Room for one more hero",
+          "heading": "A shared screen gives all four players the same problem",
           "paragraphs": [
-            "A phone can describe a locked observatory. What I want to hear is a friend explaining why their hero should be allowed to climb the telescope. AI Game Master has local group play for up to four people on one device. The app supplies a main quest, tracks the party and takes care of the next scene. The players supply the argument. That division of labor makes good sense for an informal game night.",
-            "A solo player can recruit companions, choose a genre and build an adventure from a premise. The main objective gives you a reason to do something this turn. You can also ask an ordinary NPC for work and pick up a side quest. I like having a destination here. A world that will entertain any suggestion is easier to explore when someone has already given you somewhere to go."
+            "A phone can describe a locked observatory. What I want to hear is a friend arguing that their hero should be allowed to climb the telescope. AI Game Master has local group play for up to four people on one device. The app supplies the main quest and keeps track of the party. Everybody can hear how the previous action turned out before agreeing on the next one. That gives the quieter player a way into the conversation and the loudest one an actual audience.",
+            "There is enough structure for a solo outing, too. You can recruit a companion, take on side work, and turn a completed main objective into a sequel. The part that distinguishes it for me remains local play. Two people deciding whether to save a villain are doing something together, even if only one of them ever touches the keyboard."
           ]
         },
         {
-          "heading": "Let the encounter finish",
+          "heading": "Put the setting and the job in different fields",
           "paragraphs": [
-            "Combat asks you to name what the party does. With a single attack the ordinary attack die is a d20. Multiple attacks change the dice and introduce a split penalty. That makes the sentence “we all attack” an actual choice. The app still has to interpret who is doing what, so give each hero a clear verb. When an enemy is hurt, a character with good Charm can even try recruiting them.",
-            "The November 22 encounter overhaul matters if you saw earlier complaints about pointless equipment. Gear now has visible Attack or Armor Class bonuses where applicable. An old campaign item can arrive without either field, however poetic its description. Check it before relying on it in a fight."
+            "A custom adventure has separate space for the world and for the story, characters and objectives. Each field takes up to 1,500 characters. I would spend most of the world allowance on the detail players can exploit: who can get them backstage, which neighborhood closes after sunset, why no one is allowed to fly over the city. In the other box, give someone a reason to need the party by morning. You have provided a problem the game can keep returning to without dictating how it ends.",
+            "The intensity setting also earns its keep. Peaceful adventures normally avoid fights. A group that came to negotiate with aliens can build for that from the beginning. On a noisier game night, concise responses shorten the time between decisions. Save the verbose option for a solo story where you want to linger over a description."
           ]
         },
         {
-          "heading": "The cost of keeping people waiting",
+          "heading": "Combining attacks trades accuracy for more damage on a hit",
           "paragraphs": [
-            "Turn tokens and the Wonders used for extra pictures and clips come out of different balances. The free allowance gives you a taste, but a group can burn through it precisely when the story gets interesting. On separate devices, a subscribed player must host and everybody spends their own tokens. I’d try a self-contained local quest first. An evening spent negotiating with a monster is a better argument for buying more turns than a pile of impressive character portraits."
+            "The rebuilt encounter system gives the party a reason to talk through a move. One ordinary attack uses a d20. Two attacks change the main dice to d12s and apply a split penalty, and three change them again. If the combined attack succeeds, several heroes can deal damage. An excited player can type an impressive paragraph that the game reads as several weaker actions. Naming the actor, the target and the intended result makes the exchange easier to follow.",
+            "There are good alternatives to squeezing everyone into an attack. Charm matters when trying to recruit an enemy. A wounded opponent is easier to persuade, which gives the party a reason to stop before the last hit. A companion may contribute when the app recognizes its role. The calculation is considerably clearer than a freeform narrator’s assurance that everybody fought bravely. The uncertain part is still translating a player’s imaginative sentence into a particular action."
+          ]
+        },
+        {
+          "heading": "Check the printed bonus before trusting legendary loot",
+          "paragraphs": [
+            "Reviews of AI Game Master written before the November 22 encounter update describe gear with splendid names and questionable effects. That date is worth keeping in mind with an old adventure. The current guide describes Attack and Armor Class bonuses and also acknowledges older items whose data lacks those fields. A legendary name may be perfectly good material for a story and contribute nothing to the roll.",
+            "Equip the item and inspect an ordinary turn that uses it. Did the bonus apply? Was the item defensive in the first place? If the table wants the rules visible, show the rolls for both sides. Players who prefer a quicker reading experience can hide the dice tables while retaining the underlying rolls. It is a useful compromise between the person tracking every modifier and the one waiting for the next story beat."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Read an unfamiliar item before committing a turn",
+            "columns": [
+              "What the item shows",
+              "What to expect in an encounter"
+            ],
+            "rows": [
+              [
+                "Attack bonus",
+                "Use the item in the action and look for the bonus on the result."
+              ],
+              [
+                "Armor Class bonus",
+                "Equip it and check the defense breakdown before the enemy acts."
+              ],
+              [
+                "No combat field",
+                "Its description may matter to the story without adding to a roll."
+              ],
+              [
+                "Older equipment with a famous name",
+                "Inspect its current fields because legacy items may load without the newer bonuses."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Give a recruited companion a job after the conversation ends",
+          "paragraphs": [
+            "Recruitment gives a social scene an unusually practical ending. When a character is willing to come along, the GM generates a sheet for them and you decide whether to accept. Think of a rival guide who agrees to lead the party through a mountain pass. A distinctive voice will make the negotiations memorable. The real question the following morning is whether you want that guide as another person making the journey.",
+            "In an encounter, name the guide and the action you want them to take. The player guide says companions are not guaranteed to act on their own. A colorful exchange over breakfast therefore tells you little about how independent a companion will be under pressure. I would take along someone the party wants to keep talking to, and treat their actions in a fight as one more part of the shared plan."
+          ]
+        },
+        {
+          "heading": "Online play works best when everyone budgets for it",
+          "paragraphs": [
+            "The estimate to make before a paid game is how many people will still have turns at the interesting part. In an online campaign, the host subscribes to create the room and each participant spends their own tokens. A generous host with an unlimited allowance cannot solve a guest’s empty balance. On one shared phone, you can get everybody through a short, complete quest before even considering an online campaign.",
+            "Gameplay tokens and Wonders buy different things. Extra pictures or clips may be a nice way to remember an ending, but they will not get the group to it. I would settle the main quest first. If everyone is still arguing about who should carry an unlikely new ally home, that is the sort of unfinished business worth paying to continue."
           ]
         }
       ],
@@ -255,37 +414,123 @@
         {
           "label": "Google Play player reviews of AI Game Master",
           "url": "https://play.google.com/store/apps/details?gl=US&hl=en&id=com.aisuccess.ai_game_master"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/everweave-vs-ai-game-master/",
+          "label": "Everweave and AI Game Master compared for solo and party play"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3,
+          "reason": "The quest log holds an objective in place and a promoted champion can carry gear into another adventure. Private details are easier to lose than equipment or quest progress."
+        },
+        "npc": {
+          "score": 3.5,
+          "reason": "Recruited companions can keep recognizable voices and respond differently to the same party. Evidence for a changed allegiance lasting across chapters is thinner."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "A party can take side jobs or recruit an enemy, although finishing the main quest closes the chapter. The player supplies the heroes’ moves, with limited evidence on how often the narrator adds unchosen dialogue."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Splitting attacks changes the dice and penalty, while a wounded enemy becomes easier to recruit. The party has good mechanical reasons to discuss a turn before typing it."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "Armor Class and equipped bonuses give the party an attack result it can check. The GM still decides which trait fits an improvised move and whether an ability counts."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Illustrated enemy cards put the portrait, health, defenses and conditions in one glanceable place. Scene pictures and clips offer extra atmosphere through the separate Wonders currency."
+        },
+        "access": {
+          "score": 3,
+          "reason": "Free tokens require a manual claim, and online guests spend their own turns even when the host subscribes. Local group play needs just one device."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "Everweave can cover a solo evening, but it does not seat the other people on the sofa. A pass-around quest gives AI Game Master a distinct job at an informal game night."
+        }
+      }
     },
     {
       "slug": "everweave-review",
-      "title": "Everweave review: a fine place to take a foolish chance",
+      "title": "Everweave review: a strong fit for a short solo expedition",
       "category": "Review",
-      "summary": "A solo fantasy RPG with room for odd ideas, an initiative order you can see and a message allowance that can interrupt a very good argument.",
+      "summary": "Everweave is a strong solo pick if you want to propose unusual actions and see the dice behind them. Detailed encounters and metered messages make a short expedition a better first investment than a sprawling saga.",
       "date": "2026-12-01",
       "games": [
         "everweave"
       ],
       "sections": [
         {
-          "heading": "Tell the GM what you have in mind",
+          "heading": "Free-text actions work especially well on a short expedition",
           "paragraphs": [
-            "Suppose a merchant refuses to sell your hero a map. You could offer to guide the next caravan, accuse the merchant of hiding something, or go looking for the person who drew it. That is the kind of small problem I’d bring to Everweave. You choose a class, enter a fantasy starting scene and type a move in your own words. Named characters can get a dedicated dialogue view. A purchase can take you to a trade screen where you can see what is changing hands.",
-            "There is pleasure in seeing the machinery. When a bold idea comes down to a check, you can see the die and the target. For a purchase, I’d take the balance on the equipment screen as my running total. If the merchant’s farewell puts another coin in my pocket, I want to know what I can actually spend at the next stall."
+            "If you want to know whether Everweave is for you, give your hero a problem small enough to finish in an evening and awkward enough to invite a strange solution. Delivering an empty cage to a collector would do. You might admit what escaped, find a substitute or try to persuade the collector that an invisible occupant is precisely what they paid for. A menu-driven adventure has to anticipate those answers. Here you can just type one.",
+            "The point of giving the hero an ordinary job is that the game already has plenty of spectacle to offer. You begin with a class, a character and a fantasy starting scene. The thing that makes that opening your own is an intention that persists across several moves. A player who enjoys making a character’s worst idea sound briefly persuasive will find more to do here than somebody waiting for the game to reveal a single correct route."
           ]
         },
         {
-          "heading": "A fight has its own clock",
+          "heading": "Trading and conversations each open a dedicated view",
           "paragraphs": [
-            "Everweave’s November combat update tracks distance in broad terms, accounts for actions and lets you end the turn explicitly. That gives a class ability or a piece of equipment a chance to matter. It also makes an encounter a commitment. Once initiative is up, the game may read a beautifully phrased attempt to change the subject as your action in the current fight. If your favorite fantasy is a long conversation at a tavern, you may have more fun arranging a truce before initiative begins."
+            "Free text is the way into Everweave, but it does not describe the whole game. A conversation can switch to a dedicated view of the person you are speaking to. Buying something can open a trade interface with a price and a deal to conclude. An encounter has its own initiative and health information. Moving between those screens gives a visit to a market more texture than a sequence of paragraphs saying you talked, bought an item and left.",
+            "It also gives you competing witnesses when a detail goes wrong. A November play transcript from Old Greg’s Tavern, whose authors make a competing game, showed a purchase which reduced the balance by the right amount in both narration and inventory, starting from two different totals. The visible equipment record gives you a practical answer to the next question: how much can you spend? For a story about a missing fortune, I would record which total the transaction actually accepted."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where to check a contested detail in Everweave",
+            "columns": [
+              "The scene says…",
+              "A second thing to inspect"
+            ],
+            "rows": [
+              [
+                "A purchase went through",
+                "Trade confirmation and the equipment balance after the purchase"
+              ],
+              [
+                "A companion has joined the party",
+                "Whether the game treats that person as a companion in the next scene"
+              ],
+              [
+                "An attack failed",
+                "Displayed roll, target and applicable ability or range"
+              ],
+              [
+                "A fight has finished",
+                "Whether initiative and the End Turn control are still present"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Initiative has teeth, so choose the moment you enter combat",
+          "paragraphs": [
+            "The November revision tracks distance in broad terms, accounts for actions and holds the turn open until you end it. Weapon reach and movement have some meaning when two people can no longer be wherever a sentence needs them to be. Enemies can flee or surrender. The studio also says companions can decline a combat order that conflicts with their own objectives. That makes a companion’s loyalty more interesting than an extra button labeled attack.",
+            "The price is that once an encounter has the floor, it can be hard to take it back. A remark about opening a stall in the middle of a fight may be interpreted as what your hero attempts while enemies are acting. An apparently harmless sentence can have a cost. If the point of your gambit is to end the fight, put that intention into the action and keep an eye on initiative. An amusing exchange with a guard does not by itself mean the guard has left the encounter."
           ]
         },
         {
-          "heading": "How far would I take this hero?",
+          "heading": "A fresh hero is the fairer way to judge November’s memory",
           "paragraphs": [
-            "For a short expedition, quite far. Give the hero one companion and let one strange choice steer the evening. A mystery spanning several sessions takes more care. November’s revised storyteller is available to newly created characters. However readily a companion recalls a clue, I’d keep a separate note of who was there to hear it. In a whodunit, handing the right secret to the wrong person spoils the reveal.",
-            "Check the message balance and its reset date before you get attached. Everweave sells packs and subscriptions. A leisurely attempt to talk a companion into forgiving you can cost several moves, even if nobody draws a sword. That balance will matter more than the size of the spell list if talking is how you like to play."
+            "Everweave’s Creative and Immersive modes approach a character’s memory differently. Immersive gives individuals their own memory, which is an enticing prospect if an expedition revolves around one companion. In November the studio improved the handoff between character dialogue and general narration and reserved its revised AI core for newly created heroes. Your beloved old save and someone’s brand-new character can behave differently even with the same version installed.",
+            "A new character is the sensible starting point for an evaluation, but I would keep the old one for its story. Look at one connection that matters: whether the companion who received an apology reacts differently the next time the issue comes up. A character can recall meeting you and still attach a keepsake to the wrong person. That sort of slip will barely affect a day’s monster hunt and can ruin the reveal of a carefully laid mystery."
+          ]
+        },
+        {
+          "heading": "A visible die can settle the wrong question",
+          "paragraphs": [
+            "Everweave makes it easy to understand why a numerical check failed. It can be harder to accept what that failure meant. In a documented courtroom scene, a player produced evidence that should have settled the issue. A failed Charisma check then had a supposedly scrupulous judge disregard it. Plenty of interesting consequences were available: a judge might accept the evidence but resent being shown up in public, or delay the ruling to save face. Dismissing the evidence erased the payoff for having found it.",
+            "That distinction matters when choosing an adventure. On a hazardous expedition, a visible miss can change the route and give a rescue some urgency. In a mystery or political campaign, people need a reason to change their minds, and discoveries need to stay true after the dice land. I’d give this GM the expedition before asking it to conduct the trial."
+          ]
+        },
+        {
+          "heading": "Message limits favor a destination you can reach tonight",
+          "paragraphs": [
+            "Check the message balance and reset date before settling in. A long attempt to secure a refund for that empty cage can use several moves even if no one draws a sword. Store reviews describe hitting the limit in scenes players wanted to finish. That feels particularly awkward when a misunderstanding, rather than a deliberate decision, spent the last turn.",
+            "I’d choose a single destination, leave room for an absurd detour and let the dice settle at least one thing I actually care about. Everweave rewards a willingness to be surprised. It asks more patience from a player who expects every person, coin and conversation to fit together cleanly after fifty such surprises."
           ]
         }
       ],
@@ -313,38 +558,107 @@
         {
           "label": "Everweave’s Google Play listing and player reviews",
           "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.endgame.everweave"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/ai-realm-vs-everweave/",
+          "label": "AI Realm and Everweave compared for solo campaign play"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3,
+          "reason": "Fresh heroes use the revised memory system, and some early details survive a return to the same scene. A companion’s private disclosure or the owner of a keepsake can still get lost."
+        },
+        "npc": {
+          "score": 2.5,
+          "reason": "Companions have individual conversations and may resist orders that clash with their aims. A bad persuasion roll can also make an established character abandon a conviction the scene had just demonstrated."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "You can abandon an opening premise and invent a new route. Play accounts diverge on control of the hero: one found unusual restraint, another recorded the narrator adding actions after being asked to stop."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Initiative, distance, remaining actions, equipment and class abilities all affect what a hero can attempt before ending a turn."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "Defense targets and roll breakdowns make an ordinary fight easy to follow. A social roll can still outweigh conclusive evidence already in the scene."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Painted scenery surrounds compact roll cards, and the initiative panel keeps health visible during a fight. NPC portraits occasionally clash with the person described in the text."
+        },
+        "access": {
+          "score": 3,
+          "reason": "Browser and mobile versions make it easy to start, but the message balance and reset window can interrupt an expedition even when the next turn is just a correction."
+        },
+        "xFactor": {
+          "score": 3.5,
+          "reason": "AI Realm can run a solo fantasy campaign too. Everweave has a particular appeal to players who want to arrive as a visitor with one hero, leaving the town and its inhabitants in the GM’s hands."
+        }
+      }
     },
     {
       "slug": "character-ai-review",
-      "title": "Character.AI review: cast one excellent witness",
+      "title": "Character.AI review: strong one-on-one dialogue, light campaign rules",
       "category": "Review",
-      "summary": "A good character can carry an entire conversation. Asking the same chat to keep accounts, run a trial and play every witness is a much bigger gamble.",
+      "summary": "Choose Character.AI for improvised dialogue with one fictional person. Its library and memory tools support a recurring relationship, while fair mysteries and rule-bound campaigns still need a human referee.",
       "date": "2026-12-01",
       "games": [
         "character-ai"
       ],
       "sections": [
         {
-          "heading": "Choose a person with something to lose",
+          "heading": "Give one character an uncomfortable conversation",
           "paragraphs": [
-            "My choice for a first Character.AI roleplay would be a stationmaster about to lose their job. The last train left empty, the inspector is on her way, and neither of you is keen to tell her why. A character with a reason to evade a question gives you something to play against straight away. The community library makes it easy to try another interpretation of the same sort of person. It costs very little in setup to find a voice you like.",
-            "The open-ended character chat covered here is an adult experience. Character.AI removed it for under-18 users, who have a separate set of features. For adults coming from tabletop games, leave the character sheet behind. There is no common economy of rolls or equipment keeping two different creators’ characters on the same footing."
+            "My first choice here would be a stationmaster minutes away from explaining why the last train left empty. I would rather play ten minutes opposite that one person than ask the same chat to invent a city, run its railway and conduct the subsequent inquiry. Someone trying to save their job has a reason to interrupt, a reason to stall and a reason to care whether I believe them. Those are the things a good character chat is in a position to offer.",
+            "The community library lets you audition different creators’ versions of an archetype without spending the evening building each one from scratch. Pay attention to what the greeting gives you to respond to. A paragraph describing an impressive coat leaves more work for the player than a person already trying to hide a timetable. That distinction between two characters can matter more than the distinction between two subscription tiers."
           ]
         },
         {
-          "heading": "For an interrogation, yes. For the whole trial?",
+          "heading": "A refusal is a better audition than a long greeting",
           "paragraphs": [
-            "Character.AI makes it easy to pin an important admission or keep a short written premise in Story Memory. A paid Facts feature can also collect details automatically and lets you correct them. Those are worthwhile tools if your roleplay keeps returning to the same relationship.",
-            "Give the stationmaster an alibi, pin it, and then let the inspector ask an awkward follow-up. There’s real pleasure in giving a suspect room to squirm. For a case with a solution I’d decide the train times on paper first. If an improvised line happens to contradict the timetable, I can choose whether the inspector has just caught a liar. I want that decision to belong to the person writing the mystery."
+            "Try asking a character for something that would cost them. Perhaps the stationmaster needs the last spare ticket to get home. If they simply hand it over, find out whether there is an interesting reason. An immediate yes can be generous, desperate or dull. The difference is whether the next reply gives you somewhere to take the scene.",
+            "It is also worth noticing who authors your side of the exchange. A character that describes your reaction before you have chosen it can write fluent dialogue and still be a bad scene partner for you. Make one clear objection and see whether the next reply leaves you room. Trying a different creator’s character is cheap. Editing an entire evening of dialogue because you disliked the division of roles is expensive, regardless of what you paid to join."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "A five-minute audition for a character you might revisit",
+            "items": [
+              "Ask for something the character has a concrete reason to keep.",
+              "Introduce one detail your persona knows and the character could reasonably have missed.",
+              "Disagree with the first explanation without writing the character’s reply for them.",
+              "End the scene on a decision and see whether the next exchange respects who made it."
+            ]
+          }
+        },
+        {
+          "heading": "Pin a promise and keep the case timeline yourself",
+          "paragraphs": [
+            "Story Memory lets you enter a short premise, while a pinned message preserves a particular exchange. On an eligible subscription, Facts can pick up details automatically and let you correct or disable them. Those controls suit a returning relationship. A reluctant promise about the ticket is exactly the sort of thing you may want to hear echoed in another scene. If the promise changes, update the current situation so the character is not solemnly repeating yesterday’s agreement.",
+            "Remembering a sentence and understanding its consequences remain separate accomplishments. A competing roleplay service, DreamGen, documented a Character.AI mystery in which earlier details survived alongside incompatible accounts of an alibi. As a writer, I would enjoy deciding whether the stationmaster just lied. As the player in a deduction game, I need somebody else to know the answer before I start. Keep a private chronology if solving the case is meant to be a genuine achievement."
           ]
         },
         {
-          "heading": "Try disagreement before an upgrade",
+          "heading": "Separate the witnesses if you need distinct voices",
           "paragraphs": [
-            "Ask the character for a favor they have every reason to refuse. Did you get a response worth playing for another ten minutes? That is a better reason to return than a bigger memory allowance. The best character for you may be the inconvenient one who makes you work for a reply.",
-            "For an ongoing project, keep copies of your character background and any scenes you want to revisit. Character.AI announced a Chapter 11 sale process in October 2026. A scene can be worth another evening even when you’d hesitate to leave a year’s worth of writing on a single service."
+            "A single character can make a scene feel surprisingly inhabited. Put half a dozen people into the same exchange and you add a harder task: remembering who heard which admission, which witness is still angry and who is speaking now. Arcanum’s character tests found that larger casts written on one card became less distinct over longer exchanges. An argument in one room can still work. Giving each member of a touring company the same attention is a different proposition.",
+            "I would write the second interview as a separate scene and supply only what that witness could know. It costs a little more effort to tie the scenes together yourself. You gain the chance to handle a contradiction deliberately. When the ticket inspector tells a different story, that difference can become a clue instead of another prompt to straighten out the narrator."
+          ]
+        },
+        {
+          "heading": "Illustrate the revealing line and keep its meaning in the chat",
+          "paragraphs": [
+            "Character.AI’s Imagine Message can make a picture from a particular character reply. That is a more interesting choice than commissioning a portrait before you know whether you like the character. Wait for the exchange that changes your reading of them. A stationmaster quietly taking off a wedding ring before answering a question might deserve a picture even if the opening description of the station was much grander.",
+            "On mobile, Imagine Gallery collects those pictures and lets you filter them by persona. You can try variations and save a favorite. I’d keep the image as a souvenir and pin the original reply if the gesture matters to the story. The same line can yield several pictures. The one where a ring happens to land in the left hand is a poor basis for a later clue unless the characters establish that detail in words."
+          ]
+        },
+        {
+          "heading": "Try a refusal and a pinned memory on the free plan first",
+          "paragraphs": [
+            "Begin with the adult open-ended chat experience if you are eligible for it. Character.AI removed open-ended character chat for under-18 users, who have a separate set of features. Before paying, see whether a free character exchange still holds your interest after the first surprise. Spend a pin on a real turning point. If one recurring relationship is worth exploring but managing its changing details is the chore, the paid Facts tools address a recognizable problem.",
+            "If what you miss is a damage roll, an inventory or a firm answer about which suspect had the ticket, changing tiers is unlikely to satisfy you. There is also a longer-term reason to keep your writing in a format you control: the company announced a Chapter 11 sale process in October 2026. A scene can be worth another evening even when you would hesitate to entrust a year’s worth of creative material to one service."
           ]
         }
       ],
@@ -376,37 +690,134 @@
         {
           "label": "Character.AI’s November 5 transaction notice",
           "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/"
+        },
+        {
+          "url": "https://blog.character.ai/imagine-gallery/",
+          "label": "Character.AI’s Imagine Message and Gallery announcement"
+        },
+        {
+          "url": "https://www.reddit.com/r/CharacterAI/comments/1kw9cjx/",
+          "label": "Character.AI players describe bots speaking for their personas"
+        },
+        {
+          "url": "https://blog.character.ai/new-styles-new-plan/",
+          "label": "Character.AI’s free messaging and subscription tier comparison"
         }
-      ]
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3,
+          "reason": "Story Memory and pins preserve an admission in its original words, and paid Facts can be corrected. A character can still remember the clue while contradicting the alibi it establishes."
+        },
+        "npc": {
+          "score": 3.5,
+          "reason": "A well-written one-to-one character can resist a request and retain a distinct voice. A large cast on one card can start to sound alike, making a lasting change of heart harder to follow."
+        },
+        "agency": {
+          "score": 3,
+          "reason": "There is considerable freedom to steer a conversation or try a different creator’s version of the same role. Players also report bots writing their persona’s actions or replies for them."
+        },
+        "mechanics": {
+          "score": 1.5,
+          "reason": "Personas and memory controls help stage a conversation, but ordinary chat has no shared procedure for rolling a check, spending a resource or resolving a contested move."
+        },
+        "fairness": {
+          "score": 2,
+          "reason": "A refusal can follow a character’s motives, but the next reply can just as readily contradict an established alibi. A mystery player needs an independent timeline to judge the result."
+        },
+        "visuals": {
+          "score": 3,
+          "reason": "Speech bubbles and small avatars keep the exchange easy to read. On mobile, Imagine can illustrate a selected message and save the image to a gallery, while most of the scene still unfolds in text."
+        },
+        "access": {
+          "score": 4,
+          "reason": "Adults can try characters, send messages and pin key exchanges for free. Automatic Facts and the more detailed memory controls require c.ai+."
+        },
+        "xFactor": {
+          "score": 3.5,
+          "reason": "Several services offer creator-made characters. The mobile Imagine gallery gives a player a way to turn a favorite exchange with one of those characters into a saved, illustrated scene."
+        }
+      }
     },
     {
       "slug": "ai-realm-npc-cards",
-      "title": "Give your AI Realm town a cast worth returning to",
+      "title": "Build an AI Realm cast that remembers who owes whom",
       "category": "Guide",
-      "summary": "A clerk with a divided loyalty makes a more useful NPC Card than a page of dates and ancestors. Here’s where her job, her secret and her town’s laws belong.",
+      "summary": "Give each recurring character a motive and a piece of knowledge, file public rules separately, and enable the cast for the scene you are about to play.",
       "date": "2026-12-01",
       "games": [
         "ai-realm"
       ],
       "sections": [
         {
-          "heading": "Give the clerk a difficult appointment",
+          "heading": "Start a card when a person can change a future decision",
           "paragraphs": [
-            "The council has appointed Ossa, its clerk, acting mayor. Her first job is to sign a demolition order for the building where her sister keeps a print shop. Open Notes in your active AI Realm chat, choose NPC Cards and add Ossa. Give her the office, the family tie and the unsigned order. Now the GM has something to work with when a councillor comes looking for her.",
-            "The card has room for a portrait. I’d spend the first minute on what Ossa wants by sundown. She needs a day’s delay without letting the council know who tipped off the printer. That single wish gives more life to an encounter than a detailed description of her coat."
+            "Suppose Ossa, a council clerk, has just become acting mayor. Her first job is to sign a demolition order for the building where her sister keeps a print shop. Here is someone worth giving a card: who walks into the council chamber tomorrow could change what Ossa does. The messenger who delivered the order may only need a line in the campaign summary. You can promote the messenger later if the party starts suspecting a forgery.",
+            "Open Notes in the active AI Realm chat and choose NPC Cards. Expand the AI NPC Assistant, describe Ossa, then use Update NPCs. The V2 manual lists a cost of one message for that action. Open the resulting card and look first at the relationships and motivation. If the assistant has embellished the family history into a feud you never agreed to, use the pencil to correct that section before the next scene."
           ]
         },
         {
-          "heading": "Separate the person from the job",
+          "heading": "Record who knows the secret and how they learned it",
           "paragraphs": [
-            "The rule for choosing a mayor belongs in a GM Guide for the town. There might be an election every winter, for example, which would give Ossa a date to worry about. Put the event that got her the job in Campaign Summary. A new mayor should be able to take office without a complete rewrite of the town’s institutions.",
-            "When the party leaves, disable the guide and the local NPC Cards. The records stay saved and can be enabled when you return. The Notes footer shows how much room the active material takes. A location label is handy for finding the whole town later."
+            "A secret changes play only if people can act on partial information. Ossa knows her sister has a copy of the order because she sent it. A councillor who saw a messenger leave the building has grounds for suspicion. Write those facts on the respective cards. If the councillor later reads the actual order, add where and when that happened. You can now distinguish someone calling a bluff from someone making a well-informed accusation.",
+            "Open a card and use Add Section if you want a separate place for a promise or private knowledge. Such a section organizes material the narrator receives. Its heading cannot enforce secrecy between fictional people. Keep unrevealed player-authored solutions in your own notes if an accidental reveal would spoil the adventure."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Starter text for Ossa’s NPC Card",
+            "text": "Ossa Vale, council clerk serving as acting mayor. Wants to delay demolition until her sister can move the printing press. Ossa sent her sister a copy of the order after the council closed. She believes the messenger made it back unseen. If pressed in public, she asks for a witness to any signature. In private, she wants to know who saw the messenger leave."
+          }
+        },
+        {
+          "heading": "Let the job outlive the officeholder",
+          "paragraphs": [
+            "Put public procedures in a GM Guide. If a demolition order requires a witness and a second signature, that rule will still apply after Ossa loses the election. Put her desire to stall the signature on Ossa’s card. The night she actually delays the vote belongs in Campaign Summary. These distinctions pay off when a different character inherits the seal: you can change the officeholder and carry on with the same council rules.",
+            "There is little benefit to writing each event into every record. Imagine the order is finally signed. A current entry on the card can say that Ossa wants to know who the witness was. The summary can preserve the fact that she once tried to stop it. Those two statements give you a person whose situation changed without leaving the GM to choose between two versions of the present."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where to file a change in the council dispute",
+            "columns": [
+              "What changed",
+              "Record to update",
+              "What to write"
+            ],
+            "rows": [
+              [
+                "The council alters its voting rule",
+                "GM Guide",
+                "Give the new rule and the date it takes effect."
+              ],
+              [
+                "The printer names her source",
+                "Printer’s NPC Card",
+                "Record whom she told and what that person heard."
+              ],
+              [
+                "The party presents the original order",
+                "Campaign Summary",
+                "Record when the evidence became public."
+              ],
+              [
+                "A hero keeps the original seal",
+                "Character Data",
+                "Record the holder in the hero’s inventory."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Use location labels to bring back only the relevant cast",
+          "paragraphs": [
+            "Give the local cast a label such as Council Ward. A person can carry several labels, so the printer can belong to both the ward and a printers’ guild. Filter by a label to reveal the bulk enable and disable controls. When the party leaves for another district, disable the ward group, then check whether an envoy or traveling companion should remain active. A gray card is still stored. Green means its contents are available to the GM.",
+            "The footer in Notes shows usage across the active NPC Cards, Character Data, Campaign Summary and GM Guides. Check it when a campaign grows. If one scene calls for Ossa and the council witness, there is little reason to activate everyone the party met at the election. The city will still be there when the party goes home."
           ]
         },
         {
-          "heading": "Come back with a favor to ask",
+          "heading": "A request with a cost reveals a stale card",
           "paragraphs": [
-            "Have the party ask for permission to use the old print shop overnight. Ossa might lend them a key, send them to her sister or demand to see what they intend to print. Give her enough to choose between those answers. If she’s forgotten her job, check that the card is enabled and the summary is current. If she knows her title but has little to say, move the council vote up to tomorrow morning. An approaching deadline does wonders for a quiet town hall."
+            "On the return visit, ask Ossa for something that would expose her past involvement, such as a certified copy of the demolition order. She might demand an explanation, refer the party elsewhere or take a private risk. Any of those choices can fit the person you wrote. A generic offer to assist tells you less, and a declaration that she has never heard of the building suggests a concrete problem.",
+            "Check the card’s enabled state and any recent automatic updates. Then compare its account of the last council meeting with Campaign Summary. Correct the obsolete detail where it lives. If both records are accurate and Ossa still has nothing interesting to say, introduce one new pressure: the demolition crew wants its pay on Friday. A deadline gives her a reason to answer today."
           ]
         }
       ],
@@ -427,33 +838,78 @@
     },
     {
       "slug": "ai-realm-edit-or-regenerate",
-      "title": "Should you edit that AI Realm reply or roll it again?",
+      "title": "Fix a wrong AI Realm reply without losing the next good scene",
       "category": "Guide",
-      "summary": "A typo, an unwanted consequence and a compass in the wrong pocket call for three different repairs.",
+      "summary": "Edit the narrator for a local correction, regenerate its latest answer for a fresh take, or edit your own message to replay everything that followed. Check persistent Notes separately.",
       "date": "2026-12-01",
       "games": [
         "ai-realm"
       ],
       "sections": [
         {
-          "heading": "For one wrong sentence, use the pencil",
+          "heading": "A changed fact and a badly told sentence need different repairs",
           "paragraphs": [
-            "Your ranger gives away her brass compass. Two replies later it is knocking against her belt again. First check Equipment in Character Data. If the compass is still there, correct the inventory. Then use the pencil below the narrator’s reply to fix the stray sentence. Editing an AI reply changes that message alone. You can keep the excellent conversation after it.",
-            "This distinction comes up with names, too. If the narrator calls the landlord Miri once when her NPC Card says Mira, fixing the single line is enough. If the card itself says Miri, next week’s narrator has a good reason to make the mistake again."
+            "The librarian accepted a sealed letter yesterday. In today’s narration it falls out of the player character’s pocket. Before touching the pencil, look at the original exchange. Was the letter handed over, or did the hero only offer it? If the librarian refused, the apparent mistake might be a useful consequence. If the handover was clear, open Character Data to see whether Equipment still lists the letter. That is a durable error and it can survive a beautifully edited line of prose.",
+            "Decide which parts of the scene you want to keep. Perhaps the conversation after the slip gave the librarian a wonderful excuse for leaving early. You can save the excuse, fix the pocket and carry on. A replacement for the whole stretch of play is only worthwhile if the slip altered what everyone did next."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose the AI Realm control by what must survive",
+            "columns": [
+              "Problem",
+              "Use this control",
+              "What happens to the chat"
+            ],
+            "rows": [
+              [
+                "One incorrect detail in an otherwise good narrator reply",
+                "Pencil below the AI message",
+                "Later replies stay exactly as written."
+              ],
+              [
+                "The latest reply has the wrong timing or mood",
+                "Regenerate on the latest AI response",
+                "The previous take is replaced."
+              ],
+              [
+                "Your original action was wrong and changed later events",
+                "Pencil below your player message",
+                "Later messages are removed and a new continuation starts."
+              ],
+              [
+                "Wrong possession, relationship or preference keeps resurfacing",
+                "Edit the matching record in Notes",
+                "The stored record changes. Check any earlier prose you care about separately."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Edit an AI message to keep the later conversation",
+          "paragraphs": [
+            "Use the pencil beneath the narrator’s message for a correction you can specify exactly. Replace the letter in the pocket with its empty envelope. The official guide says that editing an AI message changes only that message. Every later reply remains in place. Read at least the next exchange before resuming the game. If the following line has the librarian asking to see the letter again, that line will still say so.",
+            "This is also the right tool for a name misspelled in a single sentence, or for restoring a meaningful silence when a good description ends by putting words in your character’s mouth. Trim the line that makes the decision for you. Then let the decision happen in your next move. You retain the scene setting the GM got right."
           ]
         },
         {
-          "heading": "For a different decision, edit your own message",
+          "heading": "Edit your own message only when the following turns can go",
           "paragraphs": [
-            "Lending the compass and giving it away are two different acts. Suppose the loan was what you meant all along and you want to play out what follows. Open the pencil on your original player message and change your instruction. AI Realm removes the subsequent turns and generates a new continuation. Copy any lines you care about before you do this. That funny exchange by the river is about to become something that never happened.",
-            "I’d reserve this option for a genuine change to the story. Undoing an innocent spelling mistake should not cost an evening of dialogue."
+            "A player-message edit has the largest consequences. The pencil below your own message changes your input, deletes subsequent messages on both sides and asks the GM to continue from that point. The guide describes a limited recent range for going back. Check that the pencil is available at the particular turn you need while the scene is still fresh.",
+            "Suppose the hero was meant to open the envelope before delivering it. The sealed handover, the librarian’s relief and the later discovery all followed a different decision. Copy any dialogue or clues you want to keep outside the chat. Then edit the original handover and live with the new response. If the only issue is a typo in old player dialogue that everyone understood, I would leave it alone. The episode that followed is worth more than a perfectly spelled archive."
           ]
         },
         {
-          "heading": "For a bad first take, try Regenerate",
+          "heading": "Regenerate the latest reply when several outcomes would suit you",
           "paragraphs": [
-            "Regenerate replaces the latest AI answer. It is the quick choice when the narrator misreads a fresh action and you have not gone any further. If a second reply makes the same bad assumption, look in Character Data or the active GM Guides for its source. Rolling again is unlikely to fix an instruction quietly telling the GM that the compass still belongs to you.",
-            "Once you have made the repair, do something that depends on it. Let the ranger lose her way. Finding out who has to lend her a compass is more fun than another inventory check."
+            "Use Regenerate if the last answer misreads the tone or rushes past something you wanted to play. Perhaps you announce that you wait beside the reading-room window and the narrator jumps to the following morning. The current action is sound and plenty of good replies could follow it. Regenerate replaces just that latest AI response. Copy any phrase you want to save before asking for the alternative.",
+            "If the second answer makes the same jump, inspect your initial wording and any active GM Guide about the pace of travel or downtime. An instruction to skip quieter parts could be doing exactly what you once asked. Update the guide if your general preference has changed. For a one-scene exception, say what your hero is watching for outside the window. Giving the vigil a purpose is more promising than repeatedly hoping the GM will infer one."
+          ]
+        },
+        {
+          "heading": "Make the next action depend on the corrected record",
+          "paragraphs": [
+            "Notes can track equipment, NPCs and important developments automatically. After a meaningful edit, check whichever record would matter to a character acting tomorrow. If the librarian kept the letter, fix the inventory entry. If she opened it, check what her NPC Card says she knows. If your edit changed a major public event, read Campaign Summary when it updates. The documented behavior of the chat controls alone gives you no reason to assume every note now reflects your decision.",
+            "Then move the adventure forward. Have a courier arrive demanding a receipt from the current holder. The scene tests who has custody and gives the characters a reason to care about the answer. If the detail goes wrong again, you now know what to look for instead of having to replay another afternoon at the library."
           ]
         }
       ],
@@ -474,32 +930,88 @@
     },
     {
       "slug": "ai-game-master-shared-device",
-      "title": "How to run AI Game Master from the middle of the sofa",
+      "title": "Run a four-player AI Game Master session on one phone",
       "category": "Guide",
-      "summary": "Set up local group play on one phone and give four players a reason to pay attention between turns.",
+      "summary": "Choose Local Group, give everyone a stake in one short quest, and agree who types each scene. Four local players can share the phone, while an encounter prompt allows up to three actions.",
       "date": "2026-12-01",
       "games": [
         "ai-game-master"
       ],
       "sections": [
         {
-          "heading": "Give the group one small commission",
+          "heading": "Choose Local Group and a quest you can finish tonight",
           "paragraphs": [
-            "Pick Local Group. Up to four people can play on one device. For the first session, invent a job that finishes tonight. Perhaps the leading actor has vanished and the curtain goes up at eight. One hero knows the understudy, another has the keys to the costume store, a third stands to lose money if the show closes. Read the opening aloud and ask which lead the group wants first. People have a reason to listen even when someone else has the phone.",
-            "Try Concise or Balanced narration if the last person on the sofa spends too long waiting for the end of each reply. Text speed, type size and music are adjustable. Pass the phone around so everyone gets a turn to type. The group can still make decisions together."
+            "Local Group seats up to four people on a single device. Choose it for an evening in the same room. Online Campaign expects players on their own devices, joined by code, and requires a subscriber to create the adventure. Solo Campaign can recruit companions, but people passing around a lone hero will be sharing that hero’s choices. Local Group is the option for people who want a character apiece.",
+            "A short job gives the group permission to end the night before a sprawling campaign runs out of energy. In Build Your Own Quest, the app provides separate fields for the setting and the story or objectives. Use the first to establish where people can go. Give the second a deadline and a question the party can settle. A disappearing actor with a curtain about to rise fits better on one shared screen than the entire history of a theater company."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A one-session custom quest for local group play",
+            "text": "Setting: A touring company has one hour before curtain. The stage door opens onto a waiting mail coach. The orchestra is already tuning. The prop room, dressing rooms and box office are open to the party.\n\nObjective: Discover why the lead actor has vanished and decide who takes the stage. Give the understudy and wardrobe keeper different reasons to protect the actor. Let the party choose whether the performance goes ahead."
+          }
+        },
+        {
+          "heading": "Give each person a reason to read the next reply",
+          "paragraphs": [
+            "Have the players choose different connections to the missing actor. One wants the understudy to take the role. Another lent the actor money for a costume and wants it back. A third has seen a second costume tucked behind the scenery. There is now something to debate as soon as the GM introduces a new clue. The person holding the screen can invite a specific response: what does the wardrobe keeper make of that second costume?",
+            "Open with Balanced or Concise story detail. Read the opening aloud once. If people interrupt to ask who is speaking, keep a little more description. If the reader is still going when everyone has made up their mind, shorten it. Increase the type size so two people can look, and lower the music if it is competing with whoever is reading. Pass the phone after a scene or a discovery. The new typist gets the first chance to suggest what to do."
           ]
         },
         {
-          "heading": "Keep the encounter prompt legible",
+          "heading": "In encounters, divide three actions among the party",
           "paragraphs": [
-            "Before entering a move, read it to the group with the characters’ names in it. “Ina distracts the guard while Len slips backstage” makes the division of work easy to follow. During combat the app can resolve more than one party member’s action in a message. Several attacks change the attack dice and introduce a penalty, so the party has a reason to discuss whether everyone ought to pile in.",
-            "When the group reaches a proper stopping point, give someone else the phone for the next scene. That tiny change does more for a quieter player than a reminder to speak up."
+            "Combat has a limit of three described actions in a turn, even with four friends on the sofa. Put the acting characters’ names in the prompt. Confirm which weapon a fighter intends to use and whom a healer intends to help. An animal companion’s attack also takes an action. A player waiting for the next turn can check the enemy card or remember who needs healing while the typist reads back the plan.",
+            "If you send several offensive actions, the guide describes a combined attack result against the enemy’s Armor Class. The dice change with the action count and a split penalty applies. More attackers can mean more damage on a successful result, but there is no guarantee of a hit for each hero. Flip the enemy card to see what the party has learned before deciding whether everybody should attack. Giving one hero a chance to recruit or escape can be a more interesting choice than squeezing in another swing."
           ]
         },
         {
-          "heading": "If next week’s game moves online",
+          "heading": "Keep the pace settings separate from the difficulty",
           "paragraphs": [
-            "Online Campaign uses a join code and requires a subscriber to create the adventure. Each participant spends their own gameplay tokens. Agree whether you want a fixed order or the first available player to act, both supported options. An online host with plenty of turns left still cannot lend a turn to a friend whose balance has run out. Sort that out before everyone schedules a rematch."
+            "A group can enjoy tactical decisions and still hate watching every dice table. Skip Rolls For Enemies keeps your party’s rolls visible. Story Mode hides the tables on both sides while the game continues to resolve the rolls. If the party genuinely wants to avoid fights in a custom adventure, pick Peaceful intensity at setup. Encounters can also be disabled in Settings after the current fight finishes.",
+            "Give the phone time to finish a response before sending it across the room or switching apps, especially during quest generation, healing or a fight. If an adventure seems stuck, return to the main menu and reopen it from Saved Adventures. Deleting the app to clear a hiccup risks locally stored progress, which is an expensive way to recover from a stalled sentence."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Adjust the shared screen to the people in the room",
+            "columns": [
+              "What is happening",
+              "Change to try",
+              "What the group keeps"
+            ],
+            "rows": [
+              [
+                "Everyone reads faster than the text appears",
+                "Increase text speed",
+                "The existing amount of description."
+              ],
+              [
+                "The narration is swallowing the turn discussion",
+                "Switch story detail to Concise",
+                "Shorter replies with the same adventure and party."
+              ],
+              [
+                "The group wants to inspect its own rolls only",
+                "Select Skip Rolls For Enemies",
+                "Visible player rolls and resolved enemy rolls."
+              ],
+              [
+                "Nobody wants to watch the dice tables",
+                "Choose Story Mode",
+                "Underlying rolls still determine encounter results."
+              ],
+              [
+                "Someone needs their hero’s details",
+                "Tap their portrait in the character bar",
+                "Their character sheet opens for inspection."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "An online sequel needs a host and a turn budget for every player",
+          "paragraphs": [
+            "If the second meeting is remote, arrange Online Campaign ahead of time. A subscribed player creates it and shares the join code. Each person spends their own gameplay tokens online. A generous host with an unlimited allowance cannot take care of a friend’s empty balance. Decide whether to play in strict sequence or let the first available player act next. Strict order gives everyone a guaranteed voice. First-available play is easier around work and different schedules.",
+            "Before everyone leaves the sofa, note the party’s names, who holds the most important clue and which promise is outstanding. Those three facts give the group a useful opening wherever you start the next adventure. Nobody has to remember which friend was typing when the actor finally confessed."
           ]
         }
       ],
@@ -522,30 +1034,74 @@
       "slug": "ai-game-master-token-budget",
       "title": "AI Game Master token prices: what buys one more evening?",
       "category": "Guide",
-      "summary": "The cheapest way to finish a quest can be a 99-cent pack, even when the larger pack offers a better price per turn.",
+      "summary": "Buy the smallest token pack that finishes your quest. At the US prices checked December 1, two 350-turn packs cost more than a month of Explorer, but one pack costs less.",
       "date": "2026-12-01",
       "games": [
         "ai-game-master"
       ],
       "sections": [
         {
-          "heading": "Twenty moves from the ending",
+          "heading": "Subtract the turns you already have before buying a pack",
           "paragraphs": [
-            "If you think the party can finish tonight in another twenty moves, the smallest US pack buys 25 tokens for $0.99. That is about four cents per gameplay turn. The $4.99 pack gets you 150, about 3.3 cents apiece. The $9.99 pack gets you 350, about 2.9 cents apiece. I’d take the dollar option for a game I might never reopen. Saving a cent on a turn is a poor reason to buy 325 turns you may never take.",
-            "Those are the developer’s US list prices checked December 1, 2026. Use your own app store’s total for a purchase. Wonders appear in the same game, but they buy extra art and scene videos. Buying more of those will leave the party exactly where you paused it."
+            "Start with the least interesting number on your screen: the balance. A party twenty moves from the end of a quest with eight tokens left needs twelve paid turns at most, assuming one token per gameplay turn. The US pricing page lists 25 tokens for $0.99. That gets the party home with thirteen to spare. Buying the 350 pack because each turn works out cheaper would spend another nine dollars on an evening that finishes at the same time.",
+            "If you are unsure how many moves an hour buys, count an ordinary session first. A solo player enjoying long descriptions may spend tokens slowly. Friends using Concise narration and writing short decisions may spend them quickly. Minutes per session are a poor substitute for a turn count. So are headlines about unlimited play when you have yet to finish your first chapter."
           ]
         },
         {
-          "heading": "When a monthly plan earns its keep",
+          "heading": "Small packs can beat the next size up at awkward totals",
           "paragraphs": [
-            "Say you expect to play roughly 600 turns in a single billing month. Two $9.99 packs would cover the run with some left. Explorer lists 1,000 turns at $14.99, so its monthly allowance costs less for that schedule. In a month when you play only 300 turns, the single $9.99 pack does the job. The Explorer allowance resets each month. Estimate the number of sessions you actually expect to have before reasoning from the advertised thousand.",
-            "Enthusiast lists unlimited gameplay turns and free revivals and sequels at $24.99 a month. If your group likes wrapping each adventure after its first objective, you have less reason to count sequels as a saving."
+            "Work from the deficit, then compare combinations. In the US listing, 25 tokens cost $0.99, 150 cost $4.99 and 350 cost $9.99. A player needing forty turns can cover them with two small packs for $1.98. Someone who needs 140 turns would spend $5.94 on six small packs or $4.99 on one medium pack. Once you know the rough shape of your evenings, those comparisons are quick enough to do in your head.",
+            "These pack comparisons exclude tax, existing balances and free claims. They use the developer’s advertised US prices from December 1, 2026. A promotion or regional total can change the best combination, so compare the prices in the app before purchasing."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Sample US purchase decisions for one player",
+            "columns": [
+              "Turns still needed",
+              "A purchase that covers them",
+              "Cost and tradeoff"
+            ],
+            "rows": [
+              [
+                "12",
+                "One 25-token pack",
+                "$0.99 with 13 extra turns"
+              ],
+              [
+                "40",
+                "Two 25-token packs",
+                "$1.98 with 10 extra turns"
+              ],
+              [
+                "140",
+                "One 150-token pack",
+                "$4.99, beating six small packs by $0.95"
+              ],
+              [
+                "300",
+                "Two 150-token packs",
+                "$9.98 exactly. One 350-token pack buys 50 extra turns for one cent more."
+              ],
+              [
+                "600 this month",
+                "One month of Explorer",
+                "$14.99 with a monthly reset, less than two large packs"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "For a 600-turn month, Explorer costs less than two large packs",
+          "paragraphs": [
+            "The monthly Explorer allowance is 1,000 gameplay tokens for $14.99. For 300 turns, two medium packs cost $9.98. One large pack buys 50 more turns for another cent. For 600 turns, buying two 350-turn packs costs $19.98. A month of Explorer is cheaper for that schedule. Treat the monthly reset as part of the price. You are buying access to this month’s play, and a surprise weekend away can change how much of that allowance you use.",
+            "There are other reasons to consider the plans. Explorer includes premium themes, more active stories and discounts on revivals and sequels. Enthusiast lists unlimited gameplay tokens, free revivals and free sequels at $24.99 a month. If your favorite character keeps getting carried into a new chapter, those extras may matter. If your group happily retires a hero after each quest, put less value on them. Compare recurring prices with the number of months you intend to play."
           ]
         },
         {
-          "heading": "The free option involves checking in",
+          "heading": "A host’s plan does not cover the online party’s turns",
           "paragraphs": [
-            "The player guide describes five free tokens claimable every four hours. Open the game and use the receive button. That arrangement is easier to live with for a few moves on the bus than for a group committed to a two-hour Saturday session. In online play each friend spends their own tokens, so check the lowest balance in the room. One person’s unlimited subscription cannot carry everybody else through the finale."
+            "Online play requires a subscriber to create the adventure. Once inside, each person spends their own tokens. If four friends are meeting on Wednesday, the person with the fewest turns can determine how long everyone gets to play together. Ask for the actual balances before anyone buys an upgrade. It may be far cheaper for a guest to add one small pack than for the host to move to an unlimited plan that solves the wrong problem.",
+            "The guide describes a manual claim of five free tokens every four hours. Those help if a few turns on the bus are your usual habit. Include claims you actually expect to make in your estimate. An advertised interval does little for a Saturday session if every player logs in only once that day. And if the shop offers Wonders, remember what prompted the visit. Those fund extra images and clips. The game still needs gameplay tokens to find out what happens next."
           ]
         }
       ],
@@ -568,30 +1124,69 @@
       "slug": "everweave-dice-history",
       "title": "A bad night at the dice table in Everweave",
       "category": "Guide",
-      "summary": "Three failed checks can feel suspicious. Use the roll card, character sheet and dice history to work out what actually went against you.",
+      "summary": "Check the difficulty, modifier and type of roll before changing Everweave’s dice settings. Karmic Dice can soften eligible streaks outside combat, while leaving a bad ruling or a difficult target untouched.",
       "date": "2026-12-01",
       "games": [
         "everweave"
       ],
       "sections": [
         {
-          "heading": "Reconstruct one missed roll",
+          "heading": "Read the target before counting the failures",
           "paragraphs": [
-            "Say your hero has just failed to persuade three people in a row. Go back to one roll card. Write down the face of the die, the character’s modifier and the difficulty shown for the action. If you were trying to talk the owner of the last boat in town into giving it away, a high target may explain the failure perfectly well. On a hard enough check, a perfectly ordinary die face will still lose.",
-            "Look at the underlying action, too. One check to negotiate a fare is reasonable. A second check to keep the ticket you have already bought is a much stranger call. An honest die can be given a silly question to settle."
+            "Suppose your hero has failed three persuasion checks in a row. Go back to one roll card. Write down what the hero asked for, the face of the die if shown, the modifier applied, the total and the difficulty. Paying a little less for a room and asking the owner to hand over the keys for nothing are both persuasion attempts. There is no reason to expect them to have the same chance.",
+            "A simplified example makes the distinction easier to see. On an ordinary single d20 check where a total of 15 succeeds, a character with +3 needs a face of 12 or higher. That gives nine winning faces out of twenty. At +1 the same target needs a 14, or seven winning faces. Both characters can fail on an 11. Changing how the game describes failure cannot change the math of that roll. The example assumes a plain threshold check without advantage or other special rules."
           ]
         },
         {
-          "heading": "Check which kind of roll you made",
+          "heading": "A short streak can be completely ordinary",
           "paragraphs": [
-            "In September 2026, Everweave added individual and combined roll statistics to the profile. In November it added optional Karmic Dice, off by default. The studio describes that setting as a way to reduce streaks on a player’s rolls outside combat. Rolls with advantage or disadvantage are excluded, and the game keeps separate statistics for Karmic Dice. If your three misses came from a fight, the switch cannot explain them.",
-            "Compare like with like in the profile. Pooling two kinds of roll can hide the very difference you wanted to see. A handful of unlucky results is possible even with ordinary random dice."
+            "On that first example, eleven faces fail. With independent rolls under identical conditions the probability of three failures in succession is 0.55 multiplied by itself three times, just under 17 percent. If you play enough sets of checks, a particularly bad run will stick in your memory. That does not establish that the random number generator favored your opponent.",
+            "Real play rarely gives you identical conditions. The next check may have a different target, call for a different ability or give you advantage. A chart of three failed attempts can therefore answer less about randomness than a single well-documented roll. Start in the profile’s roll statistics, added in September 2026, if you want to examine a wider run of results. It has individual die results as well as an account aggregate."
           ]
         },
         {
-          "heading": "What would you like to change?",
+          "heading": "Karmic Dice affects ordinary noncombat checks with no advantage or disadvantage",
           "paragraphs": [
-            "For a character who ought to be good at persuasion, check the ability and modifier the game actually used. For a campaign made miserable by strings of failures on eligible checks, Karmic Dice is worth a look. For a story that keeps calling for rolls after the issue is already settled, save the original action and its consequence together. A record of a merchant confiscating a paid ticket tells you more about what went wrong than a screenshot of a single miserable 2."
+            "The optional Karmic Dice setting was added in November and is off by default. Endgame Studio describes it as reducing long streaks of successes and failures and giving a little help to less optimized builds. The setting affects your character’s rolls outside combat. Rolls with advantage or disadvantage are excluded, and results using Karmic Dice have their own statistics. Turning it on to rescue an unlucky fighter in initiative is liable to disappoint.",
+            "None of that makes one setting a universally better choice. A player who loves the rogue’s improbable fifth lucky escape might want the full range of ordinary streaks. Someone playing a clumsy but delightful storyteller may prefer gentler swings during exploration. Look at several comparable eligible checks before deciding how the setting feels. Keep fight results out of that comparison."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which results belong in an Everweave dice comparison?",
+            "columns": [
+              "Result on screen",
+              "Include in a Karmic Dice comparison?",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Ordinary player check outside combat with setting on",
+                "Yes, in the enabled group",
+                "Falls within the setting’s published scope"
+              ],
+              [
+                "Ordinary player check outside combat with setting off",
+                "Yes, in a separate baseline group",
+                "Compare similar targets when judging outcomes"
+              ],
+              [
+                "Attack during initiative",
+                "No",
+                "Combat rolls are outside the feature’s scope"
+              ],
+              [
+                "Roll with advantage or disadvantage",
+                "No",
+                "The studio excludes both from Karmic Dice"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Document the consequence when the roll itself was fine",
+          "paragraphs": [
+            "Sometimes a perfectly ordinary result exposes a silly question. A clerk might reasonably charge extra when your negotiation fails. Demanding another successful negotiation to let you keep the ticket you have already bought is quite different. If the second outcome spoiled the scene, save the original action, the displayed target and the narrated consequence together. A screenshot of a low die face alone loses the part that matters.",
+            "During fights, note which action and resource you used and whether initiative was still active. Outside combat, note the ability the game picked and any advantage or disadvantage. That short record lets you separate a low roll, a mismatched modifier and an unreasonable consequence. For the first you may simply wish to play on. For the last two, a concise account gives the developer or another player something useful to examine."
           ]
         }
       ],
@@ -614,30 +1209,43 @@
       "slug": "character-ai-story-memory-guide",
       "title": "What to pin when a Character.AI scene starts to drift",
       "category": "Guide",
-      "summary": "Give exact words, lasting premises and changes of ownership different places in memory. A hotel-room key makes a useful rehearsal.",
+      "summary": "Pin the exact exchange that changed a relationship, write the current situation into Story Memory, and check Facts for stale details before starting another chat.",
       "date": "2026-12-01",
       "games": [
         "character-ai"
       ],
       "sections": [
         {
-          "heading": "Keep the line you’ll want to hear again",
+          "heading": "Pin an exact promise when its wording matters",
           "paragraphs": [
-            "Suppose a locksmith slips your undercover courier a hotel key and whispers, “Bring it back before the night porter comes on.” A dozen exchanges later you may want both halves of that bargain, including the deadline. Long-press the locksmith’s message and choose Pin. In Character.AI, that keeps the original wording in Story Memory even as older parts of a long chat get condensed.",
-            "For the courier’s cover story, tap the notebook in the chat header or open Memory from the menu. Write a sentence saying which name she uses at the hotel and who knows her real one. You can do both jobs on a free account. I’d spend a scarce pin on that whispered line long before spending one on a description of the lobby."
+            "Think of a roleplay message you would actually want to reread. A locksmith lends your undercover courier a hotel key on condition that she brings it back before the night porter comes on. There is both a favor and a deadline in that exchange. Long-press the locksmith’s message and use Pin. The company describes pinned messages as protected in Story Memory even while older conversation is condensed.",
+            "That makes a pin a good home for dialogue whose phrasing is part of the story. A broken promise feels different if the promise was specific. It is less useful to spend the same space on two paragraphs describing the entrance hall when only the existence of a back door matters. Store that detail briefly in your own words if the party will need it. Free accounts have access to pinning and written Story Memory."
           ]
         },
         {
-          "heading": "When the key goes back",
+          "heading": "Write the present arrangement in one short entry",
           "paragraphs": [
-            "The original pin becomes an awkward piece of history once the courier returns the key. It accurately records how she got it. It also makes an excellent excuse for the next reply to put it in her coat again. Update the written memory with the present holder and the event that explains the change. Keep the original exchange if the promise still matters.",
-            "Subscribers also have Facts. Open the relevant tab for the courier, locksmith or side character and look for an automatically saved entry that no longer fits. You can edit or disable it. When starting a fresh chat, decide whether to copy those Facts. A courier who was undercover in one story needn’t spend every future holiday using an alias."
+            "Open the notebook in the chat header or choose Memory from the chat menu. Give the courier’s real name, her hotel alias and the name of the one person who knows both. Include the current key holder if possession will change the next scene. Write it so a stranger could understand the situation without reading the whole conversation. That is a useful editing test even for a chat you return to tomorrow.",
+            "Make relationships explicit where a pronoun could go two ways. “June knows Noor’s alias” is easier to interpret than “She’s still the only one who knows her secret.” A four-person cast with similar names benefits more from that one edit than from an extra paragraph of atmosphere. Leave characters free to have opinions. A memory declaring that everyone believes Noor will smother the investigation you wanted to play."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Reusable Story Memory for a scene with changing ownership",
+            "text": "Persona: Noor Vale is staying at the Bell Hotel as N. Gray. June, the locksmith, knows both names.\nCurrent state: June has the service key again. Noor returned it before the night shift.\nUnresolved: The night porter saw the handoff but does not yet know why the key was borrowed."
+          }
+        },
+        {
+          "heading": "Update ownership without erasing the promise",
+          "paragraphs": [
+            "When Noor returns the key, the pin remains a perfectly true record of the loan. It just no longer tells you who can open the door today. Amend the written memory with the present holder and the event that explains the change. If the deadline has passed and its wording has no further importance, you can make room for a different turning point. If breaking the promise is why the locksmith no longer trusts Noor, keep the line and let the current memory explain what became of it.",
+            "Where available, the paid Facts feature can capture details about a persona, the main character or side characters automatically. Inspect the appropriate tab if Noor keeps finding the key in her pocket. Users can edit or disable an incorrect Fact. Condensing the written note while leaving a conflicting automatic entry in place gives the next answer two different histories to choose from."
           ]
         },
         {
-          "heading": "Put someone at the locked door",
+          "heading": "Test the next action before carrying the memory forward",
           "paragraphs": [
-            "Have the night porter ask the courier to let him in. Now she can fetch the locksmith, invent an excuse or tell you who took the key. If she pulls it straight from her pocket, you’ve found the particular detail that needs repair. Asking “Who lent me the key?” would have rewarded a perfectly accurate answer about yesterday."
+            "Put the night porter at the locked door. Have him ask Noor to let him in. The answer can be a bluff, a refusal or a trip to find the locksmith. All three are compatible with what happened. Producing the key from her pocket is a specific contradiction. Compare the reply with the stored details and fix the record at the point where it stopped describing the scene.",
+            "If you start a fresh chat, Character.AI lets eligible subscribers choose whether to carry Facts over. Copy them for a continuation in the same hotel. For another story using the same persona as an ordinary traveler, start clean or review the imported material. A consistent character can lead several lives in fiction. She need not go undercover at every hotel she visits merely because she did it once."
           ]
         }
       ],
@@ -660,7 +1268,7 @@
       "slug": "ai-realm-vs-everweave",
       "title": "AI Realm vs Everweave for the solo fantasy player",
       "category": "Comparison",
-      "summary": "AI Realm gives a homebrew referee places to keep a town’s history. Everweave has the edge for someone who wants to arrive as a stranger and roll for what happens next.",
+      "summary": "Choose AI Realm if you want to author a setting and keep its people straight in editable campaign notes. Choose Everweave if you would rather step into a fantasy role, manage one hero and let an encounter surprise you.",
       "date": "2026-12-01",
       "games": [
         "ai-realm",
@@ -668,18 +1276,74 @@
       ],
       "sections": [
         {
-          "heading": "Who’s looking after the village?",
+          "heading": "Choose AI Realm to author your setting and Everweave to explore one",
           "paragraphs": [
-            "Imagine a fighter returning home after breaking the miller’s wheel. If the interesting part for you is deciding how the debt shapes the village, I’d pick AI Realm. Give the miller an NPC Card, put the custom about paying for damaged tools in a GM Guide, and leave the amount owed in the Campaign Summary. Months later you can open the notes and work out why one family still refuses to sell your fighter flour. Cards can be switched on for the cast relevant to the scene.",
-            "If you’d sooner knock on the mill door and find out whether you’re welcome, I’d take Everweave. Its Immersive mode gives individual characters memory and a dedicated dialogue view. You write the approach and the game supplies the other side of the door. The risk is that a returning character can recall meeting you while muddling exactly which favour they owe. That will cost you more enjoyment in a campaign about village politics than in a journey where the old mill is one stop."
+            "The two games sound remarkably similar on paper. Both have a fantasy character sheet, dice and a place to type a move you invented yourself. The better way to choose is to picture the day after a good session. Do you want to open the campaign binder, decide which customs everybody respects and correct the local official’s memory? Or do you want to open the door to a familiar house and find out who is willing to speak to you?",
+            "I would pick AI Realm for the binder. You can record the important particulars and decide which stay available to the GM. Everweave puts more of its effort into the experience on the other side of the door. Its separate dialogue and trade scenes suit a solo hero with people to meet and somewhere to go next. The matrix gives the practical differences behind that choice."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Pick a solo campaign by the decisions you want to make",
+            "columns": [
+              "Campaign decision",
+              "AI Realm",
+              "Everweave"
+            ],
+            "rows": [
+              [
+                "Define the setting",
+                "Choose a custom solo world or Al’Mundi, then add setting guides.",
+                "Create a fantasy character, select a start and redirect events in play."
+              ],
+              [
+                "Preserve a grudge",
+                "Edit an NPC Card and a Campaign Summary you can inspect.",
+                "Immersive mode gives individual characters memory across conversations."
+              ],
+              [
+                "Resolve a disputed move",
+                "Roll a skill from the sheet and edit the affected record or narration.",
+                "Read the roll card, encounter state and equipment panel for the outcome."
+              ],
+              [
+                "Pace the evening",
+                "Time goes into preparing and repairing recurring material.",
+                "Initiative, trade and dialogue can each take over a scene."
+              ],
+              [
+                "Return with an old hero",
+                "Review enabled cards and the current summary before resuming.",
+                "New November core applies to fresh heroes. Check which character you resumed."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Build the hometown in AI Realm and travel as a visitor in Everweave",
+          "paragraphs": [
+            "In AI Realm, give a returning fighter a debt to the miller. The miller gets an NPC Card, the town’s rule about restitution goes into a GM Guide and the amount owed goes into the campaign record. Now imagine the wheel has been repaired but the family still holds a grudge. You can remove the debt while keeping the resentment. That sort of distinction is a pleasure for somebody building a setting they hope to revisit.",
+            "Everweave is the more appealing place to arrive as a stranger. The character build and available starts supply the beginning of a fantasy life, and a free-text move gives you room to redirect it. You can decide you are more interested in the miller’s absent daughter than in the job the game put in front of you. The risk comes on the return visit: the narrator may remember the wheel while a character gets the family relationship wrong. That matters more if the whole campaign is about local politics than if the mill is a colorful stop on a long trip."
           ]
         },
         {
-          "heading": "A fight can change the pace of the evening",
+          "heading": "Everweave makes it harder to simply narrate your way out of a fight",
           "paragraphs": [
-            "Everweave tracks combat distance in broad terms, counts actions and waits for you to end your turn. A companion may follow an order or have reasons of their own to resist it. Those details give a scrap outside the mill real weight. They can also claim the rest of the session if you had hoped to exchange threats and leave town.",
-            "AI Realm puts a character sheet and dice within reach while giving you considerable say over a ruling. If the narrator misses an ability that your fighter ought to have, you can inspect the sheet and correct the scene. People who enjoy adjudicating a disputed roll will get more from this than people hoping to sit entirely on the player’s side of the table.",
-            "For an authored town with a new mayor every season and several families nursing old grievances, AI Realm pays back the bookkeeping. For a solo excursion with uncertain company and a dangerous road home, Everweave lets you spend more of the evening deciding what the fighter does."
+            "Everweave’s November encounter changes track distance in broad terms and put an explicit end on the player’s turn. Companions may follow orders or resist when the instruction runs against their goals. In the middle of a fight, even writing about an entirely different activity can be interpreted as what your hero does under pressure. That makes a confrontation outside the mill expensive in time as well as health. Players who like a battle to hold the scene long enough for a class ability to matter should count that in its favor.",
+            "AI Realm puts the dice beside a sheet you can inspect and edit. If the chosen modifier looks wrong, you can stop, roll from the relevant skill and correct the record. The repair preserves the character you intended to play. It can also put you in the awkward position of adjudicating a disputed call for your own benefit. If you came to accept a referee’s ruling and carry on, you may prefer Everweave’s more explicit encounter sequence, even when it takes longer."
+          ]
+        },
+        {
+          "heading": "AI Realm lets you correct an NPC record. Everweave gives companions their own memory",
+          "paragraphs": [
+            "An individual NPC remembering a promise is one test. Knowing that the promise was made in private is a harder one. AI Realm gives you a place to write down both pieces of information and an on/off switch for material that the GM does not need in the current district. In Everweave’s Immersive mode an NPC has individual memory. The game manages the handoff between individual dialogue and the narrator. Where precisely it went wrong can be less obvious if somebody starts recognizing a secret they never heard.",
+            "A fresh Everweave character benefits from the revised core introduced in November. Old heroes were kept on their original core to preserve their behavior. A fair comparison with AI Realm should take that into account. If the favorite character is an existing one, it may be that character’s experience you need to judge. Keep the date of the save alongside any notes before comparing accounts of the two systems."
+          ]
+        },
+        {
+          "heading": "Try homebrew politics in AI Realm or a companion dispute in Everweave",
+          "paragraphs": [
+            "In AI Realm, change the town’s leadership and revisit someone whose income depends on the new official. If setting up the relationship is already enjoyable, you have found the right sort of campaign. In Everweave, take a familiar companion into one uncertain social scene and let a failure stand. If the consequences leave you keen to find out what happens on the road home, the game has justified another night.",
+            "Both can cost money as a campaign grows. On the first visit, check the message allowance and the feature that actually matters to you. Extra room for adventure has a different value when half the evening is spent fixing the referee’s notes than when you are happily arguing over a guard’s price."
           ]
         }
       ],
@@ -710,7 +1374,7 @@
       "slug": "everweave-vs-ai-game-master",
       "title": "Everweave or AI Game Master for a night on your phone?",
       "category": "Comparison",
-      "summary": "Three people sharing one screen should start with AI Game Master. For a solo player, the closer call is between a fantasy expedition and a custom quest in another genre.",
+      "summary": "AI Game Master handles a group sharing one phone and lets you design a quest in several genres. Everweave is the better solo pick if a fantasy character, persistent companions and tactical encounters are the draw.",
       "date": "2026-12-01",
       "games": [
         "everweave",
@@ -718,23 +1382,74 @@
       ],
       "sections": [
         {
-          "heading": "One screen, four seats",
+          "heading": "AI Game Master gives everyone on the sofa their own hero",
           "paragraphs": [
-            "If your friends are on the sofa, download AI Game Master. Local Group supports up to four people on one device. Each person can take responsibility for a hero, and the group can put a coordinated move into one message. In an encounter the game can interpret up to three actions in a turn, so give each acting hero a name and a clear job. Someone who sits out one exchange can take the lead on the next.",
-            "Everweave is for one player. Its companions can speak, form memories and help in a fight, but your friend cannot claim the archer as a second player character. Sharing a phone amounts to making decisions together for the same hero. That can suit a couple who enjoy reading aloud. It’s a poor fit if the fun for your group comes from arguing in character."
+            "I’d decide this comparison before anyone spends an evening naming a character. How many people are holding the phone? AI Game Master has a Local Group mode for up to four people on one device. Each person can take responsibility for a hero. Everweave gives a single player a protagonist and companions who can develop relationships, form memories and act in a fight. A friend reading aloud can help decide what your protagonist should say. They cannot take permanent ownership of a second player character.",
+            "That difference shows up between fights. If one friend wants to ingratiate herself with the captain while the other thinks he sold them out, separate heroes give both players a good reason to speak. Sharing responsibility for one hero instead turns the evening into a pleasant negotiation over what that person would do. Both can work for two people on a train. For a party of three or four, Local Group gives the quieter player a much better claim on the next scene."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose the mobile RPG for the people and decisions at your table",
+            "columns": [
+              "Decision",
+              "Everweave",
+              "AI Game Master"
+            ],
+            "rows": [
+              [
+                "People sharing one phone",
+                "One player hero, with computer-run companions.",
+                "Local Group supports up to four human players on one device."
+              ],
+              [
+                "World for tonight",
+                "Fantasy character classes and prepared starting situations.",
+                "Custom quest setup, several genres and encounter intensity choices."
+              ],
+              [
+                "Combat control",
+                "Track range and remaining resources before tapping End Turn.",
+                "Describe up to three actions, then inspect the interpreted rolls and bonuses."
+              ],
+              [
+                "Continuing at a distance",
+                "Continue your single-player expedition.",
+                "Online party uses a join code, a subscribed host and individual token balances."
+              ],
+              [
+                "Cost to watch",
+                "Message allowance and reset shown on the player’s account.",
+                "Gameplay tokens and optional media Wonders are separate."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Everweave gives a solo player more reasons to care about distance",
+          "paragraphs": [
+            "For a fantasy skirmish, I’d take Everweave. Its updated combat tracks range in simplified form, including weapon and spell reach. Actions and resources are tracked, initiative and surprise can matter, and the turn ends when you press End Turn. In a bad position you have a reason to consider the ground, read the roll, consult the available resources and then commit. A companion may follow an order that suits their goals. They have some standing as people in the fiction.",
+            "There is a cost to that kind of attention. A fight in progress can occupy a long stretch of a short evening. Typing a wish to go shopping while the enemy is still acting does not dissolve the encounter. If what you wanted was the walk to the quarry and a conversation on the way home, it pays to take an avoidable confrontation seriously. A retreat or a surrender can produce a more interesting next scene than spending all the party’s time trying to land another blow."
           ]
         },
         {
-          "heading": "A little tactical patience pays off",
+          "heading": "AI Game Master trades individual turns for a coordinated plan",
           "paragraphs": [
-            "Playing alone, I’d favour Everweave for a fantasy evening when a difficult skirmish sounds as interesting as the road that led to it. Range, resources and initiative matter, and the End Turn button lets you decide when the hero has finished. The roll breakdown can settle a friendly argument with yourself about why the last arrow missed.",
-            "AI Game Master has more latitude in the premise. Write a science-fiction salvage job or a fairy tale, then give the GM an objective for the party. Some genre options depend on subscription or progression. During encounters, people who like the story to flow can hide the dice tables while the game continues to resolve the rolls underneath."
+            "In AI Game Master, an encounter message can describe up to three actions in total. Assign them to one character or spread them across the party. Name the person performing each action and what they intend to accomplish. A pet attack can use one of those actions. The game interprets the description, so a sentence that sounds like a brilliant tactical sequence to the reader can count differently than expected.",
+            "Multiple offensive actions can contribute to one attack result against the enemy’s Armor Class. Different dice and a split penalty apply as the sequence gets longer. Consequently, a fourth friend at the table does not mean the group should try to squeeze four attacks into a line of prose. Leave somebody a fresh decision on the next turn. Hide the dice tables if the group prefers a brisk read, but leave them visible for the first fight so people know what their contributions actually changed."
           ]
         },
         {
-          "heading": "Budget for the last scene",
+          "heading": "A bespoke premise favors AI Game Master, while an ongoing fantasy expedition favors Everweave",
           "paragraphs": [
-            "Both games meter play. Check the allowance and reset time on the account you’ll use before promising everyone a grand finale. AI Game Master’s ordinary gameplay rate is one token per turn. Its optional images and clips use Wonders. If you move an AI Game Master campaign online, a subscriber must host and each participant spends their own tokens. Local Group is much simpler for friends who are already within reach of the phone."
+            "AI Game Master separates world settings from the story, objectives and major characters when you build a quest. You can give a salvage crew a failing oxygen plant, a rival claimant and one workable tug without writing a novel about the entire galaxy. Intensity choices help the host suggest a peaceful evening or something more punishing. Some genres depend on account entitlements or progression, so check the theme before promising a particular adventure.",
+            "In Everweave the fantasy classes, companions and prepared starting situations give the player fewer setting decisions before play. That is a virtue on a night when you would rather see what becomes of one persistent hero. For a short audition, try a conversation, a purchase and an encounter decision with a visible cost. You will know more about a mobile game after those three moments than after comparing portraits."
+          ]
+        },
+        {
+          "heading": "Check every participant’s allowance before taking the campaign online",
+          "paragraphs": [
+            "AI Game Master generally charges one gameplay token per turn. Wonders pay for optional imagery and clips. Online campaigns require a subscriber to host, and participants spend their own tokens. Moving a successful sofa night online therefore changes both who can start the game and whose balance can bring it to a halt.",
+            "Everweave meters messages. Look at the remaining allowance and reset information on the account you will use. For either game, plan an ending the group can reach if the last fight runs long. I’d leave the cast at the airlock with a hard decision for next week before paying for tokens to finish a scene everyone is now too tired to enjoy."
           ]
         }
       ],
@@ -773,7 +1488,7 @@
       "slug": "character-ai-vs-ai-realm",
       "title": "Character.AI vs AI Realm for a campaign built on secrets",
       "category": "Comparison",
-      "summary": "An interview with a slippery courier is a good reason to open Character.AI. Six interviews about the same missing ferry call for a different set of tools.",
+      "summary": "Pick Character.AI for an adult player’s close conversation with one unreliable witness. Pick AI Realm for a case with multiple suspects, where you want to inspect and repair the campaign’s account of who learned what.",
       "date": "2026-12-01",
       "games": [
         "character-ai",
@@ -781,23 +1496,70 @@
       ],
       "sections": [
         {
-          "heading": "Sit down opposite the courier",
+          "heading": "Character.AI favors a good interview, AI Realm a case you can audit",
           "paragraphs": [
-            "Here’s an opening for an adult Character.AI chat. The courier swears he caught the midnight ferry. You bought tea from the ferryman at eleven, just after he tied up the boat for the night. Ask the courier what the crossing cost. He might offer a plausible fare, demand to know who sent you or suddenly decide he has another appointment. An unplanned answer can be more entertaining than catching him in the lie.",
-            "For a single interview, I’d choose Character.AI. Put the closing time in Story Memory and pin a particular remark if you intend to use his exact words against him later. You can give the courier quite a bit of latitude about his motives when you already know why the lie matters to your story."
+            "A witness has had all night to prepare a lie. Your best question may be one nobody prepared: why did she wrap a wet coat around a dry parcel? A character chat is a good place to find out what she says. If the answer turns the delivery clerk into the most interesting person in the room, it costs very little to spend the rest of the session there. Character.AI is the more appealing choice for that sort of adult, open-ended conversation. The service’s under-18 experience excludes open-ended character chat.",
+            "A different kind of mystery depends on the detective getting a fair shot at a solution. Two people saw the coat, one weighed the parcel, and the clerk never met its owner. By the fourth interview, you may need somewhere to put those distinctions where you can find them again. AI Realm’s Notes system has separate homes for a campaign summary, NPCs and GM guidance. It asks more of the author upfront and offers considerably more to inspect when a clue changes hands."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose a home for an interactive mystery",
+            "columns": [
+              "Case requirement",
+              "Character.AI",
+              "AI Realm"
+            ],
+            "rows": [
+              [
+                "One witness with a distinctive voice",
+                "Conversation, Story Memory and exact pinned dialogue suit close questioning.",
+                "You can build an NPC card, though a single encounter may not repay the setup."
+              ],
+              [
+                "A shared location across witnesses",
+                "A linked, keyword-triggered Lorebook can supply common details.",
+                "A toggled GM Guide can hold location rules for several scenes."
+              ],
+              [
+                "A changing timeline",
+                "Maintain discoveries in the current chat and check automatically captured Facts if enabled.",
+                "Campaign Summary updates periodically and can be edited directly."
+              ],
+              [
+                "Control over a large cast",
+                "Separate character materials limit what you deliberately share.",
+                "Individual NPC Cards can be grouped, enabled and edited as the cast changes."
+              ],
+              [
+                "Keeping the answer secret",
+                "Limit what enters the current character’s context.",
+                "Separate the guide, character knowledge and player discoveries, and inspect active material."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pin testimony in Character.AI and keep the verdict out of shared lore",
+          "paragraphs": [
+            "Character.AI’s Story Memory can preserve a premise within the chat. Long-press a message to pin a statement if you want to return to the exact words later. This is worth doing for testimony with a loophole. “I didn’t open the parcel” and “I never touched it” permit quite different explanations. A loose recap can make the first sound like the second and accidentally solve the case.",
+            "A shared Lorebook is a useful home for the depot’s opening hours, the name of the clerk on duty, or a particular piece of equipment everyone can see. Keyworded entries can be available to multiple linked characters. Sharing the owner’s private motive in the same entry gives the wrong witness access to a crucial inference. Keep material unique to one character with that character. Settings and access can vary during a feature rollout. Story Memory is a useful starting point even when the account cannot create a Lorebook.",
+            "If you use the subscriber Facts feature, inspect automatically captured details after a disputed statement. “The clerk says the parcel was dry” is different from “the parcel was dry.” Keeping what someone claimed attached to their name is part of the detective work."
           ]
         },
         {
-          "heading": "Give the next witness a different job",
+          "heading": "AI Realm gives different jobs to a guide, a witness card and a summary",
           "paragraphs": [
-            "A longer investigation needs continuity beyond the courier’s performance. AI Realm lets you put the ferry schedule in a GM Guide, give each witness an NPC Card and record in Campaign Summary when the party learned the boat had docked. You have somewhere to look if the scene in the harbourmaster’s office suddenly assumes the party already knows about a second boat.",
-            "That editorial control changes the part you play. You may find yourself pausing to decide what the harbourmaster ought to know and revising a record yourself. For a writer running a town, that is an enjoyable bit of authorship. For the detective hoping to be surprised, it can feel like checking the back of the puzzle book."
+            "In AI Realm, put the rules of the delivery depot in a GM Guide. Make an NPC Card for each person who matters. A descriptive heading on the witness card can record what the person saw and a separate heading can record what they suspect. Toggle in the relevant cards for the scene. The context usage display lets you see what all those records cost before the active case becomes too bulky to play.",
+            "Campaign Summary is a running account, updated periodically and available for manual edits. Use it for the order in which the detective learned things. The distinction between discovery and the underlying truth makes a difference here. If the team has found wet fibers but has yet to confront the clerk, write down the fibers. A summary that declares the clerk guilty may turn every subsequent interview into an exercise in agreeing with it.",
+            "The cost of that control is time outside the scene. An evening spent adding labels and reconciling testimony can be a pleasure for a case designer. It is a fairly substantial interruption for somebody who came to be surprised by the person across the desk.",
+            "At the end of a scene, disable the absent witnesses’ cards and reread the active summary from the detective’s point of view. If it contains a conclusion nobody has reached, this is the cheapest moment to put the question back in play."
           ]
         },
         {
-          "heading": "Decide who gets to know the ending",
+          "heading": "Preserve a solution outside the game if fairness matters",
           "paragraphs": [
-            "I’d use AI Realm for a multi-session case where contradictory evidence should be traceable. For ten minutes sparring with an unreliable witness, I’d open Character.AI and save the timetable work. If a friend is designing a strict whodunit for you, have them keep the solution and the sequence of events in a separate note. You can still be surprised by an accusation without asking a chat model to be the sole keeper of the answer."
+            "For a prepared whodunit, ask the designer to keep a short private timeline and the condition under which each crucial clue can become known. Let the game improvise the witness’s temperament, the noise outside or a reluctance to admit an embarrassment. Keep the agreed route to a solution intact. A model remembering a secret does not ensure every character will wait to earn the right to reveal it.",
+            "For an improvised one-evening case, I’d let an unexpected alibi stand if it yields a better second interview. For a longer investigation, I’d choose AI Realm and record the discovery before leaving the room. Character.AI makes it easy to stay inside the conversation. AI Realm is the choice when turning back a page of case notes and finding a specific contradiction is a pleasure in its own right."
           ]
         }
       ],
@@ -836,35 +1598,69 @@
       "slug": "ai-game-master-november-encounter-update",
       "title": "AI Game Master’s encounter update puts a number on your favourite sword",
       "category": "News",
-      "summary": "The November 22 overhaul gives attacks, defence and equipped items visible consequences. A blade carried over from an older adventure may need a closer look.",
+      "summary": "AI Game Master’s November 22 encounter overhaul makes equipment, attack rolls and Armor Class visible parts of a fight. Returning players should inspect old gear, equip the item they intend to use and read its actual bonus before replacing it.",
       "date": "2026-12-01",
       "games": [
         "ai-game-master"
       ],
       "sections": [
         {
-          "heading": "Take the sword out of the backpack",
+          "heading": "November 22 gave an equipped weapon a measurable job",
           "paragraphs": [
-            "One worthwhile stop on returning to AI Game Master is the equipment screen. The November 22 update added attack rolls against enemy Armor Class and bonuses for gear. An equipped sword with an Attack bonus can help when you describe using it. Swinging an unequipped item carries a penalty of two. Drawing the sword before the fight just became worth the trouble."
+            "The first release of AI Game Master’s redesigned encounter system made a fairly ordinary question worth asking again. What exactly does your favorite sword do? An encounter now resolves attacks against an enemy’s Armor Class. The final attack result must meet or exceed that number. The game decides which trait fits the action you describe, then applies relevant bonuses. A clean description of a physical strike makes the item’s contribution much easier to recognize than a sentence involving a somersault, an insult and a spell.",
+            "Start in the equipment screen. A blade in the backpack can have an excellent name and still be the wrong tool for the next turn. Equip the weapon, describe the character using it and inspect the resulting breakdown. Using an unequipped item carries a penalty of two. If the character keeps missing, establish those elementary facts before deciding the opponent’s defenses need another pass."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "November 22, 2026: checks for an existing AI Game Master inventory",
+            "columns": [
+              "Returning-player surprise",
+              "What the current encounter system reads",
+              "Action worth taking"
+            ],
+            "rows": [
+              [
+                "Heirloom has a name but no benefit",
+                "Actual Attack, AC or no-bonus field",
+                "Inspect the saved item, especially on an older campaign."
+              ],
+              [
+                "Blade is mentioned but roll suffers",
+                "Whether the item is equipped and used",
+                "Equip it, name it in a simple attack and check the breakdown."
+              ],
+              [
+                "A Rare item appears to match a Common item",
+                "The listed value within its rarity range",
+                "Compare the shown bonus before buying."
+              ],
+              [
+                "Armor seems to have done nothing",
+                "Target AC from Endurance and equipped defenses",
+                "Open the Endurance explanation on the character sheet."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A legacy heirloom can have less combat value than its name suggests",
+          "paragraphs": [
+            "Earlier adventures could give you a sword before the relevant mechanical fields existed. Old items may therefore load as Common or carry no bonus. That does not undo the work your character did to obtain the sword. It does mean that a remembered description of exceptional sharpness is a poor guide to the next attack roll.",
+            "Look separately at the bonus type and the rarity. If an item has an applicable combat bonus, Common gives one point. Rare can give one or two points, so the first replacement you see may offer no improvement. Higher rarities can use bonus dice. A Legendary item with such a bonus can roll a d6. The maximum a die can produce is an enticing number to quote in a shop. Its contribution on the next particular turn still has to be rolled."
           ]
         },
         {
-          "heading": "Why your old blade can show up as Common",
+          "heading": "Defense and attack use equipment differently",
           "paragraphs": [
-            "Legacy gear deserves a second look. Items created under the earlier system can load as Common or without a bonus because the old record lacks the relevant fields. A weapon with a grand history can remain important to your character while contributing precisely nothing extra to the next attack roll."
+            "An Attack bonus matters when the action uses the item. An AC bonus works while the defensive item is equipped. To understand why a character was hit, open the Endurance explanation on their sheet and inspect the Armor Class breakdown. A necklace with no listed combat bonus can be central to a negotiation and contribute nothing to either calculation. There is no reason to invent a bonus for the sake of making a piece of loot feel important.",
+            "Other factors can obscure a sensible gear comparison. Abilities and an enemy weakness may contribute when the game recognizes them. A group can describe several offensive actions in a turn, which changes attack dice and can add a split penalty. For your first reading, pick one attacker, one weapon and one plainly described move. Look for an applicable contribution. A single miss by itself settles very little about whether the item worked."
           ]
         },
         {
-          "heading": "What the number actually buys",
+          "heading": "Keep the old campaign and let one simple fight explain the change",
           "paragraphs": [
-            "An item can improve an attack, add to Armor Class while equipped, or have no combat bonus at all. For items with a bonus, a Common attack item gets +1. A Rare one can also get +1, so a change of colour alone may purchase no improvement. Legendary gear with an applicable bonus rolls an extra d6. Flip open the Endurance explanation on the character sheet to see how defensive equipment contributes to AC.",
-            "The attack description still does some work. The GM interprets which trait fits your action. For a clean first outing with a new blade, describe one straightforward attack using the equipped weapon and inspect the breakdown. A tumbling feint followed by a spell is a much less informative way to see what the sword added."
-          ]
-        },
-        {
-          "heading": "The old argument about legendary loot",
-          "paragraphs": [
-            "Say you inherit a family sword in an old campaign. Keep its name and the story of who carried it. Before turning down a plain replacement at the market, compare the two Attack entries. If the heirloom came across as Common with no bonus, its sentimental value is doing a lot of work. I like having to make that choice with both prices and both bonuses in front of me."
+            "For a returning character, I’d make a note of the old weapon’s listed effect, equip it, then use it once in the sort of action it was made for. Compare the next possible purchase against the field on the actual item. If the cheaper weapon offers the same numerical bonus, its disadvantage may only be the regrettable lack of an interesting previous owner.",
+            "The update also changes how much danger an encounter can carry. An enemy has a visible combat record, and a party can sometimes negotiate, recruit or escape. Choosing to avoid a fight remains a meaningful use of that information. The nicest thing a difficult new combat system can do for a family sword is let its owner decide when it ought to stay in the scabbard."
           ]
         }
       ],
@@ -887,30 +1683,69 @@
       "slug": "everweave-bugtober-old-campaigns",
       "title": "Keep your old Everweave hero after Bugtober",
       "category": "News",
-      "summary": "Everweave’s November 4 update changed combat for returning players. To meet its revised storyteller, you need a newly created character.",
+      "summary": "Keep an established Everweave character to revisit the new combat and dialogue fixes. Create a second character only if you want to experience the revised AI core introduced by the November 4 Bugtober update.",
       "date": "2026-12-01",
       "games": [
         "everweave"
       ],
       "sections": [
         {
-          "heading": "The hero you keep and the hero you roll",
+          "heading": "Your old hero keeps the original core and gains revised combat",
           "paragraphs": [
-            "If a familiar companion’s odd turn of phrase is half the reason you return to Everweave, keep that campaign. Endgame Studio reserved Bugtober’s revised AI core for newly created characters. Changing the underlying models partway through the adventure could have changed the people you had spent all that time getting to know. Starting a second hero lets you hear the new storyteller without giving up the old cast.",
-            "The distinction applies to the core. The patch also changed systems around it. Combat now tracks simplified range and action resources, and your turn lasts until you press End Turn. An old archer has an excellent reason to revisit the battlefield even if their travelling companions sound familiar."
+            "Endgame Studio made an interesting choice about continuity on November 4. A familiar party would keep the underlying AI core it had been playing with. The replacement models and planning changes would apply to newly created characters. A campaign that has lasted months may owe more to a companion’s manner of speaking than to any single plot point. Changing that voice without asking the player could cost more than an improved first chapter would gain.",
+            "The exception applies to the core. Bugtober also revised surrounding systems, including encounters and the handoff from private dialogue to narration. Opening an existing hero is therefore a sensible way to see what the release has done to a familiar activity. Starting again is only necessary for a comparison involving the new storyteller. Keep the two questions distinct before drawing conclusions about why a scene feels different."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Everweave’s dated changes and who should revisit them",
+            "columns": [
+              "Release",
+              "Change",
+              "Which campaign to open"
+            ],
+            "rows": [
+              [
+                "August 6, 2026",
+                "NPC memory consolidation addressed a Dialogue Mode exit problem.",
+                "Return to a long-running conversation if this used to interrupt play."
+              ],
+              [
+                "November 4, 2026",
+                "Combat gained simplified range, explicit resources and manual End Turn.",
+                "An existing hero can test the revised handling of familiar abilities."
+              ],
+              [
+                "November 4, 2026",
+                "Dialogue and narration handoffs and companion behavior received fixes.",
+                "Use a familiar companion and revisit a known arrangement."
+              ],
+              [
+                "November 4, 2026",
+                "The revised AI core applies only to newly created characters.",
+                "Create a second character to try the new core."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "End Turn and range bring old combat decisions back into view",
+          "paragraphs": [
+            "Combat now handles simplified distance, including the reach of weapons and spells. It tracks actions and resources, and your turn ends when you press End Turn. An archer whose options used to read much the same from any distance has a reason to consider moving. Check what remains available before pressing the button. Initiative, surprise and roll details in chat offer more evidence when the shot falls short.",
+            "Enemies can flee or surrender, and companions can act on instructions that fit their goals. That gives the player a reason to plan beyond damage. A surrendered enemy might know a way across the border, for instance. An invented attempt to escort the captive is a better exercise for the updated game than repeatedly demanding a particular number on a die. The optional Karmic Dice setting is off by default and affects qualifying noncombat rolls. Toggling it will not answer a question about a missed arrow in combat."
           ]
         },
         {
-          "heading": "Moving between the conversation and the road",
+          "heading": "Dialogue fixes matter most at the moment you leave a companion",
           "paragraphs": [
-            "One particularly welcome fix concerns the moment you stop talking privately with a companion and return to the narrator. Bugs had been losing context at that handoff. The update also lets a character in dialogue consult the narrator for missing information, and aims to keep companions where you asked them to wait. Previously the person left at the inn could appear in the next scene as if neither of you ever discussed it.",
-            "Creative and Immersive mode handle character memory differently. If you usually play in Immersive, try the update there. A companion remembering a promise in a fresh Creative game tells you little about how a reunion will go in your old campaign."
+            "An earlier August update addressed a bug in which full NPC memory records could interfere with leaving Dialogue Mode. The studio introduced consolidation of older memories. Bugtober tackled a related experience from a different angle. It fixed failures when passing context between dialogue and the narrator and gave characters a way to ask the narrator for missing information during a conversation.",
+            "The everyday test is a companion you ask to wait in one place. Leave them at a recognizable location with one clear responsibility. Walk elsewhere, have a short exchange and come back. Who came along? What does the waiting companion think they agreed to? If a parcel changed hands, inspect who is carrying it as well. A stable handoff gives the next line of dialogue a past both characters can share."
           ]
         },
         {
-          "heading": "A reason to visit the inn again",
+          "heading": "Compare the same mode before crediting the new storyteller",
           "paragraphs": [
-            "For a returning campaign, pick a modest arrangement whose outcome you care about. Ask a companion to keep a parcel at the inn, walk out alone and come back for it after another scene. Where is the companion? Who has the parcel? Does the greeting make sense after the wait? That little errand tells you whether the change has improved the part of Everweave you come back for. Save the fresh character for an evening when a different cast and storytelling voice are part of the attraction."
+            "Creative and Immersive handle memory differently. Immersive maintains separate character memories. If you have been playing a long Immersive campaign, switching to a new Creative character at the same time as the new core gives you several possible explanations for a difference. Use the same mode and a comparable kind of errand if you want to hear what the newer narrator does.",
+            "I’d keep the existing character for the visit that matters emotionally. Reunite with someone, settle an outstanding bit of business or check whether a formerly troublesome ability works. Give a new hero a simpler reason to exist: a fresh starting situation, a different cast and curiosity about the changed core. A newly rolled name on a character sheet is a small price for that experiment. Abandoning the old cast would be a much larger one."
           ]
         }
       ],
@@ -937,30 +1772,69 @@
       "slug": "character-ai-two-witness-lorebook",
       "title": "Give two Character.AI witnesses one Lorebook",
       "category": "Guide",
-      "summary": "Build a shared observatory, give the cleaner and the astronomer different reasons to be there, then interview them separately.",
+      "summary": "Attach one Lorebook to both Character.AI witnesses for shared geography and public facts. Give each witness private knowledge in their own character material and save interview-specific promises in the relevant chat’s Story Memory.",
       "date": "2026-12-01",
       "games": [
         "character-ai"
       ],
       "sections": [
         {
-          "heading": "Give both witnesses the same building",
+          "heading": "Put the shared building in a Lorebook both witnesses can use",
           "paragraphs": [
-            "Suppose a telescope goes missing from Kestrel Observatory. The cleaner locked up at eight. The astronomer came back for a notebook. Before writing either interview, open Create, choose Lorebook and add a location entry for Kestrel Observatory. Set the keyword to the observatory’s name. In the entry, describe the closing time and the service stairs that lead down to the sea.",
-            "Attach that Lorebook to both characters. When someone mentions Kestrel Observatory, each character can draw on the same entry. A specific place name makes a better trigger than “night,” which might turn a harmless conversation about the weather into another tour of the building. Character.AI introduced creation on desktop and mobile web with subscriber beta access. The blue +Lore tag identifies characters with an attached book."
+            "Create a small mystery around a missing telescope at Kestrel Observatory. Imagine two witnesses. A cleaner locked the building that night. An astronomer returned to collect a notebook. Before giving either one an alibi, decide on three plain facts they could both know: when the public doors close, where the service stairs lead and which room usually houses the telescope. Keep those facts short enough to include in a single location entry.",
+            "On Character.AI’s creation interface, select Create and then Lorebook. The launch introduced creation through desktop or mobile web with subscriber beta access, so check the creation controls available to your account. Choose a location entry or start from scratch. Use the full place name as a keyword and include an alias if your characters have a convincing reason to use it. A common word such as night can pull the observatory into quite unrelated conversations."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A public location entry safe to attach to both witnesses",
+            "text": "Entry: Kestrel Observatory\nKeyword: Kestrel Observatory\nPublic information: The front doors close at eight. The service stairs descend to the sea wall. The brass telescope normally stands in the east dome.\nLeave private motives, statements from interviews and the culprit’s identity out of this entry."
+          }
+        },
+        {
+          "heading": "Link the cast and keep each witness’s motive with that character",
+          "paragraphs": [
+            "Attach the Lorebook to both characters. A blue +Lore tag on a profile or discovery listing indicates attached lore. A reader can also open the in-chat Lorebook viewer, and an author can edit their own entries there. Anyone planning a surprise for players should bear that viewer in mind. A shared location description is a dreadful hiding place for the name of the thief.",
+            "Give the cleaner a reason to care about the doors being properly locked. Give the astronomer a reason to avoid explaining what was in the notebook. Those two pieces of character material belong with their respective owners. Both people can know that the service stairs go down to the sea. Only one should be able to describe the little ring of salt left on a notebook cover once the sea air dried. If a reader can infer the truth from the combination, the witnesses have done their jobs."
           ]
         },
         {
-          "heading": "Give each witness a reason to dodge a question",
+          "heading": "Ask the same geographical question in two separate chats",
           "paragraphs": [
-            "Put the cleaner’s worry about losing the job in the cleaner’s character material. Put the astronomer’s private reason for returning in the astronomer’s. Both can know where the service stairs lead. Only one should volunteer that the sea air curls the pages of a notebook hidden under a coat. A shared location entry is an inviting place to put the entire plot, right up to the moment the cleaner starts explaining what was in somebody else’s pocket."
-          ]
+            "Open one conversation per character and use the exact place name in each. Ask a question that admits two different truthful answers. Which exit would this person have taken after closing? The location should stay put while the motives change. Someone worried about losing a job might describe checking every public latch. Someone avoiding a colleague might remember the narrow stairs more readily than the front entrance.",
+            "Record which details stayed consistent and which came from the witness. If both people recite the same speech, inspect the shared entry for testimony that belongs in their individual material. If neither knows the stairs, verify the keyword and the active attachment. Changing the character’s whole personality is an expensive first response to an entry the conversation never triggered."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Diagnose two witnesses who tell the wrong story",
+            "columns": [
+              "What happens in the chats",
+              "Likely place to edit"
+            ],
+            "rows": [
+              [
+                "Both know the layout but use identical testimony",
+                "Remove anyone’s account of the night from the shared location entry."
+              ],
+              [
+                "Neither knows a public feature of the building",
+                "Check the linked book and use its actual keyword in each interview."
+              ],
+              [
+                "The cleaner repeats a secret kept only by the astronomer",
+                "Inspect shared lore, the cleaner’s definition and chat memory for the leaked fact."
+              ],
+              [
+                "One witness forgets a promise made during the interview",
+                "Pin the exact exchange or add it to that chat’s Story Memory."
+              ]
+            ]
+          }
         },
         {
-          "heading": "Compare the two interviews",
+          "heading": "Save a new promise in the chat where it was made",
           "paragraphs": [
-            "In separate conversations, mention Kestrel Observatory by name and ask each witness how they left the building. Listen for a consistent layout and distinct testimony. If both witnesses recite the same speech, remove the testimony from the location entry and let the characters supply it. If neither knows the stairs, check the exact keyword used in the question before adding more worldbuilding.",
-            "A promise made privately to the cleaner during this interview belongs in this chat’s Story Memory. It has no business in the astronomer’s account of the night."
+            "A detective might promise the cleaner that their name will stay out of an official report. That is a new fact about this particular interview. Open Memory from the notebook icon or chat menu, or long-press the relevant message and pin it to Story Memory. Pinning the exact wording can matter when a later scene turns on what the detective actually promised.",
+            "Keep that promise outside the astronomer’s material unless someone passes it on in the fiction. On a subscriber account, examine Facts when a character begins repeating an inference as established truth. Edit or disable an erroneous capture. A useful end result is modest: both witnesses describe the same physical building, each has an independent reason to be evasive, and the player still needs the second interview to see what the first omitted."
           ]
         }
       ],
@@ -983,7 +1857,7 @@
       "slug": "why-character-memory-breaks-mysteries",
       "title": "The clue an AI mystery can remember too well",
       "category": "Feature",
-      "summary": "A stopped clock makes a good test of a mystery narrator. The difficult part is keeping track of who has earned the right to explain it.",
+      "summary": "A fair AI mystery needs a record of who could know each clue. Preserve the observation, the private explanation and the moment of discovery separately, especially when moving between character chats and narration.",
       "date": "2026-12-01",
       "games": [
         "character-ai",
@@ -991,24 +1865,73 @@
       ],
       "sections": [
         {
-          "heading": "Nine o’clock in the kitchen",
+          "heading": "Correct facts can still give a witness impossible knowledge",
           "paragraphs": [
-            "Consider a kitchen clock stopped at nine. Only the cook knows it always ran ten minutes fast. A detective who spots the clock has found something worth asking about at breakfast. A stranger who walks in off the street and announces that it stopped at ten to nine has robbed the cook of a scene and the detective of a deduction. Every fact about the clock can be right, and the mystery can still be worse for it.",
-            "It’s tempting to fix this by writing a longer explanation for the narrator. That can make the problem worse if the same explanation then finds its way into everyone’s mouth. A fair reveal requires the clock’s reading, the real time and the name of the one person who could connect them."
+            "The kitchen clock stopped at nine. Only the cook knows that it always ran ten minutes fast. A detective who notices the hands has something to ask about over breakfast. A stranger who walks in off the street and announces that the clock stopped at ten to nine has taken a scene away from the cook and a deduction away from the detective. Every factual detail can be accurate and the mystery can still be worse for it.",
+            "What went missing there was the route to knowing. A crime took place, one person had the background to interpret part of the evidence, and somebody else had a chance to ask. Putting the whole explanation in a permanent world description makes all that material convenient for a model to find. It can also make a reply sound as though the stranger came to breakfast after reading the last chapter."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "A designer’s clue ledger for the kitchen-clock mystery",
+            "columns": [
+              "Fact or claim",
+              "Who initially knows it",
+              "Fair route to the player"
+            ],
+            "rows": [
+              [
+                "The hands point to nine",
+                "Anyone who can inspect the kitchen clock",
+                "Visit the kitchen or see a reliable photograph."
+              ],
+              [
+                "The clock runs ten minutes fast",
+                "The cook, who sets the ovens by a different clock",
+                "Ask how the cook times breakfast."
+              ],
+              [
+                "A light was visible through the window",
+                "The person who delivered the paper",
+                "Interview the carrier about their route."
+              ],
+              [
+                "The intruder left at 8:50",
+                "Initially an inference, subject to further evidence",
+                "Establish when the clock stopped and whether that coincided with departure."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Save the observation and leave the inference with its owner",
+          "paragraphs": [
+            "In an adult Character.AI roleplay chat, pin the message in which the detective first sees the clock. The exact wording matters. “The hands point to nine” is an observation. “The intruder left at nine” is an inference. If the second sentence slips into Story Memory as settled fact, the narrator may continue to defend an explanation the player was supposed to question.",
+            "A conversation can support several grades of certainty. Someone saw a muddy apron. Someone else says the cook owns one. The detective suspects the two aprons are the same. Keep a little attribution when you compress the exchanges. On accounts with the Facts feature, look for a captured fact that silently dropped the speaker. Fixing “Hale thinks the apron is the cook’s” takes a moment. Correcting four later scenes after everyone has started calling the cook a liar takes much longer."
           ]
         },
         {
-          "heading": "Try asking the least helpful person first",
+          "heading": "Interview an uninformed character before the one who can solve it",
           "paragraphs": [
-            "In a Character.AI chat, pin the moment the detective sees the kitchen clock. Leave the cook’s private knowledge out of a shared premise unless everyone in the scene could reasonably know it. Ask a passer-by what happened. An unhelpful “I couldn’t see the clock from the street” would be a wonderful answer. It sends the player back into the kitchen with a question to ask.",
-            "Everweave’s Immersive mode gives different characters their own memories. That makes the trip from one witness to the next more interesting, though the dialogue and narration still exchange information. When you return to the street, pay attention to whether the narrator presents an inference as established fact before the cook has had a chance to speak."
+            "I’d ask the person delivering the morning paper first. Where were you standing? Could you see into the kitchen? “I saw a light, but the window was steamed up” is a very good answer. It identifies someone else worth talking to and stops the game from handing out the entire breakfast scene to a person with no reason to know it.",
+            "Everweave’s Immersive mode gives individual characters their own memories. Dialogue can still consult the narrator, and the game passes information back into narration when the player leaves a conversation. Check that transition. After meeting the paper carrier, a narrator can quite fairly mention the lighted window. Introducing the clock’s ten-minute error before the detective enters the kitchen skips the interesting step. If a fact leaked, note the first exchange in which it appeared before trying to repair all the ensuing dialogue."
           ]
         },
         {
-          "heading": "How much of the solution should you keep?",
+          "heading": "Keep a private case sheet for mysteries that promise a fair solution",
           "paragraphs": [
-            "For a short improvised mystery, I’d forgive a tidy coincidence in exchange for an eccentric suspect or a good second interview. For a case that people will spend several evenings trying to solve, give the designer a private timeline. Alongside each crucial event, write down who saw it and how the player could learn it. That leaves plenty of room for the game to invent an awkward breakfast. It preserves the player’s chance to work out why nine o’clock was wrong."
-          ]
+            "For a loose improvised mystery, I’d happily accept a lucky guess if it makes an otherwise dull suspect interesting. For a puzzle that friends will spend several evenings solving, give the case designer a private record. Each important fact needs a holder, a way to disclose it and a place where the resulting discovery can be recorded. A player should be able to trace the answer afterward without relying on what the narrator seemed to mean.",
+            "The point is to protect the pleasure of being wrong. A player who trusts the clock may accuse the wrong person and spend the next interview figuring out why the alibi holds. If the cook keeps the explanation until the detective asks the right question, even an ordinary stopped clock can carry a satisfying reveal."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "A reveal the player can reconstruct",
+            "items": [
+              "Write down the earliest scene in which the player could obtain each clue.",
+              "Mark assumptions with the person who made them.",
+              "Interview one witness with no access to the private explanation.",
+              "Read the eventual accusation backward and check that every necessary inference has support."
+            ]
+          }
         }
       ],
       "sources": [
@@ -1034,7 +1957,7 @@
       "slug": "what-makes-an-ai-rpg-item-real",
       "title": "What the tavern bill tells you about an AI RPG’s inventory",
       "category": "Feature",
-      "summary": "Follow one purchase from the counter to the character sheet. The interesting question is what it lets you do tomorrow.",
+      "summary": "An RPG item earns its place when a purchase, transfer or use changes a later choice. Everweave exposes the transaction, AI Realm lets you repair the record, and AI Game Master separates narrative uses from mechanical bonuses.",
       "date": "2026-12-01",
       "games": [
         "ai-game-master",
@@ -1043,23 +1966,62 @@
       ],
       "sections": [
         {
-          "heading": "Can you still afford the ferry?",
+          "heading": "Test a purchase against the next thing you can afford",
           "paragraphs": [
-            "Give a character just enough money for the ferry and let them smell supper through the tavern door. Buying dinner ought to mean walking home. Everweave gives you two places to follow the purchase, the conversation and the balance on the equipment screen. If they disagree, the interesting moment comes later, when the ferryman holds out his hand. I want to know which balance he’ll honor before I spend my last coin.",
-            "That is why I care more about an ordinary thing I can lose than an heirloom with three glowing adjectives. A description can establish that a hero lifted an object. The next scene tells you whether the game has allowed the hero to keep it."
+            "A character with just enough silver for a coach ride can either ride home or buy a hot supper. A good shop makes that mundane decision matter. When the character leaves the counter, three things should agree: the price the merchant named, the amount actually deducted and the object or service received. You only discover whether the exchange counts when the coachman holds out his hand.",
+            "Everweave gives purchases a trade interface. Add an item to the trade, review the price and make the deal. Check the balance and equipment afterward. The game uses silver coins, so the unit on the transaction matters if a narrator starts talking grandly about a purse of gold. A flourish in conversation adds color. The balance that governs the next purchase is the one a player needs to know."
           ]
         },
         {
-          "heading": "The telescope at the market stall",
+          "heading": "An object has weight when giving it away closes an option",
           "paragraphs": [
-            "Consider a brass telescope. Buy it, check what the merchant charged and leave town. From the hill you might use it to identify a distant flag before choosing which road to follow. Later you lend the telescope to your guide. Back on the hill, you have to wait for the guide, approach the camp blind or take the long road round. A perfectly ordinary object has earned its inventory slot twice.",
-            "Everweave gives purchases a trade interface and lets companions exchange equipment. AI Realm lets you inspect and repair an inventory entry, which makes the handoff easier to rescue if a description puts the telescope back in your hands. The pleasure differs. One game asks you to live with the transaction, while the other lets you help the GM keep the books."
+            "Consider a brass telescope bought on the road. From a ridge, its owner might distinguish a friendly flag from a rival’s before choosing which path to take. Now lend the telescope to a guide who takes the other road. On the next ridge, the player should have to approach the camp, find another vantage point or catch up with the guide. The item has done something interesting twice, first by being available and then by being absent.",
+            "A companion exchange in Everweave gives the player a place to check who is carrying what. AI Realm gives a campaign author an editable inventory and character data, with updates that can occur as the narrative progresses. If the prose puts the telescope back in the former owner’s hands, inspect the record before the player makes their decision. An omitted handoff calls for an inventory correction. An inventory that correctly shows the guide as holder calls for a correction to the scene."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Run a five-minute inventory check with one ordinary object",
+            "columns": [
+              "Moment",
+              "Evidence to inspect",
+              "Meaningful next choice"
+            ],
+            "rows": [
+              [
+                "Buy the telescope",
+                "Item appears and the agreed amount leaves the purse.",
+                "A previously affordable second purchase may now be out of reach."
+              ],
+              [
+                "Use it on the ridge",
+                "The owner can try a plausible observation.",
+                "Choose the road with the information gained."
+              ],
+              [
+                "Lend it to the guide",
+                "Its holder or relevant inventory record changes.",
+                "The original owner has to improvise without it."
+              ],
+              [
+                "Recover or replace it",
+                "Return, repair or purchase appears once in the record.",
+                "Decide whether the benefit justified the cost and detour."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Read the item field before promising it a bonus",
+          "paragraphs": [
+            "AI Game Master distinguishes an Attack bonus, an AC bonus and equipment with no combat bonus. An Attack item should be equipped and used in the described action for its bonus to matter. A defensive item with an AC bonus affects the wearer while equipped. You can inspect the Endurance explanation on the character sheet when the numerical defense seems surprising.",
+            "The telescope can have no listed combat bonus whatsoever and still answer the question about the flag. I would give a narrator considerable freedom there. A cracked lens might reveal the colors without revealing the crest, which leaves the party a useful decision. I would be less forgiving if a telescope just handed to the guide added to the former owner’s attack or silently reappeared at the next shop."
           ]
         },
         {
-          "heading": "What if it has no bonus?",
+          "heading": "Resolve disagreements in the record that controls the next action",
           "paragraphs": [
-            "AI Game Master explicitly allows equipment with no combat bonus. A telescope can still be useful in the story even if it contributes nothing to an attack. For gear that does list an Attack bonus, equip it, describe using it and look for that contribution in the result. For the telescope, I’d settle happily for a glimpse of a friendly flag. Once the guide is carrying it, I’d like the game to make me ask for it back."
+            "For an expensive purchase, write down the balance before and after the transaction. For a unique item, record its present holder. For combat gear, check which character actually equipped it. Those details establish which choices should be available. There is usually no need to catalogue every breakfast or count every loose button. Spend that attention on the things the players have already shown they value.",
+            "The test I like most is borrowing. Give an object away, do something else and ask for it back. A good result might be an uncomplicated return, a request to pay for a repair, or a guide who has a perfectly reasonable reason to keep it a little longer. Any of those recognizes the transfer and turns it into play. A grand description of the telescope has a hard time competing with the moment you realize you must go and ask for it."
           ]
         }
       ],

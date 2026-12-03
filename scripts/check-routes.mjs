@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { buildSite } from "./build.mjs";
 import { openLocalDatabase } from "./local-d1.mjs";
 import { games, seedArticles } from "../lib/catalog.js";
-import { origin } from "../lib/view.js";
+import { criteria, overallRating, ratingGroups } from "../lib/rubric.js";
+import { articleUrl, esc, gameUrl, origin } from "../lib/view.js";
 
 await buildSite();
 const { default: worker } = await import("../dist/server/index.js");
@@ -16,6 +17,16 @@ const paths = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
 assert.equal(paths.length, 8 + games.length + seedArticles().length);
 assert.equal(new Set(paths).size, paths.length);
 
+const articlesByPath = new Map(
+  seedArticles().map((article) => [articleUrl(article), article]),
+);
+const gamesByPath = new Map(games.map((game) => [gameUrl(game), game]));
+const gameReviews = new Map(
+  seedArticles()
+    .filter((article) => article.category === "Review")
+    .map((article) => [article.games[0], article]),
+);
+const internalAnchors = new Map();
 const targets = new Set();
 for (const path of paths) {
   const response = await get(path);
@@ -34,6 +45,107 @@ for (const path of paths) {
     html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1],
   );
   assert.ok(json["@graph"].length, path + " structured data");
+  const game = gamesByPath.get(path);
+  if (game) {
+    const review = gameReviews.get(game.slug);
+    const total = overallRating(review.ratings);
+    const entity = json["@graph"].find(
+      (node) => node["@id"] === origin + path + "#game",
+    );
+    assert.equal(
+      entity.review.reviewRating.ratingValue,
+      total,
+      path + " profile and review share a score",
+    );
+    assert.ok(
+      html.includes('class="profile-overall"') &&
+        html.includes("<strong>" + total.toFixed(1) + " / 5</strong>"),
+      path,
+    );
+    for (const field of [game.playMode, game.platform, game.accessSummary])
+      assert.ok(html.includes(esc(field)), path + " game facts");
+    for (const { key, label } of criteria)
+      assert.ok(
+        html.includes(
+          'href="' + articleUrl(review) + "#rating-" + key + '">' + esc(label),
+        ),
+        path + " link to analysis",
+      );
+  }
+  if (path === "/methodology/") {
+    for (const { label } of [...ratingGroups, ...criteria])
+      assert.ok(html.includes(esc(label)), "rubric definition " + label);
+    assert.ok(
+      html.includes("12.5%") && html.includes("3.8 out of 5"),
+      "rubric weights and example",
+    );
+  }
+  const story = articlesByPath.get(path);
+  if (story) {
+    const contentsPosition = html.indexOf('class="contents-panel"');
+    const bodyPosition = html.indexOf('<article class="prose">');
+    assert.ok(
+      contentsPosition >= 0 && contentsPosition < bodyPosition,
+      path + " navigable outline before story",
+    );
+    const reviewSchema = json["@graph"].find((node) =>
+      [node["@type"]].flat().includes("Review"),
+    );
+    if (story.category === "Review") {
+      const score = overallRating(story.ratings);
+      assert.equal(
+        reviewSchema.itemReviewed["@id"],
+        origin +
+          gameUrl(games.find((g) => g.slug === story.games[0])) +
+          "#game",
+      );
+      assert.equal(
+        reviewSchema.reviewRating.ratingValue,
+        score,
+        path + " structured rating",
+      );
+      assert.ok(
+        html.indexOf('class="scorecard"') < contentsPosition &&
+          html.includes('id="score-heading"'),
+        path + " rating first",
+      );
+      assert.ok(
+        html.includes('class="score-number">' + score.toFixed(1)),
+        path + " overall stars",
+      );
+      for (const { key, label } of criteria) {
+        assert.ok(
+          html.includes(esc(label)) &&
+            html.includes(esc(story.ratings[key].reason)),
+          path + " rating rationale",
+        );
+      }
+    } else {
+      assert.equal(reviewSchema, undefined, path + " editorial category");
+      assert.ok(!html.includes('class="scorecard"'), path);
+    }
+    for (const [i, section] of story.sections.entries()) {
+      assert.ok(
+        html.includes('href="#section-' + (i + 1) + '"'),
+        path + " outline link",
+      );
+      assert.ok(
+        html.includes("<h2>" + esc(section.heading) + "</h2>"),
+        path + " section heading",
+      );
+      if (!section.artifact) continue;
+      assert.ok(
+        html.includes(esc(section.artifact.caption)),
+        path + " artifact caption",
+      );
+      if (section.artifact.type === "table") {
+        assert.ok(
+          html.includes('scope="row">' + esc(section.artifact.rows[0][0])),
+          path + " row labels",
+        );
+      }
+    }
+  }
   for (const [, raw] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const target = new URL(raw.replaceAll("&amp;", "&"), origin + path);
     if (target.origin !== origin) continue;
@@ -42,6 +154,11 @@ for (const path of paths) {
         html.includes('id="' + target.hash.slice(1) + '"'),
         path + " broken anchor " + target.hash,
       );
+    }
+    if (target.hash && target.pathname !== path) {
+      if (!internalAnchors.has(target.pathname))
+        internalAnchors.set(target.pathname, new Set());
+      internalAnchors.get(target.pathname).add(target.hash.slice(1));
     }
     targets.add(target.pathname + target.search);
   }
@@ -65,6 +182,14 @@ for (const target of targets) {
     target === "/admin/" ? 401 : 200,
     "linked " + target,
   );
+}
+for (const [path, ids] of internalAnchors) {
+  const html = await (await get(path)).text();
+  for (const id of ids)
+    assert.ok(
+      html.includes('id="' + id + '"'),
+      path + " missing linked anchor #" + id,
+    );
 }
 for (const path of [
   "/games/missing-scout-title/",
