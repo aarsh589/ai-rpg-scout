@@ -9,7 +9,7 @@ On the public Play page, the Starter world opened in first person. Someone knock
 1. We entered “I keep the curtains closed and ask the visitor to describe what they saw.” The generated passage left the curtains shut. The visitor described floating islands and streets filled with light. The narrator also decided that the protagonist felt curious and moved closer to the door.
 2. We entered “I stay inside and ask which floating island is nearest to our street.” The story kept the protagonist indoors. The visitor named Veridia, an island with glowing moss and waterfalls. The reply used the detail introduced a turn earlier and supplied more gestures and emotions for the protagonist.
 
-Two consecutive turns establish short-range continuity in this particular scene. They provide no measurement of recall across sessions or after a long campaign. The public editor also showed an Author's Note field, a Memory Section field, text size set to 18px, and reading styles named Default, Compact, Book, and Relaxed. We did not test a different model, a paid plan, or persistence after closing the browser. [Public play page](https://www.deeprealms.io/play)
+The replies stayed consistent across these two turns. Our second prompt explicitly mentioned the islands again, so this exchange does not establish unaided recall, including across sessions. The public editor also showed an Author's Note field, a Memory Section field, text size set to 18px, and reading styles named Default, Compact, Book, and Relaxed. We did not test a different model, a paid plan, or persistence after closing the browser. [Public play page](https://www.deeprealms.io/play)
 
 ## Hidden Door
 
