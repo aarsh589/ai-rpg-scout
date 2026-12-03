@@ -8,7 +8,7 @@ Use Node.js 22.13 or newer. Run `npm ci`, then `npm run dev` and open the URL on
 
 ## Edit the publication
 
-Open `/admin/` on the hosted site and sign in with the editor’s ChatGPT account. Create an article, enter a headline and summary, select its category and related games, and add sections and source links. Save a draft to keep a revision private or publish to update the public article, archive, search, and feed. Withdrawing an article takes it out of the public directory and sitemap. The desk also exports newsletter subscribers with their personal unsubscribe links. This release collects subscriptions; sending issues requires a mailing service.
+Open `/admin/` on the hosted site and sign in with the editor’s ChatGPT account. Create an article, enter a headline and summary, select its category and related games, and add sections and source links. Save a draft to keep a revision private or publish to update the public article, archive, search, and feed. Withdrawing an article takes it out of the public directory and sitemap. The desk also exports newsletter subscribers with their personal unsubscribe links. At `/admin/newsletter/` the editor can see signup dates and permissions, prepare an issue and review its audience. To enable delivery, configure server-only variables `SCOUT_RESEND_API_KEY` and `SCOUT_NEWSLETTER_FROM` with a Resend sending key and an address on a verified domain. Send the reviewed issue in batches of up to five. An uncertain delivery stays held for comparison with the provider logs.
 
 The [editorial guide and six worked examples](research/editorial-style.md) cover game profiles, reviews, comparisons, guides, news and features.
 
@@ -23,7 +23,7 @@ Returning to camp | Inventory still reflects the handoff
 :::
 ```
 
-For a review, select the game and score World memory, NPC motives and reactions, Player control, Playable systems, Fair rulings, Visual design, Access and cost, and Distinctive play. Use half-star steps from one to five. Give one specific reason for each score. The public review takes the arithmetic mean of the rubric scores and rounds it to one decimal place. The editor displays earlier four-axis assessments as a reference while you rescore the game. A saved reassessment draft keeps those earlier notes until publication. A draft can hold incomplete scores or a table still awaiting rows. Changing the category to a guide, feature, comparison, or news removes the scorecard from that revision.
+For a review, select the game and score World memory (20%), Character fidelity (15%), Agency (20%), Game mechanics (15%), Coherence (15%), Visual quality (5%), Cost (5%), and X factor (5%). Use half-star steps from one to five. Give one specific reason for each score. The public review takes the weighted mean of the rubric scores and rounds it to one decimal place. The editor displays earlier four-axis assessments as a reference while you rescore the game. A saved reassessment draft keeps those earlier notes until publication. A draft can hold incomplete scores or a table still awaiting rows. Changing the category to a guide, feature, comparison, or news removes the scorecard from that revision.
 
 Seed game profiles and articles are stored in `content/`. The CMS stores revisions separately in D1. Editorial source mapping and public-demo field notes live in `research/`. Illustrations represent editorial themes and do not depict game interfaces.
 

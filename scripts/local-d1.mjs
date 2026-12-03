@@ -4,7 +4,9 @@ import { readFileSync } from "node:fs";
 // Standalone development adapter. Production supplies a Cloudflare D1 binding.
 export function openLocalDatabase(filename) {
   const sqlite = new DatabaseSync(filename);
-  sqlite.exec("PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000;");
+  sqlite.exec(
+    "PRAGMA foreign_keys = ON; PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000;",
+  );
   // Serialize initialization across local preview processes and apply each authored
   // migration once. Production migration ownership stays with the hosting platform.
   const migrations = new URL("../drizzle/", import.meta.url);
@@ -44,5 +46,17 @@ export function openLocalDatabase(filename) {
       meta: { changes: Number(sqlite.prepare(sql).run(...args).changes) },
     }),
   });
-  return { prepare: statement, close: () => sqlite.close() };
+  async function batch(statements) {
+    sqlite.exec("BEGIN IMMEDIATE");
+    try {
+      const results = [];
+      for (const statement of statements) results.push(await statement.run());
+      sqlite.exec("COMMIT");
+      return results;
+    } catch (error) {
+      sqlite.exec("ROLLBACK");
+      throw error;
+    }
+  }
+  return { prepare: statement, batch, close: () => sqlite.close() };
 }

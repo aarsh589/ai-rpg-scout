@@ -281,7 +281,12 @@ assert.equal(
   ).status,
   422,
 );
-const missingAccess = { ...review, ...rubric, revision: "1", action: "publish" };
+const missingAccess = {
+  ...review,
+  ...rubric,
+  revision: "1",
+  action: "publish",
+};
 delete missingAccess["score-access"];
 delete missingAccess["reason-access"];
 assert.equal((await post(richPath, missingAccess)).status, 422);
@@ -451,18 +456,28 @@ assert.equal(
 );
 assert.equal(await discordInvite(env.DB), "https://discord.gg/test-code");
 assert.equal(
-  (await post("/api/newsletter", { email: "  reader@Example.com " })).status,
+  (
+    await post("/api/newsletter", {
+      email: "  reader@Example.com ",
+      consent: "yes",
+    })
+  ).status,
   200,
 );
 assert.equal(
-  (await post("/api/newsletter", { email: "reader@example.com" })).status,
+  (
+    await post("/api/newsletter", {
+      email: "reader@example.com",
+      consent: "yes",
+    })
+  ).status,
   200,
 );
 const jsonSignup = (email) =>
   makeRequest("/api/newsletter", {
     method: "POST",
     headers: { origin, "Content-Type": "application/json" },
-    body: JSON.stringify({ email }),
+    body: JSON.stringify({ email, consent: true }),
   });
 assert.equal((await jsonSignup("bad address")).status, 422);
 assert.equal(
@@ -479,6 +494,50 @@ assert.equal(
   ).status,
   403,
 );
+assert.equal(
+  (await post("/api/newsletter", { email: "no-consent@example.test" })).status,
+  422,
+);
+const crm = "/admin/newsletter/";
+assert.equal((await get(crm, {})).status, 401);
+const view = await (await get(crm)).text();
+assert.ok(
+  view.includes("reader@example.com") &&
+    view.includes("Newsletter permission checkbox"),
+);
+const issueDraft = {
+  draft: crypto.randomUUID(),
+  subject: "A test issue",
+  body: "Local delivery test.",
+};
+const createdIssue = await post(crm, issueDraft);
+assert.equal(createdIssue.status, 303);
+const issue = createdIssue.headers.get("location");
+assert.ok((await (await get(issue)).text()).includes("1 queued"));
+assert.equal((await post(issue, { action: "send" })).status, 503);
+assert.equal((await post(crm, issueDraft)).headers.get("location"), issue);
+const second = { ...issueDraft, draft: crypto.randomUUID() };
+const held = (await post(crm, second)).headers.get("location");
+const captured = [];
+const savedFetch = globalThis.fetch;
+globalThis.fetch = async (target, options) => {
+  assert.equal(target, "https://api.resend.com/emails");
+  captured.push(JSON.parse(options.body));
+  return Response.json({ id: "simulated-provider-receipt" });
+};
+try {
+  env.SCOUT_NEWSLETTER_FROM = "test@example.test";
+  env.SCOUT_RESEND_API_KEY = "test";
+  assert.equal((await post(issue, { action: "send" }, {})).status, 403);
+  assert.equal((await post(issue, { action: "send" })).status, 303);
+  assert.equal((await post(issue, { action: "send" })).status, 303);
+  assert.equal(captured.length, 1);
+  assert.deepEqual(captured[0].to, ["reader@example.com"]);
+  assert.match(captured[0].text, /unsubscribe\/\?token=[0-9a-f]{64}/);
+  assert.ok((await (await get(issue)).text()).includes("1 accepted"));
+} finally {
+  globalThis.fetch = savedFetch;
+}
 const csv = await (await get("/admin/newsletter.csv")).text();
 assert.equal(csv.trim().split("\r\n").length, 2);
 assert.equal((await get("/admin/newsletter.csv", {})).status, 401);
@@ -495,6 +554,37 @@ assert.equal((await post(unsub, { token }, {})).status, 200);
 assert.equal(
   await env.DB.prepare("SELECT count(*) AS total FROM newsletter_member").first(
     "total",
+  ),
+  0,
+);
+assert.ok((await (await get(held)).text()).includes("0 queued"));
+assert.equal(
+  (
+    await post("/api/newsletter", {
+      email: "mail-client@example.test",
+      consent: "yes",
+    })
+  ).status,
+  200,
+);
+const clientToken = await env.DB.prepare(
+  "SELECT token FROM newsletter_member WHERE email=?",
+)
+  .bind("mail-client@example.test")
+  .first("token");
+const clientUnsub = "/unsubscribe/?token=" + clientToken;
+assert.equal(
+  (
+    await makeRequest(clientUnsub, {
+      method: "POST",
+      body: new URLSearchParams({ "List-Unsubscribe": "One-Click" }),
+    })
+  ).status,
+  200,
+);
+assert.equal(
+  await env.DB.prepare("SELECT COUNT(*) AS n FROM newsletter_member").first(
+    "n",
   ),
   0,
 );

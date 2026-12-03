@@ -76,7 +76,7 @@ for (const path of paths) {
     for (const { label } of [...ratingGroups, ...criteria])
       assert.ok(html.includes(esc(label)), "rubric definition " + label);
     assert.ok(
-      html.includes("12.5%") && html.includes("3.8 out of 5"),
+      html.includes("20%") && html.includes("3.2 out of 5"),
       "rubric weights and example",
     );
   }
@@ -212,12 +212,29 @@ assert.ok(
   sideBySide.includes("Compare NovelAI and Deep Realms"),
   "comparison selection",
 );
+const five = await (
+  await get(
+    "/comparisons/?left=novelai&right=deep-realms&third=ai-dungeon&fourth=hidden-door&fifth=voyage",
+  )
+).text();
+assert.equal((five.match(/data-scores=/g) || []).length, 5);
+assert.ok(five.includes('name="fifth"') && five.includes("noindex,follow"));
+assert.equal(
+  criteria.reduce((sum, c) => sum + c.weight, 0),
+  100,
+);
+const weighted = Object.fromEntries(
+  criteria.map((c) => [
+    c.key,
+    { score: c.key === "agency" ? 4 : 3, reason: "Test" },
+  ]),
+);
+assert.equal(overallRating(weighted), 3.2);
 const duplicate = await (
   await get("/comparisons/?left=novelai&right=novelai")
 ).text();
 assert.ok(
-  duplicate.includes("Both selections are NovelAI") &&
-    !duplicate.includes("<table>"),
+  duplicate.includes("NovelAI appears twice") && !duplicate.includes("<table>"),
   "duplicate comparison feedback",
 );
 assert.ok(

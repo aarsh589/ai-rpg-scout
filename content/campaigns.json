@@ -294,7 +294,7 @@
           "reason": "Visual Novel Mode places speakers against location art and attaches damage and health changes to the combatants. It makes a crowded turn easier to read, although the scene is a less precise aid to positioning than a battle grid."
         },
         "access": {
-          "score": 3.5,
+          "score": 5,
           "reason": "Public servers and Scenarios offer free entry. Solo Worlds draw on starter Usage, and a private host covers any premium usage for the group."
         },
         "xFactor": {
@@ -446,8 +446,8 @@
           "reason": "Optional scene illustrations and a visual-consistency mod can keep a recurring place recognisable. Images add generation time and cost, and the ordinary reading view gives little help judging tactical distance."
         },
         "access": {
-          "score": 3,
-          "reason": "The Starter world opens without a login and signup comes with trial credits. A writer still has to budget for the model, repeat generations and optional refinements."
+          "score": 3.5,
+          "reason": "Registration includes trial credits. The entry plan costs US$8 per month in the reviewed listing. The amount of play those credits buy depends on the chosen model."
         },
         "xFactor": {
           "score": 4,
@@ -606,7 +606,7 @@
           "reason": "Light-novel illustrations punctuate the prose, while Visual Novel Mode can stage recurring speakers against caption-matched backgrounds. Recognisable expressions depend on the supplied or generated art, and a wrong caption can call up the wrong image."
         },
         "access": {
-          "score": 3.5,
+          "score": 5,
           "reason": "A free model or earned Mana can get a storyline started, and each message has a cost breakdown. A long history, premium model or generated image can change the bill."
         },
         "xFactor": {
@@ -775,7 +775,7 @@
           "reason": "Turn illustrations can carry a character’s look forward and let the author direct the subject. A changed name, an old outfit or two similar figures in one scene can break visual continuity."
         },
         "access": {
-          "score": 3,
+          "score": 4,
           "reason": "Registered players get a small daily supply of free turns. Once those run out, the credit cost depends on the model and the size of the world’s instructions, so an elaborate run is difficult to price in advance."
         },
         "xFactor": {

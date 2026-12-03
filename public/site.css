@@ -2204,3 +2204,116 @@ button:disabled {
     max-width: none;
   }
 }
+
+.weight-editor {
+  margin: 1rem 0;
+  padding: 0.8rem 1rem;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--round);
+  font: 1rem/1.5 var(--sans);
+}
+.weight-editor summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.weight-editor p {
+  font: inherit;
+  margin: 0.8rem 0;
+}
+.weight-editor [role="status"]:empty {
+  margin: 0;
+}
+.weight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.45rem 1.3rem;
+}
+.weight-grid label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+.weight-grid input {
+  width: 4.1rem;
+  padding: 0.45rem;
+  border: 1px solid var(--line-dark);
+  color: var(--ink);
+  background: white;
+  font: inherit;
+}
+.weight-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+.weight-actions [data-restore] {
+  background: transparent;
+  color: var(--ink);
+  text-decoration: underline;
+  border: 0;
+  padding: 0.6rem;
+}
+.compare-box > .weight-editor {
+  margin: 1rem;
+}
+.personal-score:not([hidden]) {
+  display: inline-block;
+  font: 600 1rem var(--sans);
+  color: var(--ink);
+  margin-block: 0.7rem;
+}
+.criterion-label small {
+  color: var(--muted);
+  font-weight: 450;
+}
+.newsletter-form > .signup-consent {
+  display: flex;
+  gap: 0.55rem;
+  margin: 0.75rem 0 0;
+  align-items: baseline;
+  font-weight: 450;
+}
+.signup-consent input {
+  accent-color: var(--highlight);
+}
+@media (min-width: 800px) {
+  .compare-controls {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.compare-controls label[hidden],
+.compare-add[hidden] {
+  display: none;
+}
+.compare-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+.compare-add {
+  color: var(--ink);
+  background: transparent;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--ink);
+  border-radius: var(--round);
+}
+.compare-scroll th:first-child {
+  width: 9rem;
+  position: sticky;
+  left: 0;
+  background-color: var(--surface);
+}
+.compare-hint {
+  margin-inline: 1rem;
+}
+.profile-score-group dt small {
+  color: var(--muted);
+  font-weight: 400;
+}

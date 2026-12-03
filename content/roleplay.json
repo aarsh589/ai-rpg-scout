@@ -41,7 +41,7 @@
         }
       ],
       "playMode": "Solo or online multiplayer",
-      "accessSummary": "Free solo allowance. Paid plans expand message allowances and can include multiplayer hosting. Premium models can spend multiple credits per reply."
+      "accessSummary": "Free solo message allowance. Bronze is listed at US$7.99 per month. Hosting and premium-model use depend on the plan."
     },
     {
       "slug": "ai-game-master",
@@ -282,6 +282,10 @@
         {
           "label": "AI Realm | System Instructions and linked dice release notes",
           "url": "https://airealm.com/patch-notes/view/10"
+        },
+        {
+          "label": "Dungeons Deep | AI Realm’s free allowance and monthly plan prices",
+          "url": "https://dungeonsdeep.ai/blog/ai-realm-review-2026"
         }
       ],
       "ratings": {
@@ -310,8 +314,8 @@
           "reason": "Portrait Mode ties expressions to speakers, and Visual Novel Mode stages their dialogue against a scene background. Missing expressions fall back to a single portrait."
         },
         "access": {
-          "score": 3.5,
-          "reason": "A browser account and the free solo allowance are enough to try a short campaign. Hosting a party and using more premium messages or generated portraits bring separate plan limits into play."
+          "score": 4,
+          "reason": "Solo play includes a limited free message allowance. Bronze is listed at US$7.99 a month. The number of free messages and the cost of premium-model replies can vary."
         },
         "xFactor": {
           "score": 3.5,
@@ -462,7 +466,7 @@
           "reason": "Illustrated enemy cards put the portrait, health, defenses and conditions in one glanceable place. Scene pictures and clips offer extra atmosphere through the separate Wonders currency."
         },
         "access": {
-          "score": 3,
+          "score": 4,
           "reason": "Free tokens require a manual claim, and online guests spend their own turns even when the host subscribes. Local group play needs just one device."
         },
         "xFactor": {
@@ -615,7 +619,7 @@
           "reason": "Painted scenery surrounds compact roll cards, and the initiative panel keeps health visible during a fight. NPC portraits occasionally clash with the person described in the text."
         },
         "access": {
-          "score": 3,
+          "score": 4,
           "reason": "Browser and mobile versions make it easy to start, but the message balance and reset window can interrupt an expedition even when the next turn is just a correction."
         },
         "xFactor": {
@@ -776,7 +780,7 @@
           "reason": "Speech bubbles and small avatars keep the exchange easy to read. On mobile, Imagine can illustrate a selected message and save the image to a gallery, while most of the scene still unfolds in text."
         },
         "access": {
-          "score": 4,
+          "score": 5,
           "reason": "Adults can try characters, send messages and pin key exchanges for free. Automatic Facts and the more detailed memory controls require c.ai+."
         },
         "xFactor": {
