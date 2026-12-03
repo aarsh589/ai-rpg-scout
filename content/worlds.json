@@ -84,10 +84,10 @@
       "genre": "Interactive fiction",
       "platform": "Web",
       "official": "https://novelai.net/",
-      "summary": "A writing studio with a Text Adventure mode, editable prose and a Lorebook for recurring people and places.",
-      "description": "NovelAI puts the manuscript in front of you. Take actions in a character’s voice, revise what happens, or inspect the context sent to the model. The same setting can travel into other stories through a shared Lorebook or an exported scenario.",
-      "bestFor": "Solo writers who enjoy shaping scenes and carrying a setting across multiple stories.",
-      "tradeoff": "Keeping your world tidy takes some work. Tactical rules and a shared party sheet are outside the writing workflow.",
+      "summary": "NovelAI is a browser-based fiction editor for solo writing and text adventures. You can write alongside the AI, revise a reply or keep several versions of a passage.",
+      "description": "Text Adventure gives you separate controls for actions and dialogue. The Lorebook stores background for recurring people and places, and the context viewer shows which notes reached the model. End a session by exporting the visible prose for a reader, the working file for further edits or a scenario for another player. Combat and inventory depend on what the writer and narrator keep consistent.",
+      "bestFor": "Solo roleplayers who want editorial control and a manuscript they can keep.",
+      "tradeoff": "The player handles disputed outcomes. The core editor supplies few independent rules for resources or combat.",
       "sources": [
         {
           "label": "NovelAI | Text Adventure documentation",
@@ -112,10 +112,18 @@
         {
           "label": "Arcanum RPGs | NovelAI review",
           "url": "https://arcanumrpgs.com/blog/novelai-review/"
+        },
+        {
+          "label": "NovelAI | Subscription tiers",
+          "url": "https://docs.novelai.net/en/subscription/"
+        },
+        {
+          "label": "NovelAI | Free trial and billing FAQ",
+          "url": "https://docs.novelai.net/en/faq/"
         }
       ],
-      "playMode": "Solo text adventure and collaborative writing with AI",
-      "accessSummary": "Limited free trial. Paid text generation starts at US$10 per month."
+      "playMode": "Solo writing or Text Adventure",
+      "accessSummary": "50 trial text actions after registration. Paid text generation starts at US$10 per month."
     },
     {
       "slug": "hidden-door",
@@ -459,80 +467,92 @@
     },
     {
       "slug": "novelai-review",
-      "title": "NovelAI review: strong editing tools for solo roleplay",
+      "title": "NovelAI review: excellent tools for revising a story, few rules for playing one",
       "category": "Review",
-      "summary": "Use NovelAI for solo roleplay when revising a sentence is part of the pleasure. It offers strong editorial control, unusually inspectable memory and little independent enforcement of a risky move.",
+      "summary": "NovelAI is a strong choice for solo roleplayers who also want to edit the finished story. You can revise any passage, recover alternate versions and inspect the notes behind a reply. If you want an independent referee to settle combat or keep characters accountable, its writing tools leave that job to you.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "The editor makes changing your mind part of play",
+          "heading": "Editing and branching make NovelAI a strong solo writing partner",
           "paragraphs": [
-            "NovelAI invites an unusually personal question after a character says something foolish. Do you want to live with the consequences, or reach into the sentence and improve the dialogue? I’d recommend it to the player who finds the second option irresistible. Text Adventure accepts actions and speech. At any point you can return to the manuscript, revise a passage and let the next response continue from the revision.",
-            "Suppose two sisters meet at a will reading after years apart. A novelist might want to keep four versions of the moment they recognize each other. A solo player may want to discover what one of them does and commit to the result. NovelAI gives the first writer an excellent desk. For the second, the ever-present possibility of retrying can drain some of the tension. Agree with yourself before you open the scene whether the first bad decision stands. The interface is happy either way."
+            "In NovelAI you can type the next sentence yourself or leave it to the model. The useful part comes after the reply. You can keep a good opening line, change an awkward exchange and generate from the passage you actually want to continue. You needn't discard a whole turn because the last sentence went wrong. Over the course of a draft, that freedom matters more than whether the first suggestion was perfect.",
+            "Retries and branches also make it practical to change your mind later. A native story file preserves those alternatives. For a player who likes turning a session into readable fiction, that means a reader can get the edited chapter while the author keeps the original session. A group looking for a shared table gets much less out of that feature."
           ]
         },
         {
-          "heading": "A Lorebook pays off when the same place matters twice",
+          "heading": "NovelAI handles narrative voice better than plot logic",
           "paragraphs": [
-            "A Lorebook entry has text and activation keys. Write something the model can use when a name recurs, such as the solicitor’s relationship to the family, and give it the names by which the characters actually address her. Memory can hold a premise needed throughout the story. Author’s Note is a shorter, influential place for a current emphasis or stylistic preference. A long description of everybody present at the reading will eventually compete with the material in the scene itself.",
-            "The Context Viewer is the real selling point here. Open Last Context to inspect the material used for a particular response. You can see whether the solicitor’s entry was included, whether it fit and which key called it up. A note that reached the model and was contradicted needs a different remedy from one the model never received. Many writers discover this distinction only after adding another thousand words to an already unwieldy family history.",
-            "The tools also create responsibilities. If the solicitor resigns, her old job should cease to be an unqualified fact in the Lorebook. If only one sister knows that she resigned, merely putting the fact in the context does not guarantee everyone in the room will respect the secret. You may want to hold that detail back until a character has cause to learn it."
+            "NovelAI’s fiction models take their cue from the passage already on the page. A writer can establish the viewpoint, rhythm and level of detail in a few paragraphs, then ask for a continuation in the same voice. A retry offers another possible continuation from the same material. For dialogue in particular, that is a useful editorial choice. One version can be a better fit for the speaker even when both advance the plot.",
+            "Fluency makes errors harder to catch. A reply can sound perfectly at home in a chapter while giving a character knowledge they never acquired. Longer context and carefully chosen background can supply the missing information. They do not guarantee that the model draws the right conclusion. I would judge NovelAI’s prose by whether a passage is worth keeping and judge its reasoning by whether that passage still makes sense alongside the preceding chapter."
+          ]
+        },
+        {
+          "heading": "The Lorebook makes memory unusually easy to inspect and repair",
+          "paragraphs": [
+            "Recurring characters and places can have entries in a Lorebook. A name or another activation key brings an entry into consideration when it appears in the recent story. Memory is the better place for a short fact that matters throughout the current chapter. An Author’s Note gives you somewhere to steer the writing itself. Keeping these jobs separate reduces the amount of background competing with the passage on screen.",
+            "The feature that earns NovelAI its 4 out of 5 for world memory is Last Context. It shows what the model received for the preceding generation. If a character’s former occupation keeps reappearing, you can check whether an old description was included, a corrected entry was left out or the model ignored a correct note. Those are three different problems with three different fixes. The cost is upkeep. Someone has to retire old information, and a long list of active notes still has to fit in the available context."
           ],
           "artifact": {
             "type": "table",
-            "caption": "Decide where one detail belongs in a NovelAI mystery",
+            "caption": "Where NovelAI keeps different kinds of information",
             "columns": [
-              "Detail",
-              "Put it here",
-              "Editorial reason"
+              "Tool",
+              "What it contributes",
+              "Where its help ends"
             ],
             "rows": [
               [
-                "The heirs must leave by noon",
                 "Memory",
-                "The deadline matters even in a scene without the family solicitor."
+                "A short fact that stays relevant across scenes",
+                "The author must update it when circumstances change."
               ],
               [
-                "The solicitor refuses to handle jewelry",
                 "Lorebook",
-                "Her appearance provides a natural occasion for the fact."
+                "Background activated by a matching name or term",
+                "An entry still has to fit in the context."
               ],
               [
-                "Let awkward pauses last in this chapter",
                 "Author’s Note",
-                "A temporary direction for the shape of the prose."
+                "A direction about how to write the current passage",
+                "It cannot enforce a game rule."
               ],
               [
-                "A confession that only appears in a rejected ending",
-                "Private working branch",
-                "You can keep the experiment without feeding the confession into the surviving plot."
+                "Last Context",
+                "The material used for the previous generation",
+                "Inclusion does not guarantee that the model followed it."
               ]
             ]
           }
         },
         {
-          "heading": "Text Adventure gives you actions, while stakes remain yours",
+          "heading": "Character notes preserve motives more reliably than the narrator acts on them",
           "paragraphs": [
-            "Do and Say make it possible to play from a character’s point of view for several pages. You can provide an opening paragraph, set a character in motion and let the prose carry the reader from one location to another. Model choice affects the instructions underneath the controls. Xialong, for example, receives a dedicated adventure move as an instruction. Templates built for older models can include control syntax you no longer need to type.",
-            "There is considerable agency here and very little obligation to accept a ruling. If a sister picks a locked drawer, a continuation might describe a snapped key or an easy success. Neither outcome tells you how difficult the lock was, what modifier applied or why a second try would differ. For a mystery where one character must fail a check fairly, I’d settle it with a die away from the editor, then write the result into the manuscript. A writer interested in what the sisters do after the drawer opens may be quite content to skip that work."
+            "A useful character entry records what someone wants and what might change their mind. This gives a returning character more to work with than a name and a description. It also makes inconsistencies easier to spot. When a suspicious character suddenly becomes helpful, the writer can inspect the entry and decide whether the scene has earned that change.",
+            "That last decision still belongs to the writer. Supplying a motive gives the model material for its next passage. It does not establish a relationship system that updates loyalties or prevents an implausible reversal. NovelAI rates higher for world memory than for NPC behavior for precisely this reason. It gives you good access to the facts, while the characters’ use of those facts varies with the continuation."
           ]
         },
         {
-          "heading": "Give the second sister a motive the Lorebook can put to work",
+          "heading": "Text Adventure lets you choose your actions, but you have to enforce the rules",
           "paragraphs": [
-            "A note that both sisters wore black to the will reading will help with wardrobe continuity. It gives the younger sister almost nothing to do. Try giving her a practical interest instead. She needs the house sold before the end of the month, and her sister believes she wants to live there. When the solicitor proposes a delay, the reader now has a reason to pay attention to who speaks first.",
-            "A keyed Lorebook entry can bring that motive back when the sister returns. Read the resulting dialogue as an editor would. An eager agreement to delay might be a contradiction, a stalling tactic or a far more interesting lie. Keep it if the next exchange makes the intention legible. If she has simply switched sides, revise the sentence. Getting a remembered motive into the room and getting a character to act on it remain two different accomplishments."
+            "Do and Say let you enter an attempted action or a line of speech. Both make it easier to stay in character. You can leave a suggested course of action, enter your own move and continue from there. During ordinary prose generation the model can also write your protagonist’s response. The editor makes that easy to repair, though a player who wants exclusive control of their character has to watch for it.",
+            "A bigger limitation emerges when failure matters. You can write that a resource is scarce, but the core writing controls supply no inventory rule that deducts it and rejects a second use. You can accept a failed action or try another continuation. That flexibility suits collaborative fiction. For a survival game or a rules-heavy campaign, it asks the player to act as both contestant and referee."
           ]
         },
         {
-          "heading": "Export plain text for readers and a scenario for other players",
+          "heading": "Plain text exports the manuscript. Project files keep branches and retries",
           "paragraphs": [
-            "NovelAI can deliver a plain-text manuscript, a native .story file with working history, or a scenario configured to start another player’s adventure. An exported working file can include discarded alternatives. If the first draft named the killer, think twice before handing the whole project to someone who asked to read chapter one. Open the plain-text export yourself and see exactly what they will receive.",
-            "The practical cost is a subscription once the limited trial runs out. I’d spend that trial on a paragraph you genuinely want to keep, an entry you want the model to retrieve and a scene you have to repair. If you enjoy refining all three, the editor has a place in your routine. If setting up the family solicitor already feels like doing the referee’s homework, a more structured roleplaying game is likely to give you more pleasure for the evening.",
-            "A good trial includes an export you can open in another editor. Read the scene away from NovelAI for ten minutes. If you still like it after the buttons for retry and continue have disappeared, you have made something you can take with you."
+            "As Plaintext produces a readable manuscript. To File preserves the editable project, including branches and retries. As Scenario packages a starting point for somebody else to play. Choose the recipient before choosing the format. A writer expecting feedback on a finished ending probably has good reason to keep the abandoned versions private.",
+            "Illustration is a separate part of the service. It can help establish a character’s appearance or give a story cover art. During the adventure, though, the manuscript carries the action. An image supplies neither a tactical map nor an authoritative record of what a character has equipped."
+          ]
+        },
+        {
+          "heading": "The $10 plan suits regular writers. Try the free actions before subscribing",
+          "paragraphs": [
+            "A registered account can try 50 text generations. The entry subscription costs US$10 per month and includes unlimited text generation. Higher tiers change model access and context allowances. Someone who wants to try Xialong specifically should check its tier before buying. Image generation has its own credit arrangements.",
+            "Use the trial on the work you expect to do repeatedly: revise an unsatisfactory passage, bring a character back with a Lorebook entry and export the result. If you value all three, NovelAI earns its place as a solo writing tool. Players who primarily want a shared adventure or a referee with enforceable rules have better reasons to look at AI Dungeon or Friends & Fables respectively."
           ]
         }
       ],
@@ -589,7 +609,7 @@
         },
         "npc": {
           "score": 3,
-          "reason": "Keyed character notes can restore an identity or motive when a person returns. Remembering who owns the nightclub is better documented than its owner independently holding a grudge for several chapters."
+          "reason": "A keyed entry can bring a character’s identity and motives back into context. Whether their next decision reflects that history still depends on the generated passage."
         },
         "agency": {
           "score": 4,
@@ -613,7 +633,7 @@
         },
         "xFactor": {
           "score": 4.5,
-          "reason": "I’d choose it over AI Dungeon for a manuscript with competing endings: its native story export keeps the discarded branches available for the next draft."
+          "reason": "Compared with AI Dungeon, NovelAI is easier to use as a manuscript editor. Its native project file even keeps the branches a writer might want to recover later."
         }
       }
     },
@@ -1129,78 +1149,67 @@
     },
     {
       "slug": "novelai-lorebook-first-entry",
-      "title": "Your first NovelAI Lorebook entry, from key to context",
+      "title": "How to create a NovelAI Lorebook entry and check that it worked",
       "category": "Guide",
-      "summary": "A NovelAI Lorebook entry is worth keeping when its key activates naturally, its text fits, and the next generation receives the fact you intended. Last Context lets you check each part.",
+      "summary": "Put the fact in Entry Text, add an activation key that appears in your story, then generate a reply and inspect Last Context. That last check tells you whether the model received the entry, even if the reply barely mentions it.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "Begin with one detail that can alter a decision",
+          "heading": "Write the fact in Entry Text and use the title to identify it",
           "paragraphs": [
-            "Choose a recurring element with a useful constraint. For this exercise, use a small astronomical observatory where the lens is uncovered only after the town bell sounds. The astronomer, Senn, keeps the key. A protagonist who arrives too early must find the bell ringer, wait outside or persuade Senn to bend the rule. That gives the detail a job.",
-            "Open the Lorebook and add an entry. Use Bellglass Observatory as the Entry Title. In Entry Text, repeat the observatory’s name and write the rule in ordinary prose. The title helps you navigate the editor and is invisible to the model. A body that begins “It opens at dusk” gives the model a pronoun without a reliable subject. Check that the Enabled toggle is on and leave Always On off while you test the keys."
-          ],
-          "artifact": {
-            "type": "example",
-            "caption": "A first entry you can adapt for a different setting",
-            "text": "Entry Title: Bellglass Observatory\nEntry Text: Bellglass Observatory keeps its lens covered until the town bell sounds. Senn, the astronomer, carries the only cabinet key.\nActivation Keys: Bellglass Observatory, Bellglass\nEnabled: on\nAlways On: off"
-          }
-        },
-        {
-          "heading": "Give each activation key a fair chance to appear",
-          "paragraphs": [
-            "Add Bellglass Observatory as an activation key. Add Bellglass if it is the name the characters actually use. Avoid assigning the generic word bell unless practically every mention of a bell in this setting ought to bring back the telescope. Ordinary keys ignore case. There is seldom a reason to begin a first entry with regular expressions or to adjust insertion stages merely to make a proper name work.",
-            "Write a scene in which someone asks for admission to Bellglass Observatory before the bell. Supply a reason your character cannot afford to wait. The narrator now has an interesting choice to make with the constraint. Avoid restating the lens rule in the same paragraph. Otherwise, a correct answer tells you nothing about whether the Lorebook contributed the information."
+            "Open the story’s Lorebook and create an entry. Give it a title you will recognize in a list. Then write the information the model needs in Entry Text. NovelAI uses the title to help you organize entries. A character’s name in the title alone does not tell the model who the description is about.",
+            "For a first entry, one sentence is enough. An entry titled “Station hours” might read “North Station closes at nine each evening.” The name and the constraint both appear in the text. Once inclusion works, you can add other information you expect to need at the same time. Keeping the first test short also makes it easy to recognize the full entry in the context viewer."
           ]
         },
         {
-          "heading": "Use Last Context for the reply you just received",
+          "heading": "Choose an activation key that occurs naturally in the manuscript",
           "paragraphs": [
-            "Generate one response. Open the Advanced tab and choose Last Context. Current Context shows how the material looks now, which can differ after an edit. If you have just corrected a key and want to diagnose the reply that came before the correction, the distinction matters.",
-            "In the Context Viewer, locate the identifier for your entry. Check Inclusion, Reason and Key, then read the portion of the entry that actually made it into context. Show non-activated entries can reveal enabled entries whose keys did not fire. If the title still does not appear, return to the Lorebook and check whether the entry is disabled or hidden. Leave it visible for this exercise so that you can inspect it easily."
+            "Add North Station as an activation key. Enable the entry and leave Always On off for this first check. Write a line in the manuscript that mentions the station by name. Omit the closing time from the line. If you put the same information into both the prompt and the entry, the eventual reply cannot tell you which source supplied it.",
+            "Ordinary keys ignore case. Add a shorter alias if it is the name your characters actually use. A broad key such as “station” might also fire at other stations, wasting space or supplying the wrong opening hours. Leave advanced matching and placement settings alone until you have seen a simple name match work. The controls available can also differ by model."
+          ]
+        },
+        {
+          "heading": "Last Context shows whether the previous generation received the entry",
+          "paragraphs": [
+            "Generate once, then open the Advanced settings and select Last Context. Find the entry and inspect the included text. Check the activation key and the reason shown for inclusion. If it is missing, the option to show non-activated entries can help you distinguish an entry that never triggered from one that reached the context builder.",
+            "Last Context and Current Context answer different questions. Last Context describes the generation you are investigating. Current Context shows what the setup looks like now. Changing a key after a disappointing reply can make the current setup look perfect while telling you little about the earlier failure. Generate again after the edit, then inspect that new reply’s context."
+          ]
+        },
+        {
+          "heading": "Fix the trigger, the space allowance or the prose according to what the viewer shows",
+          "paragraphs": [
+            "An inactive entry calls for a closer look at its spelling, aliases, enabled state and the recent text. An entry that activated but lost its important line needs a shorter body or more room in context. Start by cutting details unrelated to the current scene. Reserving extra room for every entry eventually leaves less room for the story itself.",
+            "If the entire correct fact arrived, adding more keys cannot repair the reply. Look for an older sentence that contradicts the entry, then edit the reply or retry the continuation. A successful setup means the model received the intended information. The quality of the sentence it wrote is a second judgment. Keeping those checks separate saves a surprising amount of tinkering."
           ],
           "artifact": {
             "type": "table",
-            "caption": "Read your NovelAI context check before changing settings",
+            "caption": "Diagnose a Lorebook entry from Last Context",
             "columns": [
-              "What you see",
-              "Likely issue",
-              "Try next"
+              "What the viewer shows",
+              "What to change"
             ],
             "rows": [
               [
-                "Enabled entry is listed as inactive",
-                "No recent key match",
-                "Use one natural alias in the manuscript and generate again."
+                "The entry never activated",
+                "Check Enabled, the key and its appearance in recent text."
               ],
               [
-                "Identifier is present, but the useful line is missing",
-                "Entry is longer than the available room",
-                "Move the constraint forward and remove incidental description."
+                "The entry activated but the important line is absent",
+                "Shorten the entry or reconsider how much material is competing for space."
               ],
               [
-                "The full fact is present, but the scene contradicts it",
-                "Conflicting prior text or poor continuation",
-                "Read recent prose, then edit or retry the passage."
+                "The full entry was included",
+                "Check for contradictory prose. Edit or retry the continuation."
               ],
               [
-                "The viewer shows your correction after an earlier bad reply",
-                "You are examining a different context",
-                "Select Last Context to inspect the generation in question."
+                "The correction appears only in Current Context",
+                "Generate again and inspect the new Last Context."
               ]
             ]
           }
-        },
-        {
-          "heading": "Change the key, body or passage according to the failure",
-          "paragraphs": [
-            "A missing entry calls for an inspection of the trigger and the recent story. An activated entry can still lose text when other entries and recent prose compete for available space. If the important line did not survive, shorten the entry or move the essential fact earlier. Some models, including Xialong, lack the finer placement controls available on others. Check the selected model before hunting for a menu your screen cannot show.",
-            "If the correct line arrived and the narrator opens the lens at noon anyway, check whether a recent paragraph already established an exception. Edit a genuine contradiction in the manuscript. Turning on Always On is a poor remedy for something the model already saw. Later, if the bell is taken down and the observatory changes its practice, update the original entry. An obsolete rule that activates perfectly is still obsolete.",
-            "To reuse the setting, export the Lorebook once the test works. Import it into a short, fresh story and mention Bellglass naturally. A successful transfer gives you a portable setting detail. It also exposes a key that only seemed effective because the original chapter repeated the rule elsewhere."
-          ]
         }
       ],
       "sources": [
@@ -1436,9 +1445,9 @@
     },
     {
       "slug": "ai-dungeon-vs-novelai",
-      "title": "AI Dungeon vs NovelAI for players and fiction writers",
+      "title": "AI Dungeon vs NovelAI: which is better for playing, editing and sharing?",
       "category": "Comparison",
-      "summary": "Start in AI Dungeon to play other people’s adventures or improvise one with friends. Choose NovelAI for a story you plan to revise, troubleshoot line by line, and export as a manuscript.",
+      "summary": "Choose AI Dungeon to start a playable scenario or bring friends into a shared adventure. Choose NovelAI for solo roleplay that you want to revise and export as fiction. Both let you direct the narrator. The difference is what you can do with the story between turns and once the session ends.",
       "date": "2026-12-01",
       "games": [
         "ai-dungeon",
@@ -1446,74 +1455,74 @@
       ],
       "sections": [
         {
-          "heading": "AI Dungeon gets players moving and NovelAI gives writers an editable draft",
+          "heading": "AI Dungeon is easier to start with friends. NovelAI gives a solo writer more control",
           "paragraphs": [
-            "Choose AI Dungeon when you want to be the detective. Its directory of scenarios and clearly separated action verbs can get you from browsing to asking the first witness a question without deciding how the whole mystery should work. Choose NovelAI when you want the witness to speak in a voice you can revise across three chapters. The manuscript, its alternate branches and the material used to generate each reply are things the writer can examine.",
-            "Both products can continue a text adventure. An excellent opening paragraph would be a poor tiebreaker. Think about a more common moment in the middle of a story. A character gives the wrong answer for a plausible reason and you want to fix exactly one detail while keeping the rest. The two products make different habits of that work."
+            "AI Dungeon’s scenario library gives you a premise and an opening you can play immediately. A shared adventure also gives a group somewhere to take turns in the same story. For friends deciding what to play tonight, someone else having already prepared the opening is a substantial advantage. The tradeoff is that the scenario author’s choices affect the experience, including whether custom rules exist at all.",
+            "NovelAI puts a working document in front of one author. You can start from an imported scenario, but the reason to stay is the ability to change individual lines, retry a continuation and keep alternate versions. If another person wants to comment on a completed chapter, exporting a manuscript is convenient. If they want to join the same live session as a second player, AI Dungeon is the stronger choice."
           ],
           "artifact": {
             "type": "table",
-            "caption": "Pick the editor or adventure space you will use most",
+            "caption": "AI Dungeon and NovelAI by type of session",
             "columns": [
-              "What you want to do",
+              "Your priority",
               "AI Dungeon",
               "NovelAI"
             ],
             "rows": [
               [
-                "Start with somebody else’s premise",
-                "Explore published scenarios and take a role.",
-                "Start from a story or import a scenario package."
+                "Start tonight",
+                "Browse a published scenario or create a fresh adventure.",
+                "Start with a manuscript or import a scenario."
               ],
               [
-                "Speak as the protagonist",
-                "Say and Do keep the player in the scene.",
-                "Text Adventure also supports action and speech."
+                "Play with someone else",
+                "Players can join a shared adventure.",
+                "A solo author directs the story and can exchange files."
               ],
               [
-                "Write from outside the character",
-                "Story adds narration directly to the shared adventure.",
-                "Edit the passage and generate from the revised text."
+                "Change a result",
+                "Edit the passage or use Story to establish an event.",
+                "Revise the sentence, retry it or keep alternate branches."
               ],
               [
-                "Investigate a recurring contradiction",
-                "Check Plot Essentials, Story Card triggers, and context allocation.",
-                "Compare Last and Current Context, including Lorebook activation."
+                "Investigate missing lore",
+                "Inspect context and check Story Card triggers.",
+                "Compare Last and Current Context to see whether a Lorebook entry was included."
               ],
               [
-                "Send a finished chapter",
-                "Its main draw here is continuing the adventure in the game.",
-                "As Plaintext exports the visible prose without the native branching history."
+                "Share the result",
+                "Build a scenario for other players on the platform.",
+                "Export plain text, an editable project or a playable scenario."
               ]
             ]
           }
         },
         {
-          "heading": "AI Dungeon gives the next move to whichever player has an idea",
+          "heading": "Both offer actions and speech. AI Dungeon lets players narrate a result directly",
           "paragraphs": [
-            "Say lets you ask the stationmaster when the last train left. Do lets you run for it. Story lets a collaborator add a detail from outside the protagonist’s immediate reach, perhaps the sound of the signal box telephone ringing behind a locked door. A scene can move at the speed of the most interested person in it. The price is that everybody needs some agreement about how much of the plot a player is allowed to supply in a single turn.",
-            "For a casual mystery, use that flexibility. If a companion has invented a better suspect than the one in your opening, take the detour. The practical tool for a recurring suspect is a Story Card. Give the entry the actual identifying facts and use the name the players put in dialogue as a trigger. The AI sees the entry when it comes into context. Hiding a vital clue in the card’s private Notes field leaves the narrator without the clue."
+            "In AI Dungeon, Do describes an attempt and Say gives the character a line. Story lets a player establish an event directly. That last control is useful when everyone wants to skip uneventful travel or agrees that the next chapter should begin somewhere else. Decide who can use it in a shared campaign where failure is supposed to carry a cost. Otherwise one player can settle a question the others expected to play out.",
+            "NovelAI’s Text Adventure also supports action and speech. At any point a solo author can step back into the passage and revise what the narrator wrote. It is the better tool when just one sentence has gone wrong. Keeping the rest of the response while changing the protagonist’s reaction is a smaller intervention than replacing the entire turn."
           ]
         },
         {
-          "heading": "NovelAI makes a wrong line of dialogue cheaper to investigate",
+          "heading": "AI Dungeon’s story tools support an ongoing adventure. NovelAI makes memory easier to diagnose",
           "paragraphs": [
-            "Suppose a witness in a period thriller offers to text a photograph of the evidence. Edit her line so she left the print at the station and carry the generation forward from there. You have repaired the period voice and introduced a location for the next scene. In a project full of such revisions, NovelAI’s editor is the more valuable piece of design. Earlier attempts can survive in the working history even when only the corrected passage is visible on the page.",
-            "If the same error returns, open Last Context. Look at the text the model received for the previous generation. Was the entry for the witness included? Did the story’s recent pages establish the period clearly? Compare Current Context after changing one entry. Seeing whether the right material arrived helps you decide if you need a more useful trigger, a shorter note, or simply a better sentence. A model can still disregard a fact it received. Rewriting the whole Lorebook in response to that one bad line would make future diagnosis harder."
+            "AI Dungeon has Plot Essentials for facts that should stay relevant, Story Cards for details triggered by names or terms, and a summary for the broader history. A scenario maker can prepare that material before the first player arrives. The game still has to fit the relevant parts into the model’s context. An old card or a key nobody uses can do little for the current turn.",
+            "NovelAI offers a comparable distinction between Memory and keyed Lorebook entries. Its advantage for a meticulous editor is the difference between Last Context and Current Context. You can inspect what reached the model when a bad reply was generated, edit the entry, and then inspect the revised setup. That makes a recurring contradiction easier to troubleshoot without rebuilding a whole setting. Neither product’s memory tools guarantee consistent rulings on equipment or combat."
           ]
         },
         {
-          "heading": "Use Plot Essentials for an adventure premise and NovelAI’s Memory for recurring context",
+          "heading": "A NovelAI export can preserve a manuscript, an editable history or a playable scenario",
           "paragraphs": [
-            "Use short, durable facts in either system. In AI Dungeon, the current deadline belongs in Plot Essentials if it needs to influence the adventure even when nobody mentions a particular name. A named station can live in a triggered card. Past actions, cards and other material share limited context. A single paragraph of relevant background is easier to retain and check than an essay on the national rail network.",
-            "NovelAI’s Memory can hold the setting and the current predicament. A named location can have its own keyed Lorebook entry. Author’s Note is a stronger, more recent influence by default and suits a short direction about the current writing. Put enduring geography in one place and the temporary mood of an interrogation in another. When the detective leaves the interview room, you can clear the instruction to keep every answer evasive without losing the location of the parcel office."
+            "As Plaintext is the useful option for a reader who just wants the current story. To File is the one for a collaborator who needs branches and retries. As Scenario is intended for a fresh playthrough with its own starting conditions. The distinction matters if a private draft contains a discarded ending you would prefer a reader never saw.",
+            "AI Dungeon’s main advantage at this stage is being able to continue a shared adventure or give other players a scenario built for the platform. For a writing group exchanging revisions, NovelAI’s exports solve the more pressing problem. For a play group resuming next week, the value lies in preserving access to the adventure everyone already joined."
           ]
         },
         {
-          "heading": "NovelAI wins for a manuscript and AI Dungeon wins for another evening’s play",
+          "heading": "AI Dungeon has free ongoing play. NovelAI starts paid text generation at $10 a month",
           "paragraphs": [
-            "For a story you will eventually hand to someone, NovelAI offers an unusually clear end to the job. Export plain text for a reader. Keep a native .story copy for a collaborator who needs the branches and history. A playable scenario is a third possibility with a description and placeholders. Those are different things a writer might genuinely want after a month’s work.",
-            "For a player who would rather leave this case closed and try somebody else’s space opera tomorrow, choose AI Dungeon. The scenario library matters at the end of one adventure as much as at the beginning of the next. If you remain split, run a short interrogation in each product, make one deliberate correction, and pick up the story the next day. Notice whether the more enjoyable return is making a character’s next move or improving a sentence you couldn’t quite get right the first time."
+            "AI Dungeon is easier to try across several short sessions without first choosing a subscription. Paid plans expand model and context options. NovelAI offers a registered text trial of 50 actions, followed by paid tiers starting at US$10 per month for unlimited text generation. Check the tier if a particular model is the reason you want to subscribe.",
+            "For a close call, try the job that matters most. Invite another player into AI Dungeon or edit and export a page in NovelAI. Those activities expose the difference between the products sooner than asking which model writes a more attractive first paragraph."
           ]
         }
       ],
@@ -1549,6 +1558,18 @@
         {
           "label": "DreamGen | NovelAI play report",
           "url": "https://dreamgen.com/blog/articles/novelai-review"
+        },
+        {
+          "url": "https://play.aidungeon.com/pricing",
+          "label": "AI Dungeon | Plans and pricing"
+        },
+        {
+          "url": "https://docs.novelai.net/en/subscription/",
+          "label": "NovelAI | Subscription tiers"
+        },
+        {
+          "url": "https://docs.novelai.net/en/faq/",
+          "label": "NovelAI | Trial and billing FAQ"
         }
       ]
     },
@@ -1772,71 +1793,55 @@
     },
     {
       "slug": "novelai-xialong-adventure-input",
-      "title": "Xialong changed how NovelAI interprets adventure commands",
+      "title": "NovelAI’s Xialong release changed how Text Adventure sends player actions",
       "category": "News",
-      "summary": "With Xialong selected in NovelAI’s dedicated Text Adventure mode, enter the move in its normal control and let the app format it. Authors writing commands directly in the editor should use the model’s opening-brace instruct syntax.",
+      "summary": "NovelAI released Xialong to Opus subscribers on March 31, 2026. For adventure players the practical change was input handling. The dedicated Text Adventure controls send moves to Xialong as instructions. Authors typing adventure commands directly in the prose editor need the model’s instruct syntax.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "Xialong replaced the old adventure marker with instructions",
+          "heading": "Xialong sends moves from Do and Say as instructions",
           "paragraphs": [
-            "On March 31, 2026, NovelAI released Xialong, a fiction-tuned version of GLM-4.6, to Opus subscribers. Amid the model-size figures was a detail worth flagging for anybody who maintains a text adventure. With Xialong in the dedicated adventure mode, the application sends the user’s move as an instruction. An older example showing a greater-than sign before the protagonist’s action is a record of how that example was written. It isn’t a direction to type an extra character into every move.",
-            "Why care about one character? A scenario maker often learns the interface by copying a working passage. A line intended to tell the narrator how to interpret an action can end up displayed as part of the adventure, or copied again into instructions for the next player. An unlabelled example can survive several model changes. Give the player the control they should use and the model the instructions apply to alongside any example you share."
+            "A player using the dedicated adventure interface can choose Do for an action or Say for dialogue and type the move in ordinary language. The application handles the formatting sent to the model. Adding a command prefix copied from an older tutorial is unnecessary in that input field.",
+            "This matters when an adventure is distributed with starter directions. A screenshot or example can outlast the model for which it was written. Directions such as “select Do and enter your action” remain intelligible to a player looking at the current controls. A bare line beginning with a greater-than sign leaves them guessing whether the symbol belongs in the box."
           ],
           "artifact": {
             "type": "table",
-            "caption": "How to enter an adventure move after Xialong’s March release",
+            "caption": "What to enter when an adventure uses Xialong",
             "columns": [
-              "Setup",
-              "What to enter",
-              "What to check"
+              "Where you are typing",
+              "How to enter the move"
             ],
             "rows": [
               [
-                "Xialong in dedicated Text Adventure",
-                "Use the Do or Say input for a normal move.",
-                "The selected control matches an action or a line of speech."
+                "Do in Text Adventure",
+                "Describe the attempted action in ordinary language."
               ],
               [
-                "Xialong in the prose editor",
-                "Use the documented opening-brace instruct syntax for an instruction.",
-                "The author is writing in the editor, outside dedicated adventure mode."
+                "Say in Text Adventure",
+                "Enter the character’s speech using the dialogue control."
               ],
               [
-                "An older or unknown model in a shared story",
-                "Read that model’s guidance before adapting the old “>” example.",
-                "The Story tab and scenario directions identify the model and mode."
+                "An adventure run inside the prose editor",
+                "Use Xialong’s opening-brace instruct syntax for a manual instruction."
               ]
             ]
           }
         },
         {
-          "heading": "The Xialong action control handles an ordinary move for you",
+          "heading": "Manual adventure commands use an opening brace in the prose editor",
           "paragraphs": [
-            "In dedicated Text Adventure, try a bounded action such as listening at the captain’s door while staying in the corridor. Leave the answer to the narrator. If the character bursts in and confronts the captain, there are two useful things to check before touching a model setting. Did you actually ask to open the door? Has the immediately preceding scene already put the protagonist on the other side of it? A clear position and intention cost much less to fix in the opening than a page of remedies in the preset.",
-            "Say gives you a different check. Address a character whose presence the story has established and give that character a question to answer. A speech input and a physical attempt exercise different parts of the scenario. Keep both when writing instructions for other players. An example in which the user supplies the question, answers it, and declares the mystery solved makes it difficult to see how the interface handles an actual turn."
+            "Some authors run an adventure in the ordinary prose editor, where they type instructions alongside the story text. For Xialong, NovelAI’s model documentation directs them to its opening-brace instruct syntax in place of the older greater-than marker. This distinction concerns how an instruction reaches the model. It does not turn every paragraph of ordinary prose into a command.",
+            "The first useful question when an old scenario behaves differently is which interface its author expected. A player already using Do or Say and an author entering literal text into the editor are operating different controls. Both may be reading the same instructions, and only the latter needs to type the formatting."
           ]
         },
         {
-          "heading": "A Xialong adventure in the prose editor needs its own instructions",
+          "heading": "Check a shared scenario’s model and preset before rewriting its opening",
           "paragraphs": [
-            "Outside the dedicated mode, NovelAI directs Xialong users to the opening-brace instruct syntax when writing an instruction. First look at the model selected in the Story tab. Then establish where the player is typing. A scenario that looks like a text adventure because its opening says “you stand at a hatch” can still be running in the ordinary editor. The model’s documentation and the general Text Adventure page are explaining different combinations of controls.",
-            "Make a duplicate before changing a shared opening. Keep the original lore, initial situation and prompt intact while you update the instructions. Give the duplicate to someone with only the old player-facing directions and ask where they would enter their first action. If they reach for a different control than the one the scenario expects, you’ve found a documentation problem even before a paragraph is generated."
-          ],
-          "artifact": {
-            "type": "example",
-            "caption": "Player instructions for a migrated Xialong adventure",
-            "text": "This opening was prepared for Xialong in Text Adventure mode. Start with Do and enter: Listen at the closed door without leaving the corridor. Then switch to Say and ask the watch officer: Who has the captain’s spare key?"
-          }
-        },
-        {
-          "heading": "Start with Xialong’s default preset when an old adventure stops responding",
-          "paragraphs": [
-            "NovelAI described training Xialong to reduce loops and give retries more varied continuations. At release, it recommended trying the model’s own default preset and system prompt and discouraged using a prefill. Those are developer recommendations for this model. They are useful when a migrated story has inherited several layers of settings whose purpose nobody remembers. Start with one change at a time so a clearer reply tells you something.",
-            "Save the experimental copy. Write down the model, mode, action, and first point where the response diverges from the intention. A repeated paragraph with the right action understood is a different fault from the engine treating an instruction as spoken dialogue. The first invites a look at the supplied prose and preset. The second justifies another look at the command path. A single entertaining continuation cannot establish how often Xialong repeats itself, but a migration note that names the right control saves every future player a little guesswork."
+            "The Story tab identifies the selected model and preset. Keep a copy of the original scenario, select the intended model in the copy and try one ordinary action with a default preset. Check whether the next passage responds to the action as an intention or simply repeats its text. A single response can expose an input-format mistake without settling any larger question about the quality of the model.",
+            "For scenario authors, the durable change is small. Name the model, specify which input the player should use and keep any instructions for the prose editor separate. Players who use a different model should follow that model’s guidance. The March announcement records the launch terms. Check the current model and subscription pages before paying for access."
           ]
         }
       ],
@@ -1958,86 +1963,80 @@
     },
     {
       "slug": "novelai-exports-what-you-share",
-      "title": "NovelAI exports explained: save the project, share the manuscript",
+      "title": "NovelAI exports can share more of a draft than the page on screen",
       "category": "Feature",
-      "summary": "Use As Plaintext for a reader, To File for an editable backup, and As Scenario for a new player. A native .story file can expose abandoned branches and retries even when the editor only shows the ending you chose.",
+      "summary": "The file you choose determines what another person gets. A NovelAI text export contains the visible manuscript. A native story file can also contain discarded branches and retries. That difference matters whenever an adventure leaves the account where it was written.",
       "date": "2026-12-01",
       "games": [
         "novelai"
       ],
       "sections": [
         {
-          "heading": "NovelAI’s plain-text export gives a reader the current manuscript",
+          "heading": "Plain text gives a reader the current manuscript",
           "paragraphs": [
-            "Suppose you drafted a duel twice. In the first version the villain dies and the protagonist pockets the murder weapon. In the second the villain escapes, leaving a different mystery for the next chapter. Your beta reader ought to see only the second ending. Select As Plaintext in the Story tab. The .txt export carries the current story text, which a reader can open without needing to understand NovelAI’s editor or your experiments with the plot.",
-            "Open the file before sending it. Read the transition just before the duel and find its final line. This catches a surprisingly ordinary drafting mistake: a paragraph from the abandoned ending might still be visible in the selected version. A plain-text export strips out working data. It cannot recognize a spoiler you accidentally left in the manuscript itself. If the reader needs only one chapter, take that chapter from the exported text in a separate file."
+            "For a beta reader or an editor who wants to mark up the prose, As Plaintext is the straightforward choice. It produces a .txt file that opens outside NovelAI. The recipient can read the story without recreating your settings, selecting a branch or signing in to play a scenario. It is also a convenient format for moving the manuscript into a different writing application.",
+            "There is one editorial check left to make. Open the exported text and read its beginning and ending. A text export includes whatever remains in the selected manuscript, including an author’s aside or an unrevised paragraph that you overlooked. If the recipient asked for a single chapter, take that chapter from the text file. The file format determines which working data is included. Selecting the finished passage is still the writer’s job."
           ],
           "artifact": {
             "type": "table",
-            "caption": "NovelAI export and transfer options by recipient",
+            "caption": "Which NovelAI export belongs with which recipient?",
             "columns": [
               "Recipient",
-              "Control and output",
-              "Check before sending"
+              "Control",
+              "What travels"
             ],
             "rows": [
               [
-                "Beta reader",
-                "As Plaintext → .txt",
-                "Open the current text and trim to the requested chapters."
+                "Manuscript reader",
+                "As Plaintext",
+                "Visible prose in a .txt file"
               ],
               [
-                "Co-writer who needs discarded versions",
-                "To File → .story",
-                "Confirm the recipient should receive the native project history."
+                "Co-writer who needs the history",
+                "To File",
+                "Editable .story project, including branches and retries"
               ],
               [
-                "New adventure player",
-                "As Scenario → .scenario",
-                "Test the description, placeholders, and opening in a duplicate."
+                "New player",
+                "As Scenario",
+                "Playable setup in a .scenario file"
               ],
               [
-                "Your own recovery archive",
-                "Account settings → Download All Stories",
-                "Store the ZIP separately from individual handoff files."
-              ],
-              [
-                "Someone asking for plain prose in a chat",
-                "Open the text file and copy the passage itself.",
-                "To Clipboard in the export menu carries additional project data."
+                "Author making a backup",
+                "Download All Stories",
+                "ZIP containing the collection"
               ]
             ]
           }
         },
         {
-          "heading": "A native NovelAI story preserves alternate branches for a collaborator",
+          "heading": "A native story file keeps abandoned alternatives available to the recipient",
           "paragraphs": [
-            "To File saves a .story file with branches and history. That is exactly the right handoff for a co-writer who wants to compare the two duels, recover an earlier direction or see how retries diverged. It is also how the first villain’s death could travel to an unsuspecting beta reader. The version currently visible in the editor is only one part of the native project. To Clipboard is another easy mistake because it sounds like an ordinary copy command. NovelAI says this export carries full story data too.",
-            "When a collaborator really does want an editable file containing only the chosen branch, make a duplicate. Keep the unaltered working copy. In the duplicate, Trim Story removes the alternate undo, redo and retry branches. Flatten Story goes further and treats the remaining text as a starting prompt. Pick the narrower change for the collaborator’s actual job. Somebody revising the next chapter rarely needs the original author to throw away the private archive in order to hand over a clean copy."
+            "To File saves a .story project with the current branches and history. That is valuable for a co-writer who needs to recover an earlier direction or see which continuations you set aside. It also means the sentence on screen is a poor guide to everything you are sending. To Clipboard in the export menu carries full story data as well. A request to paste a passage into a message is easier to fulfill from the plain-text version.",
+            "NovelAI gives authors two ways to simplify a working copy. Trim Story removes the alternate undo, redo and retry branches. Flatten Story goes further and treats the surviving text as a starting prompt. Make a duplicate before using either option. Keeping the untouched project lets one recipient get a clean editable copy while the author keeps the original history."
           ]
         },
         {
-          "heading": "A NovelAI scenario needs a first screen a stranger can understand",
+          "heading": "A scenario shares the starting conditions for someone else to play",
           "paragraphs": [
-            "As Scenario exports a .scenario file. Importing it can show a description, tags and placeholders for a player to fill. This is writing for somebody sitting down at the beginning, so provide information the protagonist needs before the first move. “Name of the duelist who taught you” gives the player a relationship to build on. “Name 2” assumes they already understand your notes. If one field determines who the other characters think they’re addressing, make that job clear.",
-            "Use Duplicate and Start as Scenario to test the package. It runs a new copy with the Lorebook and settings, activating the placeholders as an import would. Try an unexpected name and relationship. Does the next scene still call every protagonist Sir Edmund? Can the new player tell who challenged whom without reading a lore entry? A scenario can be perfectly valid as a file and still depend on background that only its author remembers."
+            "As Scenario produces a .scenario file. On import it can present a description, tags and placeholders. That handoff answers a different question from exporting a completed manuscript. The recipient needs to know what they can enter or change before the first turn. Details the author takes for granted can be missing even when the file itself works perfectly.",
+            "Duplicate and Start as Scenario is a practical way to check the package. Read the opening as a newcomer would, enter a different value in a placeholder and check that the resulting introduction still makes sense. A writer can make these corrections in a duplicate and preserve the original project for future work."
           ],
           "artifact": {
             "type": "checklist",
-            "caption": "Scenario handoff check",
+            "caption": "Before distributing a scenario",
             "items": [
-              "Try a name unlike the default in every character field.",
-              "Read the first paragraph without consulting the world notes.",
-              "Check whether the starting relationship appears as the player specified.",
-              "Keep the playable .scenario and the private .story backup separately named."
+              "Open a duplicate using Start as Scenario.",
+              "Fill in every player-facing placeholder with a new value.",
+              "Read the generated opening for leftover defaults and missing context."
             ]
           }
         },
         {
-          "heading": "A NovelAI account archive belongs with backups, away from reader copies",
+          "heading": "An account backup serves a different purpose from a file you send to a reader",
           "paragraphs": [
-            "Download All Stories in account settings creates a ZIP of your collection. Keep that archive as the recovery copy. When you need to supply a manuscript, scenario and editable project to different people, put them in separate folders and identify the intended recipient in the filename. A critique partner opening “duel-chapter-four.txt” should be able to do the job they agreed to do without deciding which of three similar attachments contains spoilers.",
-            "The privacy policy describes a separate boundary. Saved stories and Lorebooks are encrypted in your browser. The service processes the passage supplied for generation in readable form and says it does not keep those text prompts. Once you deliberately export a file and give it to another person, the recipient can read the material that format contains. Choosing the appropriate export and inspecting the attachment is the part of that transaction the writer still controls."
+            "Download All Stories, under the account settings, creates a ZIP of the collection. It is the right scale for personal recovery and the wrong scale for sending a chapter to someone else. The easiest filing system is to keep the project backup, reader manuscript and playable scenario as separate files with names that describe what each contains.",
+            "Storage privacy and sharing are separate decisions. NovelAI describes browser-side encryption for saved stories and Lorebooks. Once you deliberately give a recipient an exported file, the contents of that format determine what they can see. For an author who values the freedom to try an ending and throw it away, this is a reason to keep branching and to choose the handoff format with care."
           ]
         }
       ],
