@@ -1,5 +1,6 @@
 import { sign } from "node:crypto";
 import { readFile } from "node:fs/promises";
+import { isAbsolute } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const tokenEndpoint = "https://oauth2.googleapis.com/token";
@@ -39,10 +40,77 @@ export function reportWindow(days, now = new Date()) {
   return { startDate: dayBefore(days + 2), endDate: dayBefore(3) };
 }
 
-async function tokenForServiceAccount(file, fetcher) {
+const exchangeEndpoint = "https://sts.googleapis.com/v1/token";
+const providerResource = /^\/\/iam\.googleapis\.com\/projects\/\d+\/locations\/global\/workloadIdentityPools\/[a-z0-9-]+\/providers\/[a-z0-9-]+$/;
+const reporterEndpoint = /^https:\/\/iamcredentials\.googleapis\.com\/v1\/projects\/-\/serviceAccounts\/[a-z0-9-]+(?:@|%40)[a-z0-9-]+\.iam\.gserviceaccount\.com:generateAccessToken$/;
+const oidcJwt = "urn:ietf:params:oauth:token-type:jwt";
+
+async function postForToken(fetcher, url, options, field, operation) {
+  const response = await fetcher(url, {
+    ...options,
+    method: "POST",
+    redirect: "error",
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!response.ok)
+    throw new Error(operation + " failed (HTTP " + response.status + ").");
+  const token = (await response.json())[field];
+  if (typeof token !== "string" || !token)
+    throw new Error(operation + " did not return an access token.");
+  return token;
+}
+
+async function tokenForFederatedAccount(config, fetcher) {
+  const source = config.credential_source;
+  const format = source?.format ?? { type: "text" };
+  const impersonation = config.service_account_impersonation_url;
+  if (
+    config.token_url !== exchangeEndpoint ||
+    !providerResource.test(config.audience) ||
+    !reporterEndpoint.test(impersonation) ||
+    config.subject_token_type !== oidcJwt ||
+    typeof source?.file !== "string" ||
+    !isAbsolute(source.file) ||
+    Object.keys(source).some((key) => key !== "file" && key !== "format") ||
+    !["json", "text"].includes(format.type)
+  ) throw new Error("Use a Google file-sourced OIDC workload credential with service-account impersonation.");
+
+  let subjectToken;
+  try {
+    const file = (await readFile(source.file, "utf8")).trim();
+    subjectToken = format.type === "json" ? JSON.parse(file)[format.subject_token_field_name] : file;
+    if (typeof subjectToken !== "string" || !/^[\w-]+\.[\w-]+\.[\w-]+$/.test(subjectToken))
+      throw new Error();
+  } catch {
+    throw new Error("The editor could not read an OIDC token from its workload credential source.");
+  }
+  const federated = await postForToken(fetcher, exchangeEndpoint, {
+    body: new URLSearchParams({
+      grant_type: "urn:ietf:params:oauth:grant-type:token-exchange",
+      audience: config.audience,
+      scope: "https://www.googleapis.com/auth/iam",
+      requested_token_type: "urn:ietf:params:oauth:token-type:access_token",
+      subject_token_type: oidcJwt,
+      subject_token: subjectToken,
+    }),
+  }, "access_token", "Google workload token exchange");
+  return postForToken(fetcher, impersonation, {
+    headers: { Authorization: "Bearer " + federated, "Content-Type": "application/json" },
+    body: JSON.stringify({ scope: [scope], lifetime: "300s" }),
+  }, "accessToken", "Google reporting-account impersonation");
+}
+
+async function tokenForCredentials(file, fetcher) {
+  let key;
+  try {
+    key = JSON.parse(await readFile(file, "utf8"));
+  } catch {
+    throw new Error("Set GOOGLE_APPLICATION_CREDENTIALS to a readable editor credential.");
+  }
+  if (key?.type === "external_account") return tokenForFederatedAccount(key, fetcher);
+
   let assertion;
   try {
-    const key = JSON.parse(await readFile(file, "utf8"));
     if (key.type !== "service_account" || !key.client_email || !key.private_key)
       throw new Error();
     const iat = Math.floor(Date.now() / 1000);
@@ -69,25 +137,12 @@ async function tokenForServiceAccount(file, fetcher) {
       "Set GOOGLE_APPLICATION_CREDENTIALS to a readable Google service-account key on the editor host.",
     );
   }
-  const resp = await fetcher(tokenEndpoint, {
-    method: "POST",
-    redirect: "error",
-    signal: AbortSignal.timeout(20000),
+  return postForToken(fetcher, tokenEndpoint, {
     body: new URLSearchParams({
       grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
       assertion,
     }),
-  });
-  if (!resp.ok)
-    throw new Error(
-      "Google authentication failed (HTTP " +
-        resp.status +
-        "). Check service-account authorization and host time.",
-    );
-  const { access_token } = await resp.json();
-  if (typeof access_token !== "string" || !access_token)
-    throw new Error("Google did not return an access token.");
-  return access_token;
+  }, "access_token", "Google authentication");
 }
 
 export async function collectReport({
@@ -100,7 +155,7 @@ export async function collectReport({
   if (!properties.has(property))
     throw new Error("Choose a verified Scout property.");
   const window = reportWindow(days, now);
-  const token = await tokenForServiceAccount(credentials, fetcher);
+  const token = await tokenForCredentials(credentials, fetcher);
   const endpoint =
     "https://www.googleapis.com/webmasters/v3/sites/" +
     encodeURIComponent(property) +

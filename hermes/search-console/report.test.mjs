@@ -115,3 +115,75 @@ test("signs a read-only request and keeps page and page/query metrics separate",
     await rm(temp, { recursive: true, force: true });
   }
 });
+
+test("federates an editor OIDC identity and uses only its read-only reporter token for search", async (t) => {
+  const temp = await mkdtemp(join(tmpdir(), "scout-wif-"));
+  t.after(() => rm(temp, { recursive: true, force: true }));
+  const credentials = join(temp, "external.json");
+  const source = join(temp, "identity.jwt");
+  const sts = "https://sts.googleapis.com/v1/token";
+  const impersonation = "https://iamcredentials.googleapis.com/v1/projects/-/serviceAccounts/reporter@scout-fixture.iam.gserviceaccount.com:generateAccessToken";
+  const audience = "//iam.googleapis.com/projects/12345/locations/global/workloadIdentityPools/scout/providers/editor";
+  const config = {
+    type: "external_account",
+    audience,
+    subject_token_type: "urn:ietf:params:oauth:token-type:jwt",
+    token_url: sts,
+    service_account_impersonation_url: impersonation,
+    credential_source: { file: source },
+  };
+  const save = (data) => writeFile(credentials, JSON.stringify(data), { mode: 0o600 });
+  const jwt = "fixture.oidc.token";
+  const fetcher = async (url, opts) => {
+    assert.equal(opts.redirect, "error");
+    assert.equal(opts.method, "POST");
+    if (url === sts) {
+      const fields = Object.fromEntries(opts.body);
+      assert.equal(fields.subject_token, jwt);
+      assert.equal(fields.audience, audience);
+      assert.equal(fields.scope, "https://www.googleapis.com/auth/iam");
+      assert.equal(fields.grant_type, "urn:ietf:params:oauth:grant-type:token-exchange");
+      assert.equal(fields.requested_token_type, "urn:ietf:params:oauth:token-type:access_token");
+      assert.equal(fields.subject_token_type, config.subject_token_type);
+      assert.equal(opts.headers, undefined);
+      return Response.json({ access_token: "federated-fixture" });
+    }
+    if (url === impersonation) {
+      assert.equal(opts.headers.Authorization, "Bearer federated-fixture");
+      assert.deepEqual(JSON.parse(opts.body), {
+        scope: ["https://www.googleapis.com/auth/webmasters.readonly"], lifetime: "300s",
+      });
+      return Response.json({ accessToken: "reporter-fixture" });
+    }
+    assert.equal(opts.headers.Authorization, "Bearer reporter-fixture");
+    assert.equal(url, "https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Aairpgscout.com/searchAnalytics/query");
+    return Response.json({});
+  };
+  for (const format of [{ type: "text" }, { type: "json", subject_token_field_name: "id_token" }]) {
+    const data = format.type === "text" ? jwt + "\n" : JSON.stringify({ id_token: jwt });
+    await writeFile(source, data, { mode: 0o600 });
+    await save({ ...config, credential_source: { file: source, format } });
+    const result = await collectReport({ credentials, fetcher });
+    assert.deepEqual(result.pages, []);
+    assert.deepEqual(result.pageQueries, []);
+  }
+
+  for (const override of [
+    { token_url: "https://example.invalid" },
+    { service_account_impersonation_url: "https://example.invalid/impersonate" },
+    { audience: "invalid" },
+    { credential_source: { file: source, url: "https://example.invalid" } },
+    { credential_source: { executable: { command: "unused" } } },
+  ]) {
+    await save({ ...config, ...override });
+    await assert.rejects(collectReport({ credentials, fetcher: () => assert.fail("unexpected network call") }), /file-sourced/);
+  }
+  await save(config);
+  await writeFile(source, JSON.stringify({ broken: jwt }), { mode: 0o600 });
+  await assert.rejects(collectReport({ credentials, fetcher }), /could not read an OIDC token/);
+  await writeFile(source, jwt, { mode: 0o600 });
+  for (const denied of [sts, impersonation]) {
+    const deny = (url, opts) => url === denied ? new Response("sensitive fixture", { status: 403 }) : fetcher(url, opts);
+    await assert.rejects(collectReport({ credentials, fetcher: deny }), /failed \(HTTP 403\)\.$/);
+  }
+});
