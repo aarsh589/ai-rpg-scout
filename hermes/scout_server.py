@@ -1,0 +1,178 @@
+"""Role-scoped Scout tools for Hermes's local MCP transport."""
+
+import argparse
+from datetime import datetime, timezone
+from tempfile import NamedTemporaryFile
+import json
+import os
+import subprocess
+from pathlib import Path
+from typing import Literal
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+from uuid import UUID, uuid4
+
+from mcp.server import MCPServer
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent
+DEFAULT_SITE = "https://airpgscout.com"
+TRUSTED_SITES = {DEFAULT_SITE, "https://ai-rpg-scout.betterwood6.chatgpt.site"}
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def role_secrets(profile):
+    path = profile / "scout-secrets.json"
+    if not path.exists():
+        return {}
+    if path.stat().st_mode & 0o077:
+        raise ValueError("Restrict scout-secrets.json to the host account (chmod 600).")
+    return json.loads(path.read_text())
+
+
+class SiteClient:
+    def __init__(self, origin, role, profile):
+        if origin not in TRUSTED_SITES:
+            raise ValueError("Choose the verified Scout site hostname.")
+        self.base = origin + "/api/hermes"
+        self.role = role
+        self.profile = profile
+
+    def request(self, route, payload=None, metrics=False):
+        key = "SCOUT_METRICS_TOKEN" if metrics else f"SCOUT_{self.role.upper()}_TOKEN"
+        token = role_secrets(self.profile).get(key) or os.environ.get(key)
+        if not token:
+            raise ValueError(f"{key} must be supplied by the owner.")
+        body = json.dumps(payload).encode() if payload is not None else None
+        req = Request(self.base + route, data=body, headers={
+            "Content-Type": "application/json", "Authorization": "Bearer " + token,
+        })
+        try:
+            with build_opener(NoRedirect()).open(req, timeout=30) as response:
+                return json.load(response)
+        except HTTPError as e:
+            # Validation feedback can help the writer repair the draft. Never
+            # copy response headers, tokens or HTML error pages into the session.
+            try:
+                error = json.loads(e.read(3000)).get("error")
+            except (ValueError, AttributeError):
+                error = None
+            reason = error[:350] if isinstance(error, str) else "check the saved revision and role"
+            raise ValueError(f"Scout returned HTTP {e.code}: {reason}") from None
+        except (URLError, TimeoutError, json.JSONDecodeError):
+            raise ValueError("Scout is unavailable or returned an invalid response. Read the current commission before retrying a write.") from None
+
+
+def create_server(role, client, profile):
+    server = MCPServer(f"Scout {role}", version="1.0")
+    prefix = "/commissions"
+
+    @server.tool()
+    def catalogue() -> dict:
+        """Read Scout's live articles and game inventory before commissioning or drafting."""
+        return client.request("/catalogue")
+
+    @server.tool()
+    def commissions() -> dict:
+        """List commissions, their states and revisions."""
+        return client.request(prefix)
+
+    @server.tool()
+    def commission(commission_id: UUID) -> dict:
+        """Read a commission's current brief, draft, evidence, feedback and revision."""
+        return client.request(f"{prefix}/{commission_id}")
+
+    @server.tool()
+    def writing_guide() -> str:
+        """Read Scout's editorial guide, format examples, rubric and field notes."""
+        files = ["research/editorial-style.md", "lib/rubric.js", "research/field-notes.md"]
+        return "\n\n".join((REPO / f).read_text() for f in files)
+
+    if role == "writer":
+        @server.tool()
+        def submit_draft(commission_id: UUID, revision: int, article: dict, evidence: str) -> dict:
+            """Submit an assigned draft. Article keys are title, summary, category, date, games (slugs), body ('## Heading' sections), sources ('Label | https://...' lines), and ratings for Reviews. Evidence records checks and source dates."""
+            return client.request(f"{prefix}/{commission_id}/draft", {
+                "revision": revision, "article": article, "evidence": evidence,
+            })
+        return server
+
+    @server.tool()
+    def assign(slug: str, brief: str) -> dict:
+        """Commission one article or refresh with a specific reader decision, sources to verify and dated performance hypothesis."""
+        return client.request(prefix, {"slug": slug, "brief": brief})
+
+    @server.tool()
+    def decide(commission_id: UUID, revision: int, decision: Literal["publish", "revise", "reject"], feedback: str) -> dict:
+        """Return, reject, or approve and publish this exact submitted revision after independent review."""
+        return client.request(f"{prefix}/{commission_id}/decision", {
+            "revision": revision, "decision": decision, "feedback": feedback,
+        })
+
+    @server.tool()
+    def write_editorial_note(kind: Literal["outcome", "proposal"], finding: str, next_action: str, basis: str) -> dict:
+        """Save a private outcome or owner proposal with the observed metric window, comparison, and uncertainty. Proposals require the owner's separate approval before implementation."""
+        if any(not value.strip() or len(value) > 8000 for value in (finding, next_action, basis)):
+            raise ValueError("Supply nonempty notes under 8,000 characters per field.")
+        directory = profile / "scout-journal"
+        directory.mkdir(mode=0o700, exist_ok=True)
+        record = {"id": str(uuid4()), "date": datetime.now(timezone.utc).isoformat(),
+                  "kind": kind, "finding": finding, "next_action": next_action, "basis": basis}
+        with NamedTemporaryFile(mode="w", dir=directory, delete=False) as handle:
+            json.dump(record, handle)
+        os.replace(handle.name, directory / (record["date"].replace(":", "-") + "-" + record["id"] + ".json"))
+        return {"id": record["id"], "date": record["date"]}
+
+    @server.tool()
+    def recent_editorial_notes(limit: int = 12) -> dict:
+        """Read the latest private outcome notes and proposals before selecting another topic."""
+        if not 1 <= limit <= 50:
+            raise ValueError("Request 1 to 50 entries.")
+        files = sorted((profile / "scout-journal").glob("*.json"), reverse=True)
+        return {"entries": [json.loads(f.read_text()) for f in files[:limit]]}
+
+    @server.tool()
+    def pageviews(days: int = 28, cursor: str = "") -> dict:
+        """Read aggregate pageviews by page, date and source. Follow next_cursor with the same window."""
+        if not 1 <= days <= 90:
+            raise ValueError("Use a window from 1 to 90 days.")
+        params = {"days": days}
+        if cursor:
+            params["cursor"] = cursor
+        return client.request("/metrics?" + urlencode(params), metrics=True)
+
+    @server.tool()
+    def search_performance(days: int = 28) -> dict:
+        """Read Search Console's page impressions, clicks, CTR and mean position when connected."""
+        if not 1 <= days <= 90:
+            raise ValueError("Use a window from 1 to 90 days.")
+        settings = role_secrets(profile)
+        credential = settings.get("GOOGLE_APPLICATION_CREDENTIALS") or os.getenv("GOOGLE_APPLICATION_CREDENTIALS")
+        if not credential:
+            raise ValueError("Search Console access has not been configured.")
+        script = HERE / "search-console/report.mjs"
+        env = {**os.environ, "GOOGLE_APPLICATION_CREDENTIALS": credential}
+        args = ["node", str(script), "--days", str(days)]
+        if settings.get("SCOUT_GSC_PROPERTY"):
+            args.extend(["--property", settings["SCOUT_GSC_PROPERTY"]])
+        result = subprocess.run(args, capture_output=True, timeout=120, env=env)
+        if result.returncode:
+            raise ValueError("Search Console report unavailable. Check the property grant, reporting window and host configuration.")
+        return json.loads(result.stdout)
+
+    return server
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--role", required=True, choices=["editor", "writer"])
+    parser.add_argument("--profile", required=True, type=Path)
+    parser.add_argument("--origin", default=DEFAULT_SITE)
+    args = parser.parse_args()
+    client = SiteClient(args.origin, args.role, args.profile)
+    create_server(args.role, client, args.profile).run()

@@ -1,0 +1,2064 @@
+{
+  "games": [
+    {
+      "slug": "voyage",
+      "name": "Voyage",
+      "genre": "Campaign RPG",
+      "platform": "Web, iOS, Android",
+      "official": "https://voyage.io/",
+      "summary": "Voyage is Latitude’s AI game-master platform for solo and multiplayer campaigns. Its World Engine resolves checks and tracks character health, equipment and relationships as the narrator describes the outcome.",
+      "description": "Choose a published world or build one in Creator Studio. Public servers allow drop-in play. In private co-op, a human DM can speak for NPCs and intervene before a turn resolves. Character death can end a run for one hero while the rest of the world continues.",
+      "bestFor": "Players who want skill checks with consequences and groups who want an optional human DM.",
+      "tradeoff": "The narrator can embellish a player’s words. Checks and resource records are easier to trust than an NPC’s knowledge of a private conversation.",
+      "sources": [
+        {
+          "label": "Latitude’s dated press kit",
+          "url": "https://voyage.io/press"
+        },
+        {
+          "label": "Latitude’s open beta release notes",
+          "url": "https://voyage.io/releases/open-beta"
+        },
+        {
+          "label": "Arcanum RPGs’ extended Voyage play report",
+          "url": "https://arcanumrpgs.com/blog/voyage-review/"
+        },
+        {
+          "label": "A beta player describes contradictions on r/AIDungeon",
+          "url": "https://www.reddit.com/r/AIDungeon/comments/1tmkt3k/honest_feedback_after_trying_voyage_beta/"
+        },
+        {
+          "label": "Latitude | Current Voyage membership and starter Usage",
+          "url": "https://voyage.io/pricing"
+        }
+      ],
+      "playMode": "Solo, public multiplayer or private co-op with an optional human DM",
+      "accessSummary": "Public multiplayer and Scenarios are free. Solo Worlds use starter Usage or a subscription. In private co-op the host covers usage."
+    },
+    {
+      "slug": "deep-realms",
+      "name": "Deep Realms",
+      "genre": "Text adventure",
+      "platform": "Web",
+      "official": "https://www.deeprealms.io",
+      "summary": "Deep Realms is a browser-based fiction editor and solo text adventure platform. Write an opening, choose a gallery world or ask the AI to continue a passage already on the page.",
+      "description": "A world stores shared lore and can support separate stories. Each story has editable text, memory and writing instructions. Authors can add scripted choices and rules through the Python World Engine. Optional mods generate suggested actions and illustrations.",
+      "bestFor": "Solo writers who want editable prose and world authors who enjoy scripting particular game rules.",
+      "tradeoff": "A gallery world’s author decides how much the rules enforce. Extra generations, model selection and optional enhancements can increase credit use.",
+      "sources": [
+        {
+          "label": "Deep Realms getting-started tutorial",
+          "url": "https://www.deeprealms.io/tutorial"
+        },
+        {
+          "label": "Deep Realms World Engine reference",
+          "url": "https://www.deeprealms.io/tutorial/world-engine"
+        },
+        {
+          "label": "Arcanum RPGs’ November replay of Deep Realms",
+          "url": "https://arcanumrpgs.com/blog/deep-realms-review/"
+        },
+        {
+          "label": "Early player accounts and developer replies on r/textadventures",
+          "url": "https://www.reddit.com/r/textadventures/comments/12w5r8e"
+        },
+        {
+          "label": "Deep Realms | Public play controls and model settings",
+          "url": "https://www.deeprealms.io/play"
+        }
+      ],
+      "playMode": "Solo text adventures, collaborative writing with AI and world authoring",
+      "accessSummary": "The public Starter world can be tried signed out. Registration includes trial credits. Paid plans start at US$8 per month in the reviewed plan listing."
+    },
+    {
+      "slug": "isekai-zero",
+      "name": "Isekai Zero",
+      "genre": "Visual novel RPG",
+      "platform": "Web, iOS, Android",
+      "official": "https://www.isekaizero.ai/",
+      "summary": "Isekai Zero is a solo roleplaying platform for playing and publishing character-driven storylines in a browser or mobile app.",
+      "description": "Choose a storyline and a persona, then enter dialogue or an action. Message controls let you revise a reply, try another branch and keep the original chat. Editable chapter and arc summaries reduce the history carried forward. Visual Novel Mode adds portraits, backgrounds and optional generated narration. The controls and artwork a creator supplies can make two storylines feel quite different.",
+      "bestFor": "Solo players who want a prepared cast, alternate story paths and illustrated dialogue.",
+      "tradeoff": "The storyline supplies the premise and mechanics. Model choice, chat length and media settings affect what it costs to continue.",
+      "sources": [
+        {
+          "label": "Isekai Zero’s chat controls explained",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/chat-basics-how-to-chat-as-a-beginner"
+        },
+        {
+          "label": "Isekai Zero on chapters and arcs",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/summarization-and-arc"
+        },
+        {
+          "label": "Arcanum RPGs’ Isekai Zero play report",
+          "url": "https://arcanumrpgs.com/blog/isekai-zero-review/"
+        },
+        {
+          "label": "Google Play listing and Isekai Zero player reviews",
+          "url": "https://play.google.com/store/apps/details?id=com.isekai.world&hl=en&gl=US"
+        },
+        {
+          "label": "Apple’s listing and player reviews for Isekai Zero",
+          "url": "https://apps.apple.com/us/app/isekai-zero-anime-story-games/id6748359707"
+        }
+      ],
+      "playMode": "Solo storyline chats with text, narration and visual novel options",
+      "accessSummary": "Free models and earned Mana are available. Premium model access uses Arcane, and generated images and voice can carry separate charges."
+    },
+    {
+      "slug": "infinite-worlds",
+      "name": "Infinite Worlds",
+      "genre": "Interactive fiction",
+      "platform": "Web",
+      "official": "https://infiniteworlds.app/",
+      "summary": "Infinite Worlds is a solo browser RPG that lets you play a community world, generate a setting or build an adventure in its world editor.",
+      "description": "Choose a suggested action or type your own. The storyteller uses world instructions, recent turns and a summary to generate the outcome. Authors can add characters, skills, numeric or structured trackers, and event triggers. Storyteller Mode lets a player inspect or repair the running design. Each run takes its own copy of the world.",
+      "bestFor": "Solo players who want to adapt a published setting and authors who want to build game rules around free-text actions.",
+      "tradeoff": "Context, generated output and model selection affect credit use. Authors have to maintain exact rules and repair running games separately from published updates.",
+      "sources": [
+        {
+          "label": "Infinite Worlds by Friendly Fox Games",
+          "url": "https://infiniteworlds.app/"
+        },
+        {
+          "label": "Community wiki on how Infinite Worlds processes a turn",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/How_Infinite_Worlds_works"
+        },
+        {
+          "label": "The Infinite Worlds player and creator FAQ",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Frequently_Asked_Questions"
+        },
+        {
+          "label": "Decrypt’s launch interview with the developer",
+          "url": "https://decrypt.co/217340/infinite-worlds-generative-ai-text-adventure-game"
+        },
+        {
+          "label": "Players compare long-running worlds on r/InfiniteWorlds",
+          "url": "https://www.reddit.com/r/InfiniteWorlds/comments/1tt0ji3/how_well_does_this_game_work/"
+        }
+      ],
+      "playMode": "Solo browser play with publishable community worlds",
+      "accessSummary": "Registered accounts receive limited daily free turns. Purchased credits fund additional play at a cost that varies by world and model."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "voyage-review",
+      "title": "Voyage review: persistent RPG rules make private co-op worth playing",
+      "category": "Review",
+      "summary": "Voyage is my pick for players who want a shared campaign where failure sticks. Its World Engine, multiplayer and human DM seat justify a closer look. Exact dialogue, inventory reliability and the cost of premium play are the main reservations.",
+      "date": "2026-12-01",
+      "games": [
+        "voyage"
+      ],
+      "sections": [
+        {
+          "heading": "The World Engine resolves a move before the narrator describes it",
+          "paragraphs": [
+            "Voyage accepts ordinary language but gives it a different job from the prose box in AI Dungeon. The input describes an attempt. Character stats, equipment and the state of the encounter help decide what happens, then the narrator turns the result into a scene. That order is the most persuasive reason to choose Voyage. It lets players propose an unexpected solution without giving the best writer at the table the power to declare it successful.",
+            "Damage resistance and positioning can change the value of an action. Preparing a character therefore pays off beyond the descriptive opening: a skill that improves the chance of success remains relevant when another player takes over the conversation. The interface could expose more of the arithmetic. A difficulty label and a pass or fail let an encounter move briskly, but make it harder to judge how much a change of equipment actually helped."
+          ]
+        },
+        {
+          "heading": "World history survives character death, but equipment records can slip",
+          "paragraphs": [
+            "Health and death belong to the World Engine. A defeated character can be lost permanently, while the campaign continues with the state left behind. A new protagonist can enter an existing world instead of making everybody start over. The Journal and Recaps also help a player resume after a break. This makes Voyage an unusually good fit for a group whose lineup can change over the course of a campaign.",
+            "Persistence is not the same as a perfect record. Longer play accounts describe equipped items occasionally misbehaving even when a party’s broader history remained coherent. If an ability looks wrong, compare the equipment record and the narrated outcome before spending another turn. I would trust Voyage to carry a meaningful defeat forward earlier than I would trust every piece of equipment to be exactly where the text last put it."
+          ]
+        },
+        {
+          "heading": "Distinct NPC voices support long play, but secrecy and precise dialogue can slip",
+          "paragraphs": [
+            "Companions can keep their personalities over a stretch of play and disagree with what the player wants. That gives relationship tracking a point. Winning someone over can matter on the next visit. The less dependable part is information ownership: an NPC may appear to know about a conversation they did not witness. The world can remember a detail correctly and still hand it to the wrong person. A campaign built on political secrets exposes that weakness sooner than a party expedition does.",
+            "The player has considerable freedom to leave a quest or approach it from another direction. The narrator is less disciplined about leaving the player’s exact words alone. Cleaning up an awkward line, adding a gesture or reading a lie as sincere can change the turn. For a human DM, this is a good reason to step in before resolution. Restoring what a player actually said keeps the original difficulty of their attempt intact."
+          ]
+        },
+        {
+          "heading": "Private co-op adds a human DM, while Studio stays within Voyage’s ruleset",
+          "paragraphs": [
+            "Public servers let people join a game already running. A private game gives a regular group its own world, with usage covered by the host. DM Mode lets one participant guide the scene, speak or act through other characters, and intervene before a turn resolves. A traditional GM can take responsibility for an important exchange while leaving routine narration and world bookkeeping to the game.",
+            "Creator Studio builds settings through conversation and lets authors define locations, characters and quests. Its limits show up when an author wants an entirely different ruleset. A resource bar can be repurposed for a custom balance, but doing so requires working within the game’s existing systems. That distinction explains our higher score for Voyage’s particular appeal than for mechanical depth. I’d seek it out for a shared, persistent table. A designer who wants to write an independent referee has a different job in mind."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which part of Voyage handles each part of a campaign?",
+            "columns": [
+              "Control or system",
+              "Best use",
+              "Watch for"
+            ],
+            "rows": [
+              [
+                "World Engine",
+                "Resolve checks and maintain character state",
+                "Equipment records can still need scrutiny."
+              ],
+              [
+                "Creator Studio",
+                "Build and revise a world before play",
+                "Custom mechanics must fit supported systems."
+              ],
+              [
+                "DM Mode",
+                "Guide a live scene or speak for an NPC",
+                "Agree on who may intervene before resolution."
+              ],
+              [
+                "Journal and Recaps",
+                "Resume a campaign after time away",
+                "Check crucial private details against the original exchange."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Visual Novel Mode makes combat results easier to follow",
+          "paragraphs": [
+            "The game can put a character on screen when they speak, set the exchange against location art and show damage or changes in health against the combatant. That is a useful presentation change for readers who lose track of who did what in a long paragraph. The number is attached to the person it affects. Captions help a reader connect a line of dialogue to its speaker.",
+            "For players who plan turns by counting squares, there is a limit. The pictures illustrate the action and character positions matter to the engine, but the scene does not offer a conventional tactical grid. I’d turn the visual mode on to read a fight, not buy a subscription on the assumption that Voyage doubles as a full virtual tabletop."
+          ]
+        },
+        {
+          "heading": "Try public multiplayer or starter Usage before paying for premium features",
+          "paragraphs": [
+            "Latitude now lists public multiplayer and Scenarios as free. A solo World draws on starter Usage unless the account has an appropriate subscription. Some accounts get daily top-ups, as shown in their Usage menu. Eligible paid plans include unlimited core play and a separate allowance for premium features such as voice narration and stronger story engines. The US App Store lists Voyage Journey at US$14.99 among its purchase options. Check the term and currency at checkout.",
+            "For a solo player uncertain about the referee, an ordinary check and a return to a previous location are better trial activities than generating several new worlds. For a group, the deciding test is whether a guest can join the intended private game and the host likes the settings they will be funding. If those conditions are met, Voyage offers something more substantial than another attractive first paragraph."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude’s dated press kit",
+          "url": "https://voyage.io/press"
+        },
+        {
+          "label": "Arcanum RPGs’ extended Voyage play report",
+          "url": "https://arcanumrpgs.com/blog/voyage-review/"
+        },
+        {
+          "label": "A beta player describes contradictions on r/AIDungeon",
+          "url": "https://www.reddit.com/r/AIDungeon/comments/1tmkt3k/honest_feedback_after_trying_voyage_beta/"
+        },
+        {
+          "label": "Voyage players on the App Store",
+          "url": "https://apps.apple.com/us/app/voyage-ai-rpg-platform/id6760365760?platform=iphone&see-all=reviews"
+        },
+        {
+          "label": "Latitude’s open beta release notes",
+          "url": "https://voyage.io/releases/open-beta"
+        },
+        {
+          "label": "Android player accounts and Voyage’s current feature listing",
+          "url": "https://play.google.com/store/apps/details?id=io.voyage&hl=en&gl=US"
+        },
+        {
+          "label": "Arcanum’s combat and permadeath play notes",
+          "url": "https://arcanumrpgs.com/blog/voyage-permadeath/"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/voyage-vs-ai-dungeon/",
+          "label": "How Latitude’s two roleplaying platforms differ in play"
+        },
+        {
+          "label": "Latitude | Voyage pricing and account options",
+          "url": "https://voyage.io/pricing"
+        },
+        {
+          "label": "Apple | US Voyage subscription and purchase listings",
+          "url": "https://apps.apple.com/us/app/voyage-ai-rpg-platform/id6760365760"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4,
+          "reason": "Health, inventory and relationships belong to a persistent world that survives a hero’s death. Equipment records can still disagree with what the story says you have."
+        },
+        "npc": {
+          "score": 4,
+          "reason": "Companions can keep distinctive voices and loyalties across encounters and resist pressure to agree with the player. An NPC occasionally reacting to a private conversation they missed makes intrigue less convincing."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "You can abandon a quest or try a solution the author never wrote. The narrator occasionally tidies a line of dialogue or adds a gesture, which can change the meaning of a bluff."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Skills, positioning, equipment and damage resistances give preparation several ways to pay off. Studio can build worlds around those systems, but a custom economy can require borrowing a resource bar."
+        },
+        "fairness": {
+          "score": 4,
+          "reason": "The engine resolves checks independently of how persuasively you describe success, and a lost fight can cost the character. The difficulty label does not always reveal enough about a failed roll to explain the odds."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Visual Novel Mode places speakers against location art and attaches damage and health changes to the combatants. It makes a crowded turn easier to read, although the scene is a less precise aid to positioning than a battle grid."
+        },
+        "access": {
+          "score": 5,
+          "reason": "Public servers and Scenarios offer free entry. Solo Worlds draw on starter Usage, and a private host covers any premium usage for the group."
+        },
+        "xFactor": {
+          "score": 4.5,
+          "reason": "AI Dungeon covers open-ended improvisation. Voyage is the better fit when friends want a persistent shared world and one of them wants the human DM seat."
+        }
+      }
+    },
+    {
+      "slug": "deep-realms-review",
+      "title": "Deep Realms review: a capable fiction editor for players who want to build their own rules",
+      "category": "Review",
+      "summary": "Deep Realms suits solo writers who want control over the page and world authors who want to script mechanics. Its memory and editing tools are more dependable than an unmodified narrator’s rulings. Start with the public Starter world before committing to a credit plan.",
+      "date": "2026-12-01",
+      "games": [
+        "deep-realms"
+      ],
+      "sections": [
+        {
+          "heading": "Deep Realms lets the player write, act or simply ask for another passage",
+          "paragraphs": [
+            "Deep Realms gives a player three useful ways to continue. Supply an action, edit the existing story directly or ask for a continuation without adding anything. That last choice is particularly good for collaborative fiction. A scene can develop until you have a reason to interrupt it. If only a sentence went wrong, you can change the wording instead of spending a generation trying to get another version of the whole passage.",
+            "The gallery matters because Deep Realms is both a writing environment and a place to play other people’s worlds. A reader looking for immediate play can start in a world someone has already prepared. A writer can create a world with shared lore and run separate stories in it. The game makes a better purchase when both uses appeal. Someone who wants to play one professionally balanced ruleset is buying a set of tools they may rarely use."
+          ]
+        },
+        {
+          "heading": "The narrator respected our location choice but supplied an action we hadn’t chosen",
+          "paragraphs": [
+            "On the public Play page, our team tried two turns in the signed-out desktop Starter world. The model was Aion-RP 3.0 (Mini), with Automatic Memory on and Adventure Mode off. We kept the curtains closed and asked the visitor at the door what they had seen. The generated reply respected the closed curtains and introduced floating islands. It also made the protagonist curious and moved them toward the visitor.",
+            "On the second turn we said we would stay inside and asked which island was nearest. The visitor named Veridia and described its glowing moss and waterfalls. The protagonist stayed indoors. Our question brought up the islands again, so the exchange shows that the narrator could continue that topic. It leaves unaided recall untested. The first reply gives clearer evidence about player control. It supplied our protagonist’s feelings and movement even as it respected our decision to keep the curtains closed."
+          ]
+        },
+        {
+          "heading": "Shared lore, per-story memory and style instructions have separate fields",
+          "paragraphs": [
+            "A world can have facts that several stories share. Put its setting and recurring people in World Lore. Keep an individual story’s current state in its Memory Section and use the Author’s Note for a direction about the writing. Maintaining a series becomes easier once these jobs are separated. Changing a description that every run shares has different consequences from recording a promise in one run.",
+            "Automatic Memory can reduce the amount a player has to record. The editor warns that automatic memories affect the room available for manual notes as the story grows. Some models offer Memory Boost. I would look for an obsolete entry before paying to extend the window: more room for two conflicting descriptions still leaves a conflict. Character instructions can keep a voice recognisable, but a long campaign may need the author to record how an experience changed a relationship."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which Deep Realms control addresses the problem?",
+            "columns": [
+              "Problem",
+              "First control to inspect"
+            ],
+            "rows": [
+              [
+                "The narrator adds an unwanted action",
+                "Edit the passage and consider Adventure Mode for future turns."
+              ],
+              [
+                "A fact belongs to every run",
+                "World Lore for the shared setting."
+              ],
+              [
+                "Only one story has advanced a relationship",
+                "Memory Section in that story."
+              ],
+              [
+                "Prose keeps adopting the wrong tone",
+                "Author’s Note and the example set by the story opening."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Python makes custom mechanics possible. The world author has to supply them",
+          "paragraphs": [
+            "The World Engine runs Python before or after a continuation. A creator can provide a choice with a defined action, update a stored value and display the result. It also offers AI-assisted checks that interpret whether an event described in prose occurred. These are different foundations for a rule. Exact arithmetic can make a counter reliable while a vague event condition still spends it at the wrong moment.",
+            "This is the reason for the gap between the game’s mechanics and fairness scores. Deep Realms can support a stubborn rule that declines the same action twice. Opening a lightly scripted story gives the player no guarantee that a rule like that is in place. Before choosing a gallery game for the challenge, look for a visible resource, an explanation of how it changes and an actual consequence when it runs out. The World Engine reference shows the ceiling for a designer. The selected world determines the game you get tonight."
+          ]
+        },
+        {
+          "heading": "Illustrations add continuity of appearance at a variable cost",
+          "paragraphs": [
+            "Image Generation can illustrate the current story. The optional Visual Consistency mod helps maintain the appearance of people, locations and objects across pictures. That gives an illustrated serial a useful visual reference, provided the author wants the reader to compare one image with another. The platform warns that enabling consistency can substantially increase generation time and make the cost hard to calculate beforehand.",
+            "During ordinary play, prose and the authored choices carry most of the information. If positioning or possession determines the outcome, use the rules or a visible state field to establish it. An illustration is a poor authority for whether an object was actually spent. This makes the visual tools a useful addition for fiction, with less appeal for a group used to reading combat directly from a map."
+          ]
+        },
+        {
+          "heading": "The Starter world is free to try. Paid usage depends on model and settings",
+          "paragraphs": [
+            "The Starter world loaded without a login in our check. Registration adds trial credits. The plan listing reviewed for Deep Realms put Tier I at US$8 a month with 20,000 credits. At the listed 20-credit base cost for Aion-RP 3.0 (Mini), that allowance covers 1,000 generations before extras. A different model, refinement passes, repeated generations or retrieved lore changes the calculation. Check the model help on the play screen for the settings you will actually keep.",
+            "Deep Realms earns the extra learning time over a straightforward fiction editor when a writer wants to share playable worlds or implement a particular rule. For readers who mainly want a polished campaign and an independent referee, the authoring flexibility has to be weighed against the preparation somebody else must have done."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deep Realms getting-started tutorial",
+          "url": "https://www.deeprealms.io/tutorial"
+        },
+        {
+          "label": "Deep Realms World Engine reference",
+          "url": "https://www.deeprealms.io/tutorial/world-engine"
+        },
+        {
+          "label": "Arcanum RPGs’ November replay of Deep Realms",
+          "url": "https://arcanumrpgs.com/blog/deep-realms-review/"
+        },
+        {
+          "label": "Marcus Ryder’s Deep Realms review",
+          "url": "https://www.smutfinder.com/blog/deep-realms-ai-review"
+        },
+        {
+          "label": "Early player accounts and developer replies on r/textadventures",
+          "url": "https://www.reddit.com/r/textadventures/comments/12w5r8e"
+        },
+        {
+          "label": "Deep Realms play screen and settings help",
+          "url": "https://www.deeprealms.io/play"
+        },
+        {
+          "url": "https://www.deeprealms.io/tutorial/story_text_vs_world_lore",
+          "label": "Deep Realms on the fiction and lore supplied to each world"
+        },
+        {
+          "url": "https://docs.novelai.net/en/text/",
+          "label": "NovelAI’s writing and text adventure tools"
+        },
+        {
+          "label": "Deep Realms | Shared worlds and separate stories",
+          "url": "https://www.deeprealms.io/worlds"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "Shared lore and per-story memory give you somewhere to correct a contradiction. Our two-turn check stayed consistent with a follow-up that repeated the topic, so it leaves unaided recall untested."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "Lore and conditional character instructions help maintain a recurring speaker’s interests. Lasting changes of loyalty can require updates from the author."
+        },
+        "agency": {
+          "score": 3,
+          "reason": "Free-form actions and direct passage edits leave plenty of ways out of a scene. In the Starter world, asking a question also made our character move toward the door and feel curious."
+        },
+        "mechanics": {
+          "score": 3,
+          "reason": "A creator can run Python around a turn to track supplies, offer choices or apply a custom rule. A player opening a lightly scripted story gets only the mechanics its author actually built."
+        },
+        "fairness": {
+          "score": 2.5,
+          "reason": "A defined action can trigger an exact state change. When a rule asks the model to infer whether an event happened, the ruling depends on its reading of the passage."
+        },
+        "visuals": {
+          "score": 2.5,
+          "reason": "Optional scene illustrations and a visual-consistency mod can keep a recurring place recognisable. Images add generation time and cost, and the ordinary reading view gives little help judging tactical distance."
+        },
+        "access": {
+          "score": 3.5,
+          "reason": "Registration includes trial credits. The entry plan costs US$8 per month in the reviewed listing. The amount of play those credits buy depends on the chosen model."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "NovelAI handles revision well. Deep Realms is especially valuable to a writer who also wants to publish a playable world with scripted choices."
+        }
+      }
+    },
+    {
+      "slug": "isekai-zero-review",
+      "title": "Isekai Zero review: strong cast-led stories, editable memory and uneven RPG rules",
+      "category": "Review",
+      "summary": "Choose Isekai Zero for solo roleplay with an established cast, alternate timelines and unusually accessible memory controls. Its best storylines make good use of dice and tracked resources. Other creators leave much more to the narrator, and generated media adds to the price of a long chat.",
+      "date": "2026-12-01",
+      "games": [
+        "isekai-zero"
+      ],
+      "sections": [
+        {
+          "heading": "A creator’s storyline gives the player a role and an ensemble from the outset",
+          "paragraphs": [
+            "In Isekai Zero the unit you browse is a storyline. Its author supplies a premise, an opening and a cast. You choose or edit a persona before beginning. The advantage over a blank writing screen is immediate: somebody has decided who else is present and what the conversation is about. It suits someone who wants to respond in character without first doing the work of a game master.",
+            "That preparation also has a cost. A storyline can keep bringing its original cast and plot back into focus after the player has moved away. I would choose the cast as carefully as the genre. A world with three people you want to hear from again can have more staying power than a grand premise whose opening situation you intend to abandon. A description promising tactical play should also say which rules the creator has enabled."
+          ]
+        },
+        {
+          "heading": "Editing, regenerating and branching give three different levels of control",
+          "paragraphs": [
+            "Tap a message to edit it or create a branching message. Editing is useful when the scene works apart from an incorrect detail. Redo is for another answer to the same input. A branch copies the chat through the selected message, so both versions can continue independently. Choose the last shared message before the decision if you want to preserve two genuinely different choices.",
+            "These controls allow a reader to intervene quite precisely. In ordinary play the narrator generally leaves the player’s dialogue and actions to them, and out-of-character instructions provide a place to clarify intent. The bigger restriction tends to be the storyline’s direction. Being able to write any response is a little less liberating when the same plot insists on making another appearance. Branching is most valuable when you already like the premise enough to explore more of it."
+          ]
+        },
+        {
+          "heading": "Editable chapters make memory easier to repair than character development",
+          "paragraphs": [
+            "Long chats can be condensed into chapters of twenty messages and, once ten chapters exist, into a larger arc. The player can inspect and edit a chapter summary. This is a material advantage over a narrator that silently compresses history. A missing motive can be restored in the summary that future scenes draw on. Correcting only the latest reply may leave the original omission in place.",
+            "It is also why our score for continuity exceeds the score for NPC behavior. Knowing what a character went through does not guarantee their personality changes in response. The cast can make decisions consistent with its original, sometimes conflicting motives. A major setback may nevertheless leave someone sounding much as they did in the opening. A short note describing how the character now behaves gives the narrator something it can use. It asks for occasional editorial involvement from the player."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Choose an Isekai Zero repair by how far the problem reaches",
+            "columns": [
+              "What went wrong",
+              "What to change"
+            ],
+            "rows": [
+              [
+                "One response misstates a detail",
+                "Edit the affected message."
+              ],
+              [
+                "The next reply misunderstands your direction",
+                "Redo with clearer guidance or use an out-of-character instruction."
+              ],
+              [
+                "An older event lost its significance",
+                "Open the relevant chapter and edit its summary."
+              ],
+              [
+                "You want to keep a different outcome",
+                "Branch from the last message shared by both versions."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dungeon Mind can enforce checks, but the storyline defines the economy",
+          "paragraphs": [
+            "Worlds using Dungeon Mind can support visible dice, health, skills, conditions and creator-defined trackers. A resource with a real update rule is more useful than a quantity mentioned only in dialogue. It can change the next decision and lets the player check whether the consequences of the previous turn were applied. A character sheet also gives newcomers some idea what their persona is capable of before they try an action.",
+            "The catalogue has no universal standard for how much of this a creator must use. In less constrained worlds an asserted possession or purchase can pass straight into the story. Other worlds can enforce a balance or reject a stat change. That spread explains the relatively modest fairness rating alongside a stronger score for mechanical options. I’d check what the character sheet and trackers actually display before investing in a storyline primarily for its challenge."
+          ]
+        },
+        {
+          "heading": "Visual Novel Mode matches a recurring cast to portraits and backgrounds",
+          "paragraphs": [
+            "A storyline can be read as plain chat or in a format such as Light Novel Mode, which adds illustrations at selected moments. Visual Novel Mode can place foreground portraits against location backgrounds, with optional changes of expression and narration. Creator-supplied art and captions help the system select appropriate assets. A good set of portraits makes a multi-speaker scene easier to follow without requiring a new image for every line.",
+            "An incorrect caption or a missing portrait can make the visual version less coherent than the text. Automatic background and character generation can fill the gap, at additional cost. Before enabling every option, look at the assets already supplied in the storyline you chose. For a reader who wants a recognisable cast across chapters, that individual author’s preparation matters at least as much as the list of available modes."
+          ]
+        },
+        {
+          "heading": "Free models use no paid Arcane. Premium chat costs vary by message",
+          "paragraphs": [
+            "Isekai Zero offers free model access and earned Mana for eligible options. Paid Arcane is available for premium use. The published base conversion is 100 Arcane per US dollar, with checkout fees varying by channel. The price of a message depends on its model, context and output. Usage Details shows the charge for an individual message, so there is little reason to estimate a long conversation from its shortest opening reply.",
+            "Paying makes sense for the particular serial and presentation you enjoy. Sample the model, check a chapter and inspect a representative message before buying more Arcane. Someone who wants to meet friends in a single live campaign will get less out of these tools than a solo reader who enjoys returning to a cast and keeping more than one ending."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Isekai Zero’s chat controls explained",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/chat-basics-how-to-chat-as-a-beginner"
+        },
+        {
+          "label": "Isekai Zero on chapters and arcs",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/summarization-and-arc"
+        },
+        {
+          "label": "Arcanum RPGs’ Isekai Zero play report",
+          "url": "https://arcanumrpgs.com/blog/isekai-zero-review/"
+        },
+        {
+          "label": "DreamGen’s multi-scenario play report",
+          "url": "https://dreamgen.com/blog/articles/isekai-zero-review"
+        },
+        {
+          "label": "Google Play listing and Isekai Zero player reviews",
+          "url": "https://play.google.com/store/apps/details?id=com.isekai.world&hl=en&gl=US"
+        },
+        {
+          "label": "Isekai Zero’s explanation of tokens and usage",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/what-are-tokens"
+        },
+        {
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/how-to-get-your-storyline-ready-for-visual-novel-mode",
+          "label": "Isekai Zero on foreground art, location backgrounds and caption matching"
+        },
+        {
+          "url": "https://www.isekaizero.ai/Blog/ai-rpg",
+          "label": "Isekai Zero on visible dice, character sheets and creator-written campaigns"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/ai-dungeon-vs-isekai-zero/",
+          "label": "AI Dungeon and Isekai Zero compared as long-running stories"
+        },
+        {
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/mana-credits-and-arcane-credits",
+          "label": "Isekai Zero’s guide to free Mana and paid Arcane"
+        },
+        {
+          "label": "Isekai Zero | Published pricing, store fees and message costs",
+          "url": "https://docs.isekaizero.ai/books/transparency/page/transparent-pricing"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 4.5,
+          "reason": "You can inspect a chapter, repair a missing motive and carry the correction into a longer arc. Compressing a second time still calls for a reader who remembers which detail mattered."
+        },
+        "npc": {
+          "score": 3.5,
+          "reason": "An authored cast can hold competing motives across scenes. Its starting personalities may persist through major setbacks unless the player updates the story’s guidance."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "Branching lets you keep incompatible decisions, and ordinary play generally leaves your dialogue and actions to you. A storyline can keep bringing back the cast and plot you tried to leave."
+        },
+        "mechanics": {
+          "score": 3.5,
+          "reason": "Dungeon Mind worlds can give you dice, conditions, health, skills and a ledger of tracked stats. How many of those systems affect a decision depends on the storyline."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "Visible dice and explicit trackers support consistent rulings in Dungeon Mind worlds. Storylines that leave inventory in prose can accept a possession the player merely asserts."
+        },
+        "visuals": {
+          "score": 4.5,
+          "reason": "Light-novel illustrations punctuate the prose, while Visual Novel Mode can stage recurring speakers against caption-matched backgrounds. Recognisable expressions depend on the supplied or generated art, and a wrong caption can call up the wrong image."
+        },
+        "access": {
+          "score": 5,
+          "reason": "A free model or earned Mana can get a storyline started, and each message has a cost breakdown. A long history, premium model or generated image can change the bill."
+        },
+        "xFactor": {
+          "score": 4.5,
+          "reason": "AI Dungeon covers open-ended roleplay. Isekai Zero is easier to recommend when the attraction is a creator-written ensemble and the option to preserve different versions of its story."
+        }
+      }
+    },
+    {
+      "slug": "infinite-worlds-review",
+      "title": "Infinite Worlds review: a strong solo world builder with unusually editable campaigns",
+      "category": "Review",
+      "summary": "Infinite Worlds is worth playing if you want illustrated solo adventures and the tools to change how they work. Storyteller Mode and tracked state are substantial advantages for creators. Long-run consistency, variable credit costs and the possibility of spoilers make the choice less clear for a player who wants a completely hands-off GM.",
+      "date": "2026-12-01",
+      "games": [
+        "infinite-worlds"
+      ],
+      "sections": [
+        {
+          "heading": "The community library lets you play immediately or build a setting of your own",
+          "paragraphs": [
+            "Infinite Worlds is a browser adventure platform from Friendly Fox Games. There are example worlds, a community catalogue and a personal collection. A player can begin from an existing setting, while a creator can describe a new one and have the generator prepare initial instructions, skills and playable characters. Adjusting those defaults before release is often where an interesting idea becomes a playable game.",
+            "The ordinary turn is pleasantly simple. Read a passage and its illustration, choose a suggested move or enter your own action. Free text is a real improvement over a strict list of choices when the suggestions overlook something obvious. It does not guarantee every part of a complicated move lands as intended. A result can omit or change part of the player’s action, and a suggested next move can occasionally reveal information the character has not earned. Avoid treating the suggestions as an authoritative list of known facts."
+          ]
+        },
+        {
+          "heading": "Trackers and PawScript make precise mechanics possible in an individual world",
+          "paragraphs": [
+            "An author can define a tracker’s data type, initial value, visibility and update behavior. A number suits a balance or counter. Structured fields can represent several related pieces of information. Triggers and PawScript allow an author to change state through game logic, while other fields can be left for the storyteller to update. An elaborate author-built system and an unstructured adventure can therefore sit side by side in the same catalogue.",
+            "The score for mechanics is higher than our score for fairness because the editor supplies choices the creator must use well. A script can make a counter exact, but reliability suffers if the storyteller also rewrites that field. In a lightly authored world, the model may be the only judge of an asserted fact. Check what updates a resource and whether it can actually run out. That question tells a prospective player more than how many fields appear on the starting sheet."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Inspecting an Infinite Worlds game before committing to a long run",
+            "columns": [
+              "Feature",
+              "What it can tell you",
+              "What remains uncertain"
+            ],
+            "rows": [
+              [
+                "Tracked resources",
+                "Which values the creator considers important",
+                "Whether AI or a trigger updates each one correctly."
+              ],
+              [
+                "World instructions",
+                "The premise and expected style of play",
+                "How often a particular model follows them."
+              ],
+              [
+                "Illustration settings",
+                "How the author wants the game to look",
+                "Whether pictures stay consistent as names and clothing change."
+              ],
+              [
+                "A sample turn’s cost",
+                "The cost of that model and situation",
+                "The price of a later turn with more context or output."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Summaries support long runs, but a character’s aliases and motives need care",
+          "paragraphs": [
+            "The storyteller receives recent turns alongside a summary of earlier play and character information. A long-running game cannot rely on having every earlier sentence available verbatim. Meaning can drift when a summary keeps what happened and drops why it mattered. Players who like managing a setting get several ways to repair the damage. Players who want an invisible GM can find the need to supervise it tedious.",
+            "Character records have room for a brief profile, fuller details, secrets and alternative names. Aliases are worth filling in because a common name and a title can otherwise be treated as different people. A character who has two records can appear to have forgotten an established relationship even if both descriptions are plausible in isolation. Keep private details out of player-facing instructions and take care when viewing hidden output: learning a secret through the interface can spoil a story you otherwise wanted to discover."
+          ]
+        },
+        {
+          "heading": "Storyteller Mode edits the current game without automatically updating the original",
+          "paragraphs": [
+            "A player can enter Storyteller Mode to inspect hidden information, revise the current turn or give the next generation a direct instruction. The game also permits changes to the design of the instance in progress. This makes Infinite Worlds unusually attractive for someone testing a community setting or refining their own work while playing. You can investigate the turn that exposed a problem while its context is still available.",
+            "The main trap is choosing the wrong copy. Starting a game creates a working instance. Fixing the original world helps new players, while an existing run may still carry the earlier instructions. A correction in the live game likewise does not automatically repair the published design. Some changes, including edits to characters or the effects of triggers already fired, do not retrofit cleanly into an existing playthrough. Keep an authored copy and a test save identifiable, then verify the opening in a fresh game after a significant change."
+          ]
+        },
+        {
+          "heading": "A recurring character’s name helps keep illustrations consistent",
+          "paragraphs": [
+            "The game generates pictures alongside the prose, and creators can specify style and illustration subjects. Character appearance details can be retained between illustrations. The image model and the storyteller use different inputs, however. A name variation can lead to a different character description being used. Temporary changes of clothing or appearance may also carry into the wrong scene.",
+            "This works well as illustration for a solo reader and less well as a record of what is equipped or who a player has identified. If a change in appearance matters mechanically, the text and tracked state should carry that fact. A player can then enjoy the art even when a picture interprets a minor detail differently."
+          ]
+        },
+        {
+          "heading": "Free daily turns make sampling easy. A complex world can cost more to sustain",
+          "paragraphs": [
+            "Registered accounts receive a limited daily supply of free turns. Additional play uses credits, with costs affected by the selected model, instructions and output. Fields the player never sees may still be sent to a model. A world with long AI-visible trackers and a compact reply can cost more than the length of the visible paragraph suggests. Sample the actual world and model you intend to keep before pricing a campaign.",
+            "For a short, prepared story the extra editors may have little value. For someone who regularly thinks of ways to improve a community adventure while playing it, they are the deciding advantage. I would choose Infinite Worlds for the freedom to investigate and change a working game, and choose a more authored, less editable experience when preserving the mystery matters more."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Infinite Worlds by Friendly Fox Games",
+          "url": "https://infiniteworlds.app/"
+        },
+        {
+          "label": "Community wiki on how Infinite Worlds processes a turn",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/How_Infinite_Worlds_works"
+        },
+        {
+          "label": "The Infinite Worlds player and creator FAQ",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Frequently_Asked_Questions"
+        },
+        {
+          "label": "Arcanum RPGs’ Infinite Worlds research guide",
+          "url": "https://arcanumrpgs.com/blog/infinite-worlds/"
+        },
+        {
+          "label": "Decrypt’s launch interview with the developer",
+          "url": "https://decrypt.co/217340/infinite-worlds-generative-ai-text-adventure-game"
+        },
+        {
+          "label": "Players compare long-running worlds on r/InfiniteWorlds",
+          "url": "https://www.reddit.com/r/InfiniteWorlds/comments/1tt0ji3/how_well_does_this_game_work/"
+        },
+        {
+          "label": "A world creator reports repeated memory errors",
+          "url": "https://www.reddit.com/r/InfiniteWorlds/comments/1uxbd62/i_think_i_am_done/"
+        },
+        {
+          "label": "Lorelan’s October play comparison and test conditions",
+          "url": "https://lorelan.com/blog/lorelan-vs-infinite-worlds"
+        },
+        {
+          "label": "Infinite Worlds community reference for tracked items and update ownership",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Items_to_track"
+        },
+        {
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Other_characters",
+          "label": "Infinite Worlds community guide to NPC summaries, aliases and secrets"
+        },
+        {
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Illustration_Instructions",
+          "label": "Infinite Worlds community guide to illustration subjects and character appearance"
+        },
+        {
+          "label": "Infinite Worlds community wiki | Editing an active game in Storyteller Mode",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Storyteller_Mode"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "Recent turns, older summaries and tracked fields keep an adventure moving, and Storyteller Mode lets you repair the current run. An omitted motive can fade, and fixing a world template leaves older saves as they were."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "A creator can give an NPC a private motive, a brief profile and known aliases. An unlisted nickname can split one person into two records, undermining the relationship you thought you had built."
+        },
+        "agency": {
+          "score": 4,
+          "reason": "You can ignore suggested moves, type a new route and correct an outcome in Storyteller Mode. Narration can alter part of an action, and evidence on how often it invents the hero’s dialogue is limited."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Skills, typed trackers, triggers and PawScript allow an author to build exact counters alongside open-ended scenes. A world with only text instructions may use very little of that depth."
+        },
+        "fairness": {
+          "score": 3.5,
+          "reason": "Scripted updates can enforce a consistent balance, while a world that leaves possessions in prose relies on the narrator to reject unearned claims."
+        },
+        "visuals": {
+          "score": 3.5,
+          "reason": "Turn illustrations can carry a character’s look forward and let the author direct the subject. A changed name, an old outfit or two similar figures in one scene can break visual continuity."
+        },
+        "access": {
+          "score": 4,
+          "reason": "Registered players get a small daily supply of free turns. Once those run out, the credit cost depends on the model and the size of the world’s instructions, so an elaborate run is difficult to price in advance."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "Lorelan is a close substitute for a prepared solo story. Infinite Worlds stands out for players who want to inspect and change an editable community world during a run."
+        }
+      }
+    },
+    {
+      "slug": "voyage-multiplayer-table",
+      "title": "How to host a private Voyage campaign and invite your group",
+      "category": "Guide",
+      "summary": "Start a private game from the host’s account, choose the world and send its invitation to the other players. Only the host spends usage. Check that a guest has joined the same campaign and can act before spending time in Creator Studio.",
+      "date": "2026-12-01",
+      "games": [
+        "voyage"
+      ],
+      "sections": [
+        {
+          "heading": "Choose private co-op for a scheduled group and a public server for drop-in play",
+          "paragraphs": [
+            "Voyage has two routes into multiplayer. Latitude hosts public servers that people can join from the lobby, including games already in progress. This is the easiest introduction for someone who wants to observe a party or try multiplayer without arranging a group. The public game has its own ongoing history. Getting everyone into one public lobby does not give the organiser the same setup as starting a private campaign.",
+            "For a regular group, name a host and use private co-op. The host chooses the game and sends invitations. Guests do not need to purchase matching premium allowances. The open beta announcement described invitations for up to four players in private play. Verify the current lobby capacity before promising seats to a larger group, especially if a store listing quotes a multiplayer maximum without specifying the mode."
+          ]
+        },
+        {
+          "heading": "Have the host sign in, check Usage and select an existing world",
+          "paragraphs": [
+            "Open Voyage on the web or its iOS or Android app and sign in with the intended Latitude account. The host should check the Usage menu and the terms for private hosting on that account. The free public-server entitlement and the solo starter balance are different from a paid host’s private game. Premium narration and upgraded story engines can draw from a usage pool even on a plan with unlimited core play.",
+            "Choose an existing playable world for the first session unless the group’s actual objective is to test something you created. A published world gives the host a way to verify the lobby, invitations and shared campaign before adding any custom setup. Check its tone and game-master personality with the group. Character death can be permanent in the world, so the intended difficulty matters to people bringing a character they want to keep."
+          ]
+        },
+        {
+          "heading": "Send the private game invitation and verify one guest’s first turn",
+          "paragraphs": [
+            "Start the private server and send the generated invitation to the players. Ask one guest to follow it while signed into their own account. Have both people check the selected world and the scene they see. Two players independently launching the same published setting can have separate campaigns that begin with similar prose. Seeing a guest’s action in the host’s running scene is a stronger check than comparing titles.",
+            "If the guest lands in the public lobby or starts character creation for an unrelated fresh world, return to the invitation for the active private game. If the guest is prompted to fund premium play, confirm who created the session. In the documented private co-op arrangement the host pays the usage. A purchase by a guest is a poor first fix for a mismatched session."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "Verify a private Voyage setup before the group plays",
+            "items": [
+              "The host can identify the account covering usage and the selected private game.",
+              "A guest joined through the active game invitation and sees the same scene.",
+              "The host sees the guest’s action appear in the shared adventure.",
+              "The group knows whether a human will use DM Mode and what difficulty to expect."
+            ]
+          }
+        },
+        {
+          "heading": "Use DM Mode for live intervention and the Journal for the return visit",
+          "paragraphs": [
+            "A human DM can speak and act through NPCs, guide the scene and intervene before a turn resolves. Decide who wants that job. Being the person who covers usage does not mean every exchange needs human narration. Let the regular game master handle routine turns and use DM intervention when a player’s words or intended action have been materially misread.",
+            "Before leaving, give the game time to finish saving. On return, open the same campaign and check the Journal, Recap and current objective. If the party appears to have lost its progress, verify the host and world instance before launching another copy. This final check confirms the part that matters for a regular group: an invitation got everyone into the same game, and the next visit resumes that game’s history."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude’s open beta release notes",
+          "url": "https://voyage.io/releases/open-beta"
+        },
+        {
+          "label": "Latitude’s dated press kit",
+          "url": "https://voyage.io/press"
+        },
+        {
+          "label": "Voyage players on the App Store",
+          "url": "https://apps.apple.com/us/app/voyage-ai-rpg-platform/id6760365760?platform=iphone&see-all=reviews"
+        },
+        {
+          "label": "Latitude | Current hosting and Usage FAQ",
+          "url": "https://voyage.io/pricing"
+        },
+        {
+          "label": "Arcanum RPGs | Getting started, multiplayer and game-master selection",
+          "url": "https://arcanumrpgs.com/blog/voyage-guide/"
+        }
+      ]
+    },
+    {
+      "slug": "voyage-open-beta-recap",
+      "title": "Voyage opened public multiplayer and private co-op to a wider audience in August 2026",
+      "category": "News",
+      "summary": "Latitude opened Voyage on the web, iOS and Android on August 26, 2026, removing the waitlist and invite-code requirement. The release separated free public multiplayer from limited free solo play and gave private groups a host-funded way to play together.",
+      "date": "2026-12-01",
+      "games": [
+        "voyage"
+      ],
+      "sections": [
+        {
+          "heading": "The August release removed the access requirement from April’s expanded beta",
+          "paragraphs": [
+            "Latitude announced Voyage in expanded beta on April 21, 2026. That announcement introduced the World Engine, custom worlds and character progression, but did not yet give every interested player immediate access. On August 26 the open beta removed the gate. Players could sign in on the web or use the iOS and Android apps without finding a beta code.",
+            "There are now two different things someone might call a Voyage invitation. The old beta code controlled access to the platform. A private game invitation still directs a guest to a particular group’s campaign. Readers following early coverage can discard the first requirement and will still need the host’s invitation for the second."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "What changed during Voyage’s 2026 rollout",
+            "columns": [
+              "Date",
+              "Change",
+              "Who it affected"
+            ],
+            "rows": [
+              [
+                "April 21",
+                "Latitude announced expanded beta access.",
+                "Prospective players following a restricted release."
+              ],
+              [
+                "August 18",
+                "Studio opened to every creator.",
+                "Authors preparing and sharing worlds."
+              ],
+              [
+                "August 26",
+                "Open beta arrived on web, iOS and Android.",
+                "Players joining without a waitlist or platform invite code."
+              ],
+              [
+                "September 10",
+                "Latitude announced access to the Creator API.",
+                "Creators wanting external tools to work on their worlds."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Public servers and private co-op offered different ways to bring friends",
+          "paragraphs": [
+            "The open-beta notes described publicly hosted servers that stay open as people come and go. Players could start together or join an adventure already in progress. The free solo offering was framed as a limited-usage demo. A long evening on a public server therefore told a prospective buyer relatively little about how long an individual solo World could continue on its starting allowance.",
+            "Private co-op gave a group a persistent campaign with usage on the host’s account. DM Mode allowed a participant to guide the scene, speak through NPCs or intervene before resolution. For an existing tabletop group, the practical change was that one person could handle the plan and the rest could join as guests. There was no reason for everyone to buy the same subscription merely to see whether they enjoyed the format."
+          ]
+        },
+        {
+          "heading": "Unlimited core play left voice, stronger models and Studio AI on a usage meter",
+          "paragraphs": [
+            "The release introduced plans that paired unlimited core play with a pool for premium options. Latitude named voice narration, stronger story engines and Studio AI as examples. These were separate purchasing decisions. A regular group might play frequently within its core allowance and still want to budget for one premium option that it enables on most turns.",
+            "The current pricing FAQ gives a more precise account of free access than the launch-day announcement. It lists public multiplayer and Scenarios as free. Starter Usage applies to solo play and premium features, and the Usage menu shows whether a particular account receives daily top-ups. Check that menu and the term offered at checkout before buying. The August release establishes when access opened, while the current account determines the remaining allowance."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch’s report from the April reveal",
+          "url": "https://techcrunch.com/2026/04/21/voyage-is-an-ai-rpg-platform-for-creating-custom-gaming-worlds-with-ai-generated-npc-interactions/"
+        },
+        {
+          "label": "Latitude’s open beta release notes",
+          "url": "https://voyage.io/releases/open-beta"
+        },
+        {
+          "label": "Latitude’s dated press kit",
+          "url": "https://voyage.io/press"
+        },
+        {
+          "label": "Google Play listing and Android player reviews",
+          "url": "https://play.google.com/store/apps/details?id=io.voyage&hl=en&gl=US"
+        },
+        {
+          "label": "Latitude’s August 26 press announcement",
+          "url": "https://latitude.io/press"
+        },
+        {
+          "label": "Latitude | Current membership and account-specific starter Usage",
+          "url": "https://voyage.io/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "voyage-character-legacy",
+      "title": "Voyage permadeath ends a character’s run while the campaign continues",
+      "category": "Feature",
+      "summary": "Voyage can keep a world running after a player character dies. That single design choice changes what a failed fight costs, what a returning group needs to recover and why saving a reusable character is different from reversing a death.",
+      "date": "2026-12-01",
+      "games": [
+        "voyage"
+      ],
+      "sections": [
+        {
+          "heading": "Death is a game-state change with consequences beyond one reply",
+          "paragraphs": [
+            "A generative narrator can describe the death of a character and then continue as though the character survived. Voyage treats death as part of the state maintained by its World Engine. Checks run against character stats, combat affects health and positioning, and a lost character can be replaced in the existing world. A persuasive description after the result is a poor substitute for a different decision before the encounter.",
+            "That gives retreat and preparation lasting value. Even players who enjoy difficult games may want a forgiving game-master personality while learning how damage types and skill checks work. Difficulty affects the circumstances in which characters are tested. Before a private group commits to a long game, it is worth establishing that the players are comfortable with the consequences of the selected tone."
+          ]
+        },
+        {
+          "heading": "Replacing a character preserves world history without guaranteeing their successor the same knowledge",
+          "paragraphs": [
+            "The important unit of continuity is the world. Players can return to places affected by the previous character’s actions, with earlier relationships and quest outcomes still relevant. This is more interesting than a simple lost-progress penalty. It allows failure to produce a new position from which the campaign can continue, even when the party cannot recover the original hero.",
+            "A successor’s personal knowledge needs more care. An entry in a campaign history establishes that something happened. It does not establish that the new character saw it happen, owns what the previous character carried or enjoys exactly the same standing with an NPC. This is one of the places where a human DM earns their keep. They can separate a public change in the world from information only a previous party member possessed before the next turn resolves."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Three kinds of persistence in Voyage",
+            "columns": [
+              "Record",
+              "What it preserves",
+              "Practical limit"
+            ],
+            "rows": [
+              [
+                "World state",
+                "Consequences already established in the campaign.",
+                "An incoming character does not automatically have a predecessor’s point of view."
+              ],
+              [
+                "Journal and Recaps",
+                "A way for players to reconstruct the party’s history.",
+                "A recap can omit a detail or make a private fact look public."
+              ],
+              [
+                "Reusable character",
+                "A character setup you can take into another world.",
+                "Reusing the setup does not undo a death in the original campaign."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A reusable character is a starting point for another world",
+          "paragraphs": [
+            "Voyage allows a character setup to be saved for use elsewhere. That is valuable for someone who likes playing a familiar persona in different settings. The new world has its own history. Reusing the description does not transfer the original campaign’s entire record or establish that a fatal outcome in that campaign was reversed.",
+            "Choose between reusing a setup and continuing a world according to what mattered about the run. A player primarily attached to the character concept can take it into a fresh setting. A group invested in the accumulated consequences can resume with a replacement. A group in which people want both should make the distinction explicit before somebody restarts a world that everyone else was expecting to revisit."
+          ]
+        },
+        {
+          "heading": "Check the saved world before treating missing progress as character loss",
+          "paragraphs": [
+            "A defeated character and a campaign that has not finished loading are different problems. The open-beta release included work on saving, loading and recovery. Let a save complete and return to the intended world and account. Use the Journal, current objective and party state to establish whether a death was resolved in play or whether the wrong instance has been opened.",
+            "For a regular group, the appeal of this model depends on accepting that the game may retain an outcome nobody would have written voluntarily. If everyone expects to keep one hero indefinitely, tune the game-master personality accordingly or pick a platform that treats outcomes as editable story text. Voyage is at its most interesting for players who value resuming the consequences even when they have to leave the character behind."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arcanum RPGs on combat and character death",
+          "url": "https://arcanumrpgs.com/blog/voyage-permadeath/"
+        },
+        {
+          "label": "Latitude’s dated press kit",
+          "url": "https://voyage.io/press"
+        },
+        {
+          "label": "Arcanum RPGs’ extended Voyage play report",
+          "url": "https://arcanumrpgs.com/blog/voyage-review/"
+        },
+        {
+          "label": "Latitude | Open beta, return-to-game and character updates",
+          "url": "https://voyage.io/releases/open-beta"
+        }
+      ]
+    },
+    {
+      "slug": "voyage-or-isekai-zero",
+      "title": "Voyage vs Isekai Zero: shared RPG campaigns or editable solo storylines?",
+      "category": "Comparison",
+      "summary": "Choose Voyage for private co-op, a human DM seat and a referee that carries a ruling into the next turn. Choose Isekai Zero for solo character stories with editable summaries, alternate timelines and several reading modes. Both support open-ended input, but they give the player very different authority over the result.",
+      "date": "2026-12-01",
+      "games": [
+        "voyage",
+        "isekai-zero"
+      ],
+      "sections": [
+        {
+          "heading": "Voyage gives friends one shared campaign. Isekai Zero gives a reader multiple timelines",
+          "paragraphs": [
+            "Voyage is the stronger choice when several people want to inhabit the same world and agree that a difficult check should stand. The private host can invite the group and cover its usage. A human DM can guide part of an exchange while the World Engine maintains character and encounter state. That gives returning players a common history and a useful answer to disagreements over whether an attempted action succeeded.",
+            "An Isekai Zero storyline begins with an author’s premise and cast. A solo player chooses a persona, edits replies, and can branch the conversation at a selected message. It is well suited to someone who wants to play through a difficult decision and preserve two incompatible versions of the outcome. Another reader can explore the same published premise without inheriting the first player’s decisions."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Voyage and Isekai Zero by campaign requirement",
+            "columns": [
+              "Requirement",
+              "Voyage",
+              "Isekai Zero"
+            ],
+            "rows": [
+              [
+                "Play together",
+                "Public games or a private host-funded campaign.",
+                "Solo play in a creator-written storyline."
+              ],
+              [
+                "Resolve an uncertain action",
+                "World Engine applies character checks and keeps the result.",
+                "Dungeon Mind can apply dice and trackers when the author enables them."
+              ],
+              [
+                "Change one exchange",
+                "A human DM can intervene before resolution.",
+                "Edit, redo or create a branch at a selected message."
+              ],
+              [
+                "Resume a long run",
+                "Return to the same world with its Journal, Recaps and current state.",
+                "Inspect chapters, edit their summaries and condense them into arcs."
+              ],
+              [
+                "Pay for an evening",
+                "Public play is free. Private hosts cover usage and paid plans distinguish core and premium play.",
+                "Free models and earned Mana are available. Model, context and generated media affect paid usage."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Voyage offers more consistent adjudication across worlds",
+          "paragraphs": [
+            "Both accept a player’s own words. Voyage treats those words as an attempted action. Character abilities, equipment and the state of the encounter provide an independent basis for a result. Consequences can extend to permanent character death in a continuing world. Picking a forgiving or punishing game-master personality changes how the campaign feels, while the player still needs to take the character’s actual abilities seriously.",
+            "Isekai Zero can also produce a real roll and track health, skills and inventory. Look for Dungeon Mind in the selected storyline. A well-defined creator rule can prevent a resource from dropping below zero, but another author may leave an equivalent transaction entirely in prose. For players who care about a common referee more than a particular cast, Voyage makes the simpler choice. Isekai Zero rewards checking what the individual author has implemented."
+          ]
+        },
+        {
+          "heading": "Isekai Zero is better for editing speech and repairing a lost motive",
+          "paragraphs": [
+            "In Voyage, generated narration can polish the player’s speech or add an unintended gesture. DM Mode gives a group a chance to correct an important misunderstanding before resolution. The point of the correction is usually to let the original move be judged as intended. A group meeting to play one campaign gains relatively little from preserving several alternate timelines.",
+            "Isekai Zero is much more comfortable with ongoing revision. Edit the line if one sentence is wrong, regenerate if the whole reply missed the point, or branch before a decision to keep both versions. Twenty-message chapters can be summarised and edited, and ten chapters can become an arc. If a conversation remains internally sensible but a later reply forgets its motive, a correction in the chapter summary has a better chance of lasting than another rewrite of the latest line."
+          ]
+        },
+        {
+          "heading": "Voyage illustrates combat. Isekai Zero offers more control over serial presentation",
+          "paragraphs": [
+            "Voyage’s Visual Novel Mode attaches speakers, damage and health changes to the on-screen characters. The art helps a group follow a busy turn without replacing the underlying character sheet or providing a tactical grid. That is useful even to a player who normally prefers reading text.",
+            "Isekai Zero offers prose, illustrated light-novel presentation and a visual novel view with character sprites and backgrounds. The result depends on the creator’s assets and captions. Generated imagery and voice can fill gaps at additional cost. If presentation is the deciding factor, inspect an actual storyline with its recurring cast. A polished cover alone cannot tell you whether the dialogue scenes are equally well staged."
+          ]
+        },
+        {
+          "heading": "Check Voyage’s host allowance or Isekai Zero’s per-message usage before buying",
+          "paragraphs": [
+            "Voyage lists public multiplayer and Scenarios as free, and offers starter Usage for solo Worlds. Eligible paid plans keep core play available when premium usage is exhausted. For a group, the relevant figure is the cost on the host’s account with the desired engine and narration enabled.",
+            "Isekai Zero allows free model use and metered paid play through Arcane. A message’s Usage Details shows the cost of the selected model and the context it processed. Two equally short player replies can be priced differently after one chat has accumulated more history. If a friend needs to join the same live session, choose Voyage. If the main activity is reading, branching and revising a single author’s ongoing storyline, Isekai Zero’s controls are the ones worth paying for."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Latitude’s open beta release notes",
+          "url": "https://voyage.io/releases/open-beta"
+        },
+        {
+          "label": "Arcanum RPGs’ extended Voyage play report",
+          "url": "https://arcanumrpgs.com/blog/voyage-review/"
+        },
+        {
+          "label": "Isekai Zero’s chat controls explained",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/chat-basics-how-to-chat-as-a-beginner"
+        },
+        {
+          "label": "Isekai Zero on chapters and arcs",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/summarization-and-arc"
+        },
+        {
+          "label": "Arcanum RPGs’ Isekai Zero play report",
+          "url": "https://arcanumrpgs.com/blog/isekai-zero-review/"
+        },
+        {
+          "label": "Latitude | Current prices and free-play terms",
+          "url": "https://voyage.io/pricing"
+        },
+        {
+          "label": "Isekai Zero | Transparent pricing",
+          "url": "https://docs.isekaizero.ai/books/transparency/page/transparent-pricing"
+        },
+        {
+          "label": "Isekai Zero | Visual Novel Mode and creator-supplied assets",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/how-to-get-your-storyline-ready-for-visual-novel-mode"
+        }
+      ]
+    },
+    {
+      "slug": "deep-realms-lore-or-story",
+      "title": "How to use Story Text, World Lore and Memory in Deep Realms",
+      "category": "Guide",
+      "summary": "Create the opening in Story Text, put reusable setting facts in World Lore and record changes unique to the active story in its Memory Section. Test the scope with a second story in the same world. The Author’s Note is for writing instructions.",
+      "date": "2026-12-01",
+      "games": [
+        "deep-realms"
+      ],
+      "sections": [
+        {
+          "heading": "Start a world with playable Story Text and reusable World Lore",
+          "paragraphs": [
+            "Open Worlds and choose New World. The creation form provides a Story Text field and a World Lore field. You can paste text into either or upload a UTF-8 text file. World creation uses credits, so keep the first version small enough to check before importing a long manuscript. You can then create separate stories set in that world without having to duplicate the entire setting.",
+            "Story Text is the opening the player will actually read and the passage the model will continue. Write enough to establish the immediate situation, point of view and voice. World Lore is background the model can draw on when it becomes relevant. One stable rule or location description makes a better first test than a full reference book. Give it a name that will occur naturally in play so you can check its effect without putting the answer in the action itself."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A minimal pair of inputs for a new world",
+            "text": "Story Text: The lift in the main archive has stopped between floors. The attendant is waiting for instructions.\nWorld Lore: The archive lift has a manual release on the ground floor. It requires two people to operate."
+          }
+        },
+        {
+          "heading": "Keep a fact in the Memory Section when it belongs to one story",
+          "paragraphs": [
+            "On the Play page, open the active story’s Memory Section when something important changes during that run. Include the subject and the current state in the same sentence. An entry such as “The west entrance is sealed for the remainder of this investigation” tells the narrator what is true now. A fragment such as “West entrance” leaves it to infer the important part.",
+            "When circumstances change, update or remove the old note. Adding a second contradictory sentence leaves both in circulation. Use World Lore when the situation is meant to apply in every new story set there. A temporary closure, a transferred possession or a promise made during play is usually a poor addition to the shared setting. A player starting an independent story should not inherit another player’s unfinished business."
+          ]
+        },
+        {
+          "heading": "Use the Author’s Note for style and check how much space remains",
+          "paragraphs": [
+            "The Author’s Note is the place to ask for a change in writing, such as a shorter response or more dialogue. It should not be the only record of an inventory change. If both style and memory are wrong, make one correction in each relevant field instead of writing a long instruction that tries to settle everything at once.",
+            "Automatic Memory can retain events without a manual entry, but the Play screen notes that automatic memories affect the room available for the Author’s Note and Memory Section. The usage indicator helps diagnose why a growing story has less space than a fresh one. Some models support Memory Boost at an added cost. Shorten outdated notes first. Paying to keep an obsolete instruction available does little to improve the next passage."
+          ]
+        },
+        {
+          "heading": "Compare two stories to check whether the information has the right scope",
+          "paragraphs": [
+            "In the first story, request an action that depends on one lore fact without repeating the fact in the input. Play far enough to introduce one update specific to that run and record it in Memory. Then start a second story in the same world. The shared fact should still fit the setting. The new story should have no reason to mention the first run’s private update.",
+            "A single convincing reply is evidence of a plausible continuation, not a way to inspect exactly what text the model received. Repeat a surprising result and inspect the relevant field for a contradiction before paying for longer output. Lore retrieval can also change the generation cost according to how much material is brought in. Keeping entries focused makes the experiment easier to interpret and the world easier to maintain."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Diagnose a misplaced or ineffective Deep Realms note",
+            "columns": [
+              "Symptom",
+              "First correction"
+            ],
+            "rows": [
+              [
+                "An opening reads like an encyclopedia",
+                "Move reference material into World Lore and keep an immediate situation in Story Text."
+              ],
+              [
+                "A new run inherits a past player’s decision",
+                "Remove that update from shared lore and keep it in the affected story’s Memory Section."
+              ],
+              [
+                "A settled obligation keeps returning",
+                "Replace the obsolete current-state entry instead of appending a contradiction."
+              ],
+              [
+                "The facts are right but the voice is wrong",
+                "Adjust the Author’s Note and read the tone set by the opening."
+              ]
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deep Realms on story text and world lore",
+          "url": "https://www.deeprealms.io/tutorial/story_text_vs_world_lore"
+        },
+        {
+          "label": "Deep Realms play screen and settings help",
+          "url": "https://www.deeprealms.io/play"
+        },
+        {
+          "label": "Deep Realms getting-started tutorial",
+          "url": "https://www.deeprealms.io/tutorial"
+        },
+        {
+          "label": "Deep Realms | New World form and field names",
+          "url": "https://www.deeprealms.io/worlds"
+        }
+      ]
+    },
+    {
+      "slug": "deep-realms-one-rule-world",
+      "title": "How to implement a one-use action in the Deep Realms World Engine",
+      "category": "Guide",
+      "summary": "Store the result in data, handle an explicit action in pre_generate(), and show the same result to both player and narrator. A fresh story, a repeat action and a reinitialization check whether the rule holds.",
+      "date": "2026-12-01",
+      "games": [
+        "deep-realms"
+      ],
+      "sections": [
+        {
+          "heading": "Put durable state in the World Engine’s data dictionary",
+          "paragraphs": [
+            "Start in a practice story where you can edit World Engine code. Deep Realms runs Python around the generation of a continuation. Code outside the hooks initializes a story. Code in pre_generate() runs before the narrator writes, while post_generate() can inspect the resulting text. Use the earlier hook for a rule the narrator needs to know before describing the outcome.",
+            "For a first rule, choose a state with two possible values, such as unused and used. The engine provides a data dictionary that accepts JSON-compatible values. Give the value a clear key and supply its default only when that key is absent. Unconditionally restoring the default whenever initialization runs would make an old, used resource available again after an editor change. A string key and an integer are sufficient for this demonstration."
+          ]
+        },
+        {
+          "heading": "Match ui.action to a defined choice before changing the value",
+          "paragraphs": [
+            "A ui.Choice has a title the player sees and an action the engine receives. Decide which submitted action changes the state. Exact matching is useful for a transaction: asking about a resource or mentioning it in conversation should leave the balance alone. Testing the old value as well as the action makes a repeated request harmless. An author who wants several valid phrasings can map those explicitly instead of searching every sentence for a keyword.",
+            "The example below fits in a fresh practice world. It uses a pass because a reader can verify its two states without first building an inventory or currency system. Submit an ordinary action to run the hook, then use the displayed choice. If adding this to an existing project, merge the relevant lines into its hook because a second Python definition with the same name replaces the first."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Deep Realms Python: a single-use action and visible receipt",
+            "text": "if \"pass_used\" not in data:\n    data[\"pass_used\"] = 0\n\ndef pre_generate():\n    use_action = \"Redeem the admission pass.\"\n    if ui.action == use_action and data[\"pass_used\"] == 0:\n        data[\"pass_used\"] = 1\n\n    if data[\"pass_used\"] == 1:\n        status = \"Pass redeemed. Admission has been granted once.\"\n    else:\n        status = \"Pass available. Admission has not been granted.\"\n        ui.display(ui.Choice(title=\"Redeem pass\", action=use_action))\n\n    ui.story_info = [status]\n    ai.enforce(status + \" Keep the narrative consistent with this record.\")"
+          }
+        },
+        {
+          "heading": "Send the stored result to both Story Information and the narrator",
+          "paragraphs": [
+            "Assigning a string to ui.story_info inside a list gives the player a record they can inspect through Story Information. Passing the same underlying fact to ai.enforce supplies a narrative instruction. The distinction matters when prose sounds confident: a character describing a transaction cannot change the dictionary unless the script explicitly lets it. When a sentence contradicts the hint, inspect the stored result before editing the arithmetic.",
+            "A post_generate() check can be useful for outcomes decided by the generated text. Deep Realms also offers ai.check(), which asks the model to evaluate a statement in context. That introduces interpretation. Reserve it for events where a range of natural-language outcomes should count. An exact choice is easier to audit for a finite resource."
+          ]
+        },
+        {
+          "heading": "Verify a retry and reinitialization against the same saved state",
+          "paragraphs": [
+            "Use Save to update hooks while preserving current in-memory values. Reinitialize runs setup again. The guarded initialization above retains the existing dictionary entry when that happens. A fresh story should receive the original unused state. Test all three paths before copying this rule into a larger project, and inspect Story Information after each action.",
+            "The engine exposes ui.redoing_generation to distinguish a redo from an ordinary submission when a design needs different behaviour. A one-way transition is especially useful here: once the value has changed, processing the request again should have no second charge to apply. A design that deducts an arbitrary amount on every call will need more careful transaction handling than this two-state example."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "World Engine acceptance checks for a one-use action",
+            "columns": [
+              "Operation",
+              "Expected state",
+              "Inspect if it differs"
+            ],
+            "rows": [
+              [
+                "Start a fresh story and submit a neutral action",
+                "Unused, with a choice available",
+                "Default initialization and key spelling."
+              ],
+              [
+                "Submit the exact defined choice",
+                "Used, with the receipt in Story Information",
+                "The submitted action and its matching condition."
+              ],
+              [
+                "Retry the continuation or submit the same action again",
+                "Used, with only one grant",
+                "Whether the old value is checked before updating."
+              ],
+              [
+                "Reinitialize the edited practice code",
+                "The previous state survives",
+                "The data dictionary and its guarded default."
+              ]
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deep Realms World Engine reference",
+          "url": "https://www.deeprealms.io/tutorial/world-engine"
+        },
+        {
+          "label": "Deep Realms getting-started tutorial",
+          "url": "https://www.deeprealms.io/tutorial"
+        },
+        {
+          "label": "Arcanum RPGs’ November replay of Deep Realms",
+          "url": "https://arcanumrpgs.com/blog/deep-realms-review/"
+        }
+      ]
+    },
+    {
+      "slug": "deep-realms-generation-costs",
+      "title": "Why one press of Send can cost several generations in Deep Realms",
+      "category": "Feature",
+      "summary": "Number of Generations controls how many times Deep Realms generates on one press. Rewriting, longer output, memory, lore retrieval and images can add further costs. The model’s help control shows the estimate for the selected setup.",
+      "date": "2026-12-01",
+      "games": [
+        "deep-realms"
+      ],
+      "sections": [
+        {
+          "heading": "Number of Generations changes the number of billable outputs",
+          "paragraphs": [
+            "The model picker alone can’t tell you the cost of pressing Send. Under advanced settings, Number of Generations controls how many times the game generates text for that press. The help text gives a direct example: set the number to ten and credits are deducted for each of the ten completed generations. Someone expecting one reply per move can use one and leave it there.",
+            "This distinction also affects the pace of play. A reader who wants a decision after a short exchange may have more use for a single modest response than several successive blocks of prose. Before changing model, check the batch count, the selected model and the credit estimate behind the question mark next to Model. When comparing balances, let the requested work finish so the starting and ending figures refer to the same batch."
+          ]
+        },
+        {
+          "heading": "Enhanced Output, refinement and Capability Boost pay for different work",
+          "paragraphs": [
+            "Enhanced Output rewrites a generated continuation using another model and a set of guidelines. Its default instructions address repetition. Entering custom guidelines replaces those defaults, which matters if you want to deal with repetition and preserve player control in the same pass. The play screen lists the cost of the selected rewriting model. For example, choosing GPT-4o mini adds three credits for that step.",
+            "Refinement Iterations does a different job. Each iteration examines a draft, proposes improvements and produces another version. Setting the count above zero exposes the refinement model and adds time and cost. Capability Boost, on supported models, generates eight candidate continuations and selects one. That can raise generation cost substantially even though the reader receives a single selected result. Price a specific quality problem before enabling all three. Paying for several passes makes it difficult to tell which one improved the text."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Deep Realms controls that can increase cost without adding another player action",
+            "columns": [
+              "Setting",
+              "What changes",
+              "What to compare"
+            ],
+            "rows": [
+              [
+                "Number of Generations",
+                "Several text generations per Send",
+                "Count of completed generations."
+              ],
+              [
+                "Enhanced Output",
+                "A model rewrites an existing continuation",
+                "Cost of the chosen rewriting model and whether its guidelines helped."
+              ],
+              [
+                "Refinement Iterations",
+                "Further analysis, suggestions and revision",
+                "Number of iterations, time and amount of editing saved."
+              ],
+              [
+                "Capability Boost",
+                "Several candidate continuations compete for one selected output",
+                "Cost estimate on a supported model."
+              ],
+              [
+                "Output Length Boost",
+                "The model can produce a longer response",
+                "Surcharge against how much usable text was produced."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Output Length Boost buys room while Maximum Output Length sets a limit",
+          "paragraphs": [
+            "The published surcharge formula for Output Length Boost is the base model cost multiplied by 0.2 and by the boost setting minus one. For a hypothetical base cost of ten credits, a 2× setting adds two credits for that component and a 4× setting adds six. A larger allowance can produce a longer reply. The model can also stop early. There is no promise of twice as many useful sentences.",
+            "Maximum Output Length sets a sentence limit from one to ten. Memory Boost changes how far back a supported model can draw on the story. Lore retrieval can add relevant world material, with a tradeoff between retrieval accuracy, speed and expense. Those settings serve different problems. A short reply missing an old fact may benefit from better context. Increasing the output allowance gives the model more space to write about what it already received."
+          ]
+        },
+        {
+          "heading": "Compare credit use on the passages you actually keep",
+          "paragraphs": [
+            "For a writing project, record credits spent and passages retained over a short stretch of ordinary work. Forty credits for ten passages gives four credits per passage. Keep only five and the effective cost rises to eight. Record the model and settings alongside that result. A writer who seldom retries may prefer a cheaper first pass. Someone discarding most outputs may get better value from a model with a higher listed rate.",
+            "Illustration adds a separate budget. Preserving visual consistency can require more work than a straightforward text continuation, and some costs depend on the material a scene retrieves. If you are assessing the writing model, keep image settings steady and compare generation time as well as credits. The useful figure is the cost of getting a passage ready to use on your project."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deep Realms play screen and settings help",
+          "url": "https://www.deeprealms.io/play"
+        },
+        {
+          "label": "Deep Realms getting-started tutorial",
+          "url": "https://www.deeprealms.io/tutorial"
+        },
+        {
+          "label": "Deep Realms on story text and world lore",
+          "url": "https://www.deeprealms.io/tutorial/story_text_vs_world_lore"
+        },
+        {
+          "label": "Marcus Ryder’s Deep Realms review",
+          "url": "https://www.smutfinder.com/blog/deep-realms-ai-review"
+        }
+      ]
+    },
+    {
+      "slug": "deep-realms-vs-infinite-worlds",
+      "title": "Deep Realms vs Infinite Worlds: which editor suits a custom mystery?",
+      "category": "Comparison",
+      "summary": "Choose Deep Realms for a mystery with scripted conditions and precise puzzle outcomes. Choose Infinite Worlds for a cast-driven investigation that you want to organize in a world editor, publish and repair during play.",
+      "date": "2026-12-01",
+      "games": [
+        "deep-realms",
+        "infinite-worlds"
+      ],
+      "sections": [
+        {
+          "heading": "Deep Realms gives a programmer explicit hooks. Infinite Worlds gives a designer structured fields",
+          "paragraphs": [
+            "Deep Realms is the stronger starting point when you already know which transitions your game must enforce. Its World Engine runs Python before or after a continuation, so code can check an action, update state and supply the result to the narrator. You can decide exactly which events disclose evidence. That control is worth the effort for a puzzle with several valid solutions and a small set of impossible ones.",
+            "Infinite Worlds is the easier starting point for an author with character descriptions, world instructions, skills and a list of clues to maintain. The editor has places for that material before you write a script. Players can use suggested actions or enter their own, and the published world can be played from a copy of the design. You still have access to triggers and PawScript if an exact condition later proves necessary."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Mystery design and playtesting in the two editors",
+            "columns": [
+              "Design decision",
+              "Deep Realms",
+              "Infinite Worlds"
+            ],
+            "rows": [
+              [
+                "Start an adventure",
+                "Create an opening, background lore and optional Python hooks.",
+                "Start from a world design with instructions, characters and player options."
+              ],
+              [
+                "Enforce an exact outcome",
+                "Match an explicit action, check stored state and guide the continuation.",
+                "Use a tracker controlled by a trigger or PawScript when bookkeeping must be exact."
+              ],
+              [
+                "Keep information from the player",
+                "Decide in code and lore what reaches the narrator and the interface.",
+                "Set tracker visibility and maintain concealed turn information. Storyteller Mode can reveal it."
+              ],
+              [
+                "Repair a bad scene",
+                "Edit text or change the hook that allowed the result.",
+                "Edit the current turn or running design in Storyteller Mode."
+              ],
+              [
+                "Distribute a revision",
+                "Test the edited hooks and initialization against the intended state.",
+                "Fix the authoring world for new starts. Existing runs retain their own copy."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Explicit choices make a fixed puzzle easier to audit in Deep Realms",
+          "paragraphs": [
+            "A Deep Realms choice can expose a readable label and submit a specific action. A pre-generation hook can check the player’s state before accepting it. If you need a locked container to release one particular item only once, an explicit action and a stored flag give you an answer you can reproduce. The same rule can report failure while leaving the player free to try another approach in prose.",
+            "Deep Realms can also ask the AI whether an event occurred. That is attractive when the solution ought to accept improvisation. It comes with a cost: a reference to a potential action can be interpreted as the action itself. Use code for the fact you need to remain true and natural language for the range of acceptable approaches. The author is then responsible for testing both, including retries. A well-written explanation in world lore cannot substitute for a check that a script never performs."
+          ]
+        },
+        {
+          "heading": "Infinite Worlds is easier to inspect when several witnesses share a setting",
+          "paragraphs": [
+            "Infinite Worlds sends the storyteller world instructions, the current action, recent verbatim turns and a summary of earlier play. Character material and concealed information give the author places to distinguish a suspect's public account from what the storyteller should maintain privately. For a case that unfolds across interviews, those distinctions are more useful than trying to keep every line of dialogue in the active context indefinitely.",
+            "A tracker is a good place for a discrete fact such as the current holder of evidence. A number, text value or structured YAML record can persist while conversation is summarized. Visibility controls determine whether the storyteller and player see the field. They do not automatically distribute knowledge among individual characters. The author still has to specify who witnessed an event. Hidden trackers are also available to someone deliberately inspecting the world in Storyteller Mode, which matters if you intend players to remain genuinely unspoiled."
+          ]
+        },
+        {
+          "heading": "Deep Realms stores puzzle state in Python. Infinite Worlds can assign one updater to a tracker",
+          "paragraphs": [
+            "Deep Realms keeps a precise value wherever the author puts it in the World Engine and can show an appropriate receipt in Story Information. Infinite Worlds can leave automatic AI updates on for soft information or turn them off and assign a trigger or script to an exact field. Both approaches can prevent duplicate rewards. Both also need a clear definition of the action that earns the reward.",
+            "For a designer who enjoys working in Python, Deep Realms makes the rule and its consequences easy to find together. For a designer who wants to tune a cast and inspect fields between turns, Infinite Worlds has less setup friction. The recommendation changes if your intended players only want to read: a complex system behind a simple scene still costs someone time to build, document and test."
+          ]
+        },
+        {
+          "heading": "Deep Realms lets you revise a rule. Infinite Worlds can repair an individual run",
+          "paragraphs": [
+            "A useful playtest asks someone to make an early accusation on incomplete evidence. Watch the narration, the suggested actions and any tracked state. A case can survive a wrong guess and still be spoiled by a suggestion that names the culprit. Deep Realms gives the author a place to repair the relevant script or generation instruction. Infinite Worlds lets a tester inspect and edit the current turn through Storyteller Mode.",
+            "Existing Infinite Worlds runs keep their own world design. A correction intended for future players belongs in the source world as well as any saved run you rescue. If the hardest repair in your project will be reconstructing a broken constraint, I’d choose Deep Realms. If it will be maintaining a consistent cast and an intelligible case file as the writing evolves, I’d choose Infinite Worlds."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deep Realms getting-started tutorial",
+          "url": "https://www.deeprealms.io/tutorial"
+        },
+        {
+          "label": "Deep Realms World Engine reference",
+          "url": "https://www.deeprealms.io/tutorial/world-engine"
+        },
+        {
+          "label": "Community wiki on how Infinite Worlds processes a turn",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/How_Infinite_Worlds_works"
+        },
+        {
+          "label": "The Infinite Worlds player and creator FAQ",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Frequently_Asked_Questions"
+        },
+        {
+          "label": "Players compare long-running worlds on r/InfiniteWorlds",
+          "url": "https://www.reddit.com/r/InfiniteWorlds/comments/1tt0ji3/how_well_does_this_game_work/"
+        },
+        {
+          "label": "Community wiki guide to items to track",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Items_to_track"
+        }
+      ]
+    },
+    {
+      "slug": "isekai-zero-summarize-a-chapter",
+      "title": "How to summarize an Isekai Zero chat without losing play-critical facts",
+      "category": "Guide",
+      "summary": "Open Summarization in the chat settings, review each twenty-message chapter and correct the saved record before condensing ten chapters into an arc. Use message Usage Details to check the effect on cost.",
+      "date": "2026-12-01",
+      "games": [
+        "isekai-zero"
+      ],
+      "sections": [
+        {
+          "heading": "Use Summarization when conversation history is becoming expensive",
+          "paragraphs": [
+            "A long Isekai Zero conversation gives the model more previous material to process. Even a short new action can produce a substantial input because it arrives alongside the conversation history. The Summarization tool reduces that history to a more compact account. It is most useful when an established storyline still has a future and the player wants to keep going with fewer tokens devoted to older exchanges.",
+            "Open the settings at the top right of the chat and select Summarization. The tool groups twenty messages into a chapter. A message is one contribution to the conversation, so twenty messages need not represent twenty complete exchanges between player and narrator. Check the chapters the tool actually offers for your chat. A short conversation may have little mature history to condense."
+          ]
+        },
+        {
+          "heading": "Select each chapter and compare its account with the original decisions",
+          "paragraphs": [
+            "Open a generated chapter to read its summary. First check who did what, which decisions still bind the player and what the main characters believe. An act that was only proposed should remain a proposal. A suspicion should remain something a character suspects. A summary can reproduce every name correctly while quietly promoting a plan into an event that never took place.",
+            "For instance, “Access requested” and “Access granted” differ by a word but permit completely different actions afterward. In a chapter with several such changes, mark the last confirmed state of each important relationship, object or permission. Most background can remain compressed. The facts worth retaining are the ones a later response might use to decide what the player can do or what another character should know."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "What an Isekai Zero chapter should retain",
+            "columns": [
+              "Read the recap for",
+              "Keep this distinction",
+              "Why it affects a later turn"
+            ],
+            "rows": [
+              [
+                "Actions",
+                "Attempted, agreed, completed or refused",
+                "The narrator needs to know which outcomes are established."
+              ],
+              [
+                "Knowledge",
+                "Known to the player, known to a named character or merely suspected",
+                "A secondary character should not automatically inherit every disclosure."
+              ],
+              [
+                "Persistent state",
+                "Current holder, location or obligation",
+                "An old value can survive a summary even after the story changed it."
+              ],
+              [
+                "Unresolved decisions",
+                "The condition and who still has to act",
+                "A pending choice should remain available in the resumed story."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Edit an isolated omission and regenerate a badly misread chapter",
+          "paragraphs": [
+            "Selecting a chapter gives you options to edit or regenerate it. Editing is quicker when the summary describes the correct scene but loses one motive, witness or condition. Add the missing fact in plain language and reread the surrounding sentence. Two contradictory versions in a compact recap can be more confusing than a long conversation that preserved their chronology.",
+            "Regeneration makes more sense if several speakers have been confused or the summary focuses almost entirely on a minor incident. Read the replacement all the way through. Restoring one lost detail does not ensure the new version retained everything its predecessor got right. A player resuming after time away can use this inspection as a refresher before spending credits on another continuation."
+          ]
+        },
+        {
+          "heading": "Recheck unresolved facts when ten chapters become an arc",
+          "paragraphs": [
+            "An arc can condense ten chapters. This second reduction can lose information already shortened once, particularly a commitment made early and payable late. Before creating an arc, note a few unresolved matters from the existing chapters. Compare those with the arc, alongside any completed events whose consequences still affect play. A corrected chapter is easier to condense accurately than one that asks the next summary to reconcile conflicting accounts.",
+            "To assess the financial result, inspect Usage Details on comparable replies using the same model. Look at input, cached material, output and the Mana or Arcane charged. The published guide’s worked example reduces one chat’s context substantially. Your saving depends on the original conversation, model, cache and length of the new replies. The practical success is a smaller continuing record that still supports the decisions you want to play."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Isekai Zero on chapters and arcs",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/summarization-and-arc"
+        },
+        {
+          "label": "Isekai Zero’s explanation of tokens and usage",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/what-are-tokens"
+        },
+        {
+          "label": "Isekai Zero’s chat controls explained",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/chat-basics-how-to-chat-as-a-beginner"
+        }
+      ]
+    },
+    {
+      "slug": "isekai-zero-branching-dialogue",
+      "title": "How to branch an Isekai Zero chat and keep both outcomes",
+      "category": "Guide",
+      "summary": "Use Create Branching Message on the final message both versions should share. Choose Edit or Redo for a correction, and Save Message when you only need a way back to an exchange.",
+      "date": "2026-12-01",
+      "games": [
+        "isekai-zero"
+      ],
+      "sections": [
+        {
+          "heading": "Create Branching Message copies the chat through the selected message",
+          "paragraphs": [
+            "Open the storyline chat and select the message where the two histories should divide. Choose Create Branching Message. Isekai Zero creates another chat from the existing conversation up to the selected message, while the original remains available. This is the useful operation when two versions deserve to survive independently: a different player decision, another reply you plan to follow for several turns or a separate edit of an established scene.",
+            "Position is the decisive setting. To try a different answer to a character’s question, select the question. If you select your existing answer, the new chat already contains it. To explore two consequences of the same answer, select that answer instead. Read the last shared exchange in the new chat before adding another message. It is easier to correct a misplaced branch then than after building several more turns on it."
+          ]
+        },
+        {
+          "heading": "Edit and Redo change an exchange without creating a second history",
+          "paragraphs": [
+            "Edit Message changes the text of the selected message, including an AI response. Use it when you know what needs changing and want to keep the surrounding prose. Redo is for another version of the latest generated response. The chat also provides a way to enter instructions for a redo, which helps when a reply misunderstood the player’s action in a specific way.",
+            "These controls solve a different problem from branching. If the spelling of a name is wrong, fixing it directly leaves fewer copies to maintain. If you like the original response enough to return to it later, make the branch before experimenting with a change. Save Message is a bookmark that helps you find the original exchange. Copy Message gives you its text. Neither operation creates a second playable conversation."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which Isekai Zero message control fits the job?",
+            "columns": [
+              "Goal",
+              "Control",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Keep two playable outcomes",
+                "Create Branching Message",
+                "A new chat containing the common history through the selected message."
+              ],
+              [
+                "Fix text that you already know how to correct",
+                "Edit Message",
+                "You revise the selected player or AI message."
+              ],
+              [
+                "Generate a different final reply",
+                "Redo, optionally with instructions",
+                "The model supplies a new version of the last response."
+              ],
+              [
+                "Find an exchange again",
+                "Save Message",
+                "A saved reference to the original message."
+              ],
+              [
+                "Take the wording elsewhere",
+                "Copy Message",
+                "A textual copy with no playable conversation history."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Take A Turn adds a player move, while Continue leaves the next reply to the narrator",
+          "paragraphs": [
+            "The chat can advance from the current message without input from your character. It can also take your typed direction as an instruction for continuing the scene. Take A Turn brings up the player’s input when it is closed. Choose Your Destiny offers generated responses to the current message. These are ways to supply the next move after branching. Picking a proposed response on its own does not make an independent copy of the chat.",
+            "For a comparison, change one thing at first. Keep the same persona and model while trying the alternate player choice, or keep the same input while comparing two continuations. If you also change the model, writing style and directions, differences in pacing or tone are hard to attribute to the decision. There is no need to run an experiment during ordinary play. This matters when you are using branches to test whether a published storyline gives the player meaningful alternatives."
+          ]
+        },
+        {
+          "heading": "Check the active branch’s history before repairing continuity",
+          "paragraphs": [
+            "Return to the point of divergence in each chat and read the first distinct action. A result shared by both branches may simply follow from a decision made before the split. If the alternate action is present but the next response contradicts it, edit or redo that response. Starting another branch from the same wrong point preserves the same mistake.",
+            "For a long-running branch, inspect its own chapter summaries before bringing in a reminder from a different conversation. Message-level Usage Details identifies the model and charge of a generated reply, which also makes it possible to budget comparisons without guessing how much an alternative cost. The two chats can share a beginning and still deserve separate continuity records from their first differing action onward."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Isekai Zero’s chat controls explained",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/chat-basics-how-to-chat-as-a-beginner"
+        },
+        {
+          "label": "Isekai Zero on chapters and arcs",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/summarization-and-arc"
+        },
+        {
+          "label": "DreamGen’s multi-scenario play report",
+          "url": "https://dreamgen.com/blog/articles/isekai-zero-review"
+        }
+      ]
+    },
+    {
+      "slug": "isekai-zero-visual-novel-assets",
+      "title": "How to prepare an Isekai Zero storyline for Visual Novel Mode",
+      "category": "Guide",
+      "summary": "Upload transparent character portraits and separate location backgrounds, give each image a recognizable caption, then test with automatic generation turned off. Add voice or image generation only where the supplied assets leave a gap.",
+      "date": "2026-12-01",
+      "games": [
+        "isekai-zero"
+      ],
+      "sections": [
+        {
+          "heading": "Separate character foregrounds from location backgrounds",
+          "paragraphs": [
+            "Isekai Zero’s Visual Novel Mode can place characters over backgrounds and optionally add spoken narration. For a first check you need a storyline with a brief exchange, at least one location and identifiable speakers. Supply a background that establishes the location and a portrait for each speaker you want to appear. The creator guide recommends transparent PNGs for foreground images. A portrait with a room painted into it makes changing speakers look like a scene change.",
+            "Asset preparation is worth doing at the size a reader will actually see. Faces should stay recognizable on a phone, and a background should identify its location with the foreground in place. If two character states differ only in a tiny detail, they may look identical in the finished presentation even when the software picked the intended file. Fix that visual distinction before spending time on the matching logic."
+          ]
+        },
+        {
+          "heading": "Caption each image with the character state or location it depicts",
+          "paragraphs": [
+            "Isekai Zero uses the conversation and the creator’s image captions to match art to a scene. A character caption should identify the character and a visible state, such as a named character smiling. A background caption should identify where the action takes place. Short, distinct captions give the matching system a better chance of choosing among similar illustrations.",
+            "Treat a caption as a retrieval cue, not as a place for a character biography. If every expression repeats the same occupation, outfit and backstory, those facts do little to distinguish the images. Two versions of a location may need a visible difference such as time of day or lighting. Test cues in natural dialogue. A match that depends on a player typing an exact, unusual description is fragile in an open-ended storyline."
+          ]
+        },
+        {
+          "heading": "Check supplied images before switching on automatic creation",
+          "paragraphs": [
+            "In Settings, open Play Mode and choose Visual Novel Mode. For an asset test, leave automatic creation, automatic edits and voice off. Play a short exchange that changes speaker, then one that changes location. Inspect when the wrong element first appears. A correctly matched face on the wrong background points to a different correction from a missing foreground on an otherwise appropriate scene.",
+            "If no relevant image was supplied, enable the appropriate Auto Create setting or supply the missing asset. If a valid asset exists but the wrong one appears, look at its caption and competing captions first. Generating another portrait with the same ambiguous description leaves the underlying problem intact. A player encountering this in somebody else’s storyline has less control over the creator’s source images and might prefer the regular text presentation."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Diagnose an Isekai Zero Visual Novel Mode asset",
+            "columns": [
+              "Observed problem",
+              "First check",
+              "Smallest useful change"
+            ],
+            "rows": [
+              [
+                "The speaker has a rectangle over the location",
+                "Foreground transparency",
+                "Replace the portrait with a transparent PNG."
+              ],
+              [
+                "The right person has the wrong expression",
+                "Captions on that character’s variants",
+                "Name the visible state distinctly."
+              ],
+              [
+                "The same background follows every location",
+                "Available location images and their captions",
+                "Supply the missing background or enable background creation."
+              ],
+              [
+                "The scene works but costs more than expected",
+                "Auto Edit, Auto Create and voice settings",
+                "Disable one optional operation and compare similar messages."
+              ],
+              [
+                "Images play without sound",
+                "Voice & Narration, volume and credits",
+                "Enable or restore the specific missing audio step."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Automatic edits and narration carry separate credit costs",
+          "paragraphs": [
+            "Auto Create can generate new backgrounds or characters. Auto Edit modifies existing artwork for changes such as lighting, costume or expression. The guide quotes roughly 0.58–0.7 Mana or Arcane per new image and about 2 per image edit. Editing several expressions in one scene can therefore cost more than introducing a new background. These are published estimates for media operations. Check the current settings and balance when deciding how much to enable.",
+            "Voice & Narration works independently of visual presentation. The guide quotes around 1–2 Mana or Arcane for a full voice generation. Auto Play controls playback on new messages. A missing voice may come down to the narration setting, device volume or available credits even when the portraits are working. Start with the one addition readers will notice, verify it in the presented output, and leave the other settings alone until they solve a visible problem."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Isekai Zero’s visual novel preparation guide",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/how-to-get-your-storyline-ready-for-visual-novel-mode"
+        },
+        {
+          "label": "Isekai Zero’s Visual Novel Mode guide",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/visual-novel-mode"
+        },
+        {
+          "label": "Isekai Zero’s chat controls explained",
+          "url": "https://docs.isekaizero.ai/books/your-guide-to-isekai-zero/page/chat-basics-how-to-chat-as-a-beginner"
+        }
+      ]
+    },
+    {
+      "slug": "infinite-worlds-track-a-debt",
+      "title": "How to track a numeric balance in Infinite Worlds",
+      "category": "Guide",
+      "summary": "Create a Number tracker with an initial value and one update authority. Make it visible to whoever needs the balance, then test a genuine transaction and an action that only mentions one.",
+      "date": "2026-12-01",
+      "games": [
+        "infinite-worlds"
+      ],
+      "sections": [
+        {
+          "heading": "Set the tracker’s name, variable name and initial value",
+          "paragraphs": [
+            "Open Tracked items in the world editor. Add a field whose meaning will remain clear after several turns. Name identifies it to the player and storyteller. Variable name is the handle used in PawScript and templates. Use Number for a single quantity such as money, health or a remaining allowance. YAML is an option when a related group of values needs a common structure, though a lone balance needs little more than one number.",
+            "The description should give the unit and direction. An outstanding balance falls when a payment clears. A cash balance rises when the same payment arrives. “Coins” alone can mean either. Set the actual starting amount in Initial value. A format example describes the intended shape of a value and does not initialize it. The editor supports one starting value for everyone or values that depend on the selected character."
+          ]
+        },
+        {
+          "heading": "Disable automatic AI updates when a script or trigger owns the number",
+          "paragraphs": [
+            "Automatic updating allows the storyteller to rewrite a tracker from events in the turn. Update instructions can tell it what counts and when the value should stay unchanged. That flexibility suits a judgment such as an NPC’s impression of the player. A quantity that controls purchases, damage or access deserves a clearer owner. Give its updates to a trigger or PawScript, then switch automatic updating off. Leaving update instructions blank does not by itself disable AI writes.",
+            "A practical compromise is to distinguish interpretation from arithmetic. A separate per-turn value can record that a qualifying event occurred. A trigger can read that result, apply the amount to the authoritative total and clear the temporary value. Test how the event is recognized. Deterministic subtraction cannot rescue a calculation that was given a promise to pay as evidence that money already changed hands."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Minimal numeric tracker specification",
+            "text": "Name: Amount outstanding\nVariable name: amount_due\nData type: Number\nDescription: Unpaid amount in coins. A completed payment reduces it.\nInitial value: 12\nVisibility: Everyone\nAutomatic updating: Off\nUpdate owner: The payment trigger or script configured by the world author."
+          }
+        },
+        {
+          "heading": "Set visibility separately from permission to update",
+          "paragraphs": [
+            "Everyone shows a field to both player and storyteller. AI only keeps it out of the ordinary player view. Player only displays the value while withholding it from the storyteller. Hidden keeps it from both ordinary views. Scripts and triggers can read and write a tracker under any of those visibility settings. A player-facing receipt and an internal counter may need different visibility even when the same script updates both.",
+            "Storyteller Mode can expose hidden data for inspection. Use that access to diagnose a surprising figure. Keep spoilers out of an ordinary player display, but avoid relying on a hidden tracker as a secret that a determined world editor cannot discover. If the storyteller needs to narrate a consequence of a hidden balance, provide the relevant consequence through an instruction or visible field."
+          ]
+        },
+        {
+          "heading": "Check the stored value after a payment, promise and repeated request",
+          "paragraphs": [
+            "In a fresh test, start with twelve owed and make an authorized payment of five. Seven should remain. A promise to pay another three should leave seven, and attempting to collect an already-settled account should follow the world’s stated rule. Focusing on the stored value first tells you whether a failure belongs to the update mechanism or to the prose describing it.",
+            "When revising a tracker, remember that the display name and variable name have different consumers. Native triggers refer to its internal ID, while scripts use the variable name. Accepting an offer to rename the variable as well can break existing references. If the value stops updating immediately after a tidy-up, check the script’s handle before rewriting the mechanic."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Separate tracker faults from narration faults",
+            "columns": [
+              "Result",
+              "Likely cause",
+              "Inspect next"
+            ],
+            "rows": [
+              [
+                "A payment is applied twice",
+                "More than one updater or the same event is processed twice.",
+                "Automatic updating, trigger condition and any pending-event field."
+              ],
+              [
+                "A spoken promise changes the balance",
+                "The event condition is too broad.",
+                "Whether it recognizes an offer as a completed transaction."
+              ],
+              [
+                "The correct balance is stored but the prose uses the old one",
+                "The storyteller lacks or ignores the current value.",
+                "Visibility, instructions and competing text in recent turns."
+              ],
+              [
+                "A renamed field no longer updates",
+                "A script still uses an old variable name.",
+                "PawScript and template references."
+              ]
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "Community wiki guide to items to track",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Items_to_track"
+        },
+        {
+          "label": "The Infinite Worlds player and creator FAQ",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Frequently_Asked_Questions"
+        },
+        {
+          "label": "Community wiki on how Infinite Worlds processes a turn",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/How_Infinite_Worlds_works"
+        }
+      ]
+    },
+    {
+      "slug": "infinite-worlds-fix-an-active-run",
+      "title": "How to fix an Infinite Worlds saved game after editing its world",
+      "category": "Guide",
+      "summary": "A game starts with its own copy of the world design. Use Storyteller Mode to repair the active turn or running design, and apply the lasting correction to the original world for future starts.",
+      "date": "2026-12-01",
+      "games": [
+        "infinite-worlds"
+      ],
+      "sections": [
+        {
+          "heading": "An edit in Your Worlds reaches new starts, while an existing run keeps its copy",
+          "paragraphs": [
+            "An Infinite Worlds design contains instructions, character definitions, trackers and triggers that a new game uses as its starting point. When a player starts a run, the game takes a copy. Editing a world in the library can fix the next player’s opening without changing a story another player has already started. This is intentional and useful when someone wants to finish the version they began.",
+            "Before changing anything else, establish where the bad outcome occurs. Start a fresh test from the world version you intend to share, or inspect the existing run if the fault concerns one player’s current situation. A correction that works in a fresh start has probably reached the design. Repeatedly rewriting it there will do little for a saved game with a different copy and a history of its own."
+          ]
+        },
+        {
+          "heading": "The current-turn pencil can repair narration and concealed information",
+          "paragraphs": [
+            "Save the running game from the gameplay menu before editing or loading another run. Enable Storyteller Mode, then open the current turn with the pencil. The editor exposes the player action, generated outcome and concealed information. Keep a legitimate player choice intact and edit the part that misrepresented the result. The current turn is supplied to the storyteller for the next generation, making this a useful place for an immediate correction.",
+            "Check the concealed account as well as the visible text. If one says an item was returned and the other says the player still carries it, the next response has conflicting evidence. Inspect any relevant tracked value before advancing. Editing a sentence alone cannot reliably reverse a separate change to a counter or a trigger that already ran. An author may need to do this work on behalf of a player to avoid revealing the rest of a mystery."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which Infinite Worlds copy needs the edit?",
+            "columns": [
+              "What went wrong",
+              "Where to edit",
+              "How to verify it"
+            ],
+            "rows": [
+              [
+                "One response misstates what just happened",
+                "Current-turn pencil in Storyteller Mode.",
+                "Advance from the corrected response and inspect the next outcome."
+              ],
+              [
+                "The same instruction causes repeated errors in this run",
+                "View/edit world design in the active instance.",
+                "Revisit the affected action in the same game."
+              ],
+              [
+                "A character definition or new tracker must be initialized",
+                "Authoring design, followed by a new game.",
+                "Check the character or field at the fresh start."
+              ],
+              [
+                "The fix works for the tester but is absent from new games",
+                "Your Worlds or the intended published design.",
+                "Start from the exact version or link the audience will receive."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "View/edit world design changes future behavior inside the active run",
+          "paragraphs": [
+            "From the current-turn editor, open View/edit world design to adjust the in-progress instance. A recurring style problem, an instruction that is missing a condition or a trigger intended for a future event belongs here. Editing repeated outputs one by one leaves the instruction that produced them in place. Keep the change narrow enough that one further turn can tell you whether it had the intended effect.",
+            "Some changes have no retroactive effect. The community guide says edits to player characters and Other Characters do not affect that playthrough. Newly added tracked items will not appear, and events from a trigger that already fired keep their effects. If a repair depends on initializing a new field or rebuilding a character definition, make it in the source design and test a fresh game. For a run worth preserving, decide which existing values and instructions can represent the corrected situation."
+          ]
+        },
+        {
+          "heading": "Preserve a repair in both the save and the design you share",
+          "paragraphs": [
+            "Saving and loading the repaired game can preserve changes made in its running instance. They do not automatically flow back to the original world. Use Save as new world when you want a separate authoring copy of the revised design. If you mean to update the existing original, carry the relevant edits back into that design and check which published version or shared snapshot your players will open.",
+            "Verify the two audiences separately. Continue the repaired game once and check immediate continuity, existing inventory or trigger consequences. Then start a new game from the version you intend future players to use. The old run should keep its earned history. The new one should reach the correct result without depending on an edit that exists only in somebody else’s save."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Infinite Worlds player and creator FAQ",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Frequently_Asked_Questions"
+        },
+        {
+          "label": "Community wiki on how Infinite Worlds processes a turn",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/How_Infinite_Worlds_works"
+        },
+        {
+          "label": "Community wiki on Storyteller Mode",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/Storyteller_Mode"
+        }
+      ]
+    },
+    {
+      "slug": "infinite-worlds-original-launch",
+      "title": "At its 2024 launch, Infinite Worlds cost its developer about four cents per turn",
+      "category": "News",
+      "summary": "Friendly Fox Games launched Infinite Worlds on February 14, 2024. The illustrated browser RPG used GPT-4 for story work and Stable Diffusion for pictures. Its developer estimated roughly four cents in production costs per turn, with text accounting for most of the expense.",
+      "date": "2026-12-01",
+      "games": [
+        "infinite-worlds"
+      ],
+      "sections": [
+        {
+          "heading": "Free introductory play and paid credits launched with the browser RPG",
+          "paragraphs": [
+            "Infinite Worlds launched as a solo alternative to organizing a tabletop group. A player could enter a prepared adventure or build one from a prompt, edit its story and characters, then continue by choosing one of three suggested actions or entering a different move. A free introduction let someone try the format before deciding whether to buy credits for more play.",
+            "That launch model followed from a cost the developer incurred every time a player continued. In a February 14 interview with Decrypt, the solo developer, Alex, estimated the cost at about four US cents per turn. Ten turns at that estimate would represent about forty cents of developer expense. The figure describes the launch implementation. It gives no direct price for a player credit, an individual subscription or a turn taken with a different model later."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "What the February 14, 2024 launch evidence establishes",
+            "columns": [
+              "Launch detail",
+              "What it meant then",
+              "What needs a current check"
+            ],
+            "rows": [
+              [
+                "About US $0.04 per turn",
+                "The developer’s estimate of the cost to run a turn.",
+                "Actual credit use for a chosen world and model."
+              ],
+              [
+                "GPT-4 plus Stable Diffusion",
+                "Text, action selection and illustration had different workloads.",
+                "Available storytellers and settings."
+              ],
+              [
+                "Images at roughly 5% or less of cost",
+                "Text was the larger expense in the launch implementation.",
+                "The price of present-day visual options."
+              ],
+              [
+                "Free introduction followed by credits",
+                "Players could try a game before paying to continue.",
+                "Current account allowances and credit packs."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "GPT-4 generated suggestions and image prompts as well as the story",
+          "paragraphs": [
+            "A turn had to carry character details, skills, recent actions, world instructions and an account of the ongoing story. GPT-4 also helped produce possible next actions and the information needed for the illustration. The amount of visible prose therefore understated the language work involved. A short action supplied by the player could still require substantial input to make the answer fit that world.",
+            "The ability to type an alternative move was an important part of the design. The player could reject every suggestion without reaching the end of the adventure. The system then needed to resolve that move and incorporate it into later turns. For readers used to branching fiction with prewritten options, that was a material difference in what the game offered and what the developer had to fund."
+          ]
+        },
+        {
+          "heading": "Stable Diffusion represented a small share of the launch-era bill",
+          "paragraphs": [
+            "Alex put the cost of the pictures at around five percent or less of the total. The developer also described speed and image quality as competing considerations. A slower generator could improve an illustration while making an interactive reader wait longer between an action and its consequence. The selected model occasionally produced visible anatomical errors, a limitation acknowledged in the launch account.",
+            "An illustrated page gives the art most of the immediate visual attention. The cost breakdown helps explain why removing a picture would not have removed most of the expense in that version. It also explains why comparing two games solely by the number of pictures they show can be misleading. A world with more instructions, contextual history or possible actions may be asking its text model to do quite different work."
+          ]
+        },
+        {
+          "heading": "Current credit use depends on the selected model and world",
+          "paragraphs": [
+            "Later community documentation describes a system in which the chosen model and the material processed affect credit use. World instructions, tracked items, trigger conditions, concealed information and generated output can all contribute. The documentation identifies the summary process as subsidized by Friendly Fox. Current account allowances and credit packs are the places to verify the terms of a purchase.",
+            "For a player choosing a longer campaign, a short representative run is a better estimate than converting the old four-cent figure into a budget. Keep the model and world settings steady, note the credits spent across several turns, and include the types of action the campaign actually uses. The historical estimate explains the business behind the launch. The current world and its settings determine whether continuing it feels worth the cost now."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Decrypt’s launch interview with the developer",
+          "url": "https://decrypt.co/217340/infinite-worlds-generative-ai-text-adventure-game"
+        },
+        {
+          "label": "Community wiki on how Infinite Worlds processes a turn",
+          "url": "https://infiniteworlds.mywikis.wiki/wiki/How_Infinite_Worlds_works"
+        },
+        {
+          "label": "Arcanum RPGs’ Infinite Worlds research guide",
+          "url": "https://arcanumrpgs.com/blog/infinite-worlds/"
+        },
+        {
+          "label": "Players compare long-running worlds on r/InfiniteWorlds",
+          "url": "https://www.reddit.com/r/InfiniteWorlds/comments/1tt0ji3/how_well_does_this_game_work/"
+        }
+      ]
+    }
+  ]
+}

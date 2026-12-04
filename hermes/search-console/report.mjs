@@ -1,0 +1,207 @@
+import { sign } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
+
+const tokenEndpoint = "https://oauth2.googleapis.com/token";
+const scope = "https://www.googleapis.com/auth/webmasters.readonly";
+const siteDomain = "airpgscout.com";
+const platformHost = "ai-rpg-scout.betterwood6.chatgpt.site";
+const defaultProperty = "sc-domain:" + siteDomain;
+const properties = new Set([
+  defaultProperty,
+  ...[siteDomain, "www." + siteDomain, platformHost].map(
+    (host) => "https://" + host + "/",
+  ),
+]);
+const maxRows = 250;
+
+// Search Console calendar dates refer to Pacific time, including on DST transitions.
+export function reportWindow(days, now = new Date()) {
+  if (!Number.isInteger(days) || days < 1 || days > 90)
+    throw new Error("Choose a reporting window from 1 to 90 days.");
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/Los_Angeles",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    })
+      .formatToParts(now)
+      .map(({ type, value }) => [type, value]),
+  );
+  const midnight = Date.UTC(
+    Number(parts.year),
+    Number(parts.month) - 1,
+    Number(parts.day),
+  );
+  const dayBefore = (n) =>
+    new Date(midnight - n * 86400000).toISOString().slice(0, 10);
+  return { startDate: dayBefore(days + 2), endDate: dayBefore(3) };
+}
+
+async function tokenForServiceAccount(file, fetcher) {
+  let assertion;
+  try {
+    const key = JSON.parse(await readFile(file, "utf8"));
+    if (key.type !== "service_account" || !key.client_email || !key.private_key)
+      throw new Error();
+    const iat = Math.floor(Date.now() / 1000);
+    const encode = (obj) =>
+      Buffer.from(JSON.stringify(obj)).toString("base64url");
+    const unsigned =
+      encode({ alg: "RS256", typ: "JWT" }) +
+      "." +
+      encode({
+        iss: key.client_email,
+        scope,
+        aud: tokenEndpoint,
+        iat,
+        exp: iat + 3600,
+      });
+    assertion =
+      unsigned +
+      "." +
+      sign("RSA-SHA256", Buffer.from(unsigned), key.private_key).toString(
+        "base64url",
+      );
+  } catch {
+    throw new Error(
+      "Set GOOGLE_APPLICATION_CREDENTIALS to a readable Google service-account key on the editor host.",
+    );
+  }
+  const resp = await fetcher(tokenEndpoint, {
+    method: "POST",
+    redirect: "error",
+    signal: AbortSignal.timeout(20000),
+    body: new URLSearchParams({
+      grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
+      assertion,
+    }),
+  });
+  if (!resp.ok)
+    throw new Error(
+      "Google authentication failed (HTTP " +
+        resp.status +
+        "). Check service-account authorization and host time.",
+    );
+  const { access_token } = await resp.json();
+  if (typeof access_token !== "string" || !access_token)
+    throw new Error("Google did not return an access token.");
+  return access_token;
+}
+
+export async function collectReport({
+  days = 28,
+  property = defaultProperty,
+  now = new Date(),
+  credentials = process.env.GOOGLE_APPLICATION_CREDENTIALS,
+  fetcher = fetch,
+} = {}) {
+  if (!properties.has(property))
+    throw new Error("Choose a verified Scout property.");
+  const window = reportWindow(days, now);
+  const token = await tokenForServiceAccount(credentials, fetcher);
+  const endpoint =
+    "https://www.googleapis.com/webmasters/v3/sites/" +
+    encodeURIComponent(property) +
+    "/searchAnalytics/query";
+  const hostPattern =
+    property === defaultProperty
+      ? "(www[.])?airpgscout[.]com"
+      : new URL(property).hostname.replaceAll(".", "[.]");
+  const publicPages =
+    "^https://" +
+    hostPattern +
+    "/($|(games|articles|blog|reviews|comparisons|about|methodology|privacy)/([a-z0-9-]+/)?$)";
+  async function report(dimensions) {
+    const response = await fetcher(endpoint, {
+      method: "POST",
+      redirect: "error",
+      signal: AbortSignal.timeout(20000),
+      headers: {
+        Authorization: "Bearer " + token,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        ...window,
+        dimensions,
+        type: "web",
+        dataState: "final",
+        rowLimit: maxRows,
+        dimensionFilterGroups: [
+          {
+            filters: [
+              {
+                dimension: "page",
+                operator: "includingRegex",
+                expression: publicPages,
+              },
+            ],
+          },
+        ],
+      }),
+    });
+    if (!response.ok)
+      throw new Error(
+        "Search Console query failed (HTTP " +
+          response.status +
+          "). Verify the property, API access and quota.",
+      );
+    const data = await response.json();
+    return (data.rows || []).map(
+      ({ keys, clicks, impressions, ctr, position }) => ({
+        ...Object.fromEntries(dimensions.map((name, i) => [name, keys[i]])),
+        clicks,
+        impressions,
+        ctr,
+        averagePosition: position,
+      }),
+    );
+  }
+  const [pages, pageQueries] = await Promise.all([
+    report(["page"]),
+    report(["page", "query"]),
+  ]);
+  return {
+    source: "Google Search Console",
+    property,
+    ...window,
+    dateZone: "America/Los_Angeles",
+    searchType: "web",
+    dataState: "final",
+    rowLimitPerReport: maxRows,
+    pages,
+    pageQueries,
+  };
+}
+
+function options(argv) {
+  const values = {};
+  for (let i = 0; i < argv.length; i += 2) {
+    const [arg, value] = argv.slice(i, i + 2);
+    if (!value || !["--days", "--property"].includes(arg))
+      throw new Error(
+        "Usage: node report.mjs [--days 28] [--property sc-domain:airpgscout.com]",
+      );
+    values[arg.slice(2)] = arg === "--days" ? Number(value) : value;
+  }
+  return values;
+}
+
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
+  try {
+    console.log(
+      JSON.stringify(await collectReport(options(process.argv.slice(2)))),
+    );
+  } catch (error) {
+    console.error(
+      error instanceof Error
+        ? error.message
+        : "Search Console report unavailable.",
+    );
+    process.exitCode = 1;
+  }
+}

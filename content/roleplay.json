@@ -1,0 +1,2050 @@
+{
+  "games": [
+    {
+      "slug": "ai-realm",
+      "name": "AI Realm",
+      "genre": "Tabletop RPG",
+      "platform": "Web",
+      "official": "https://airealm.com/",
+      "summary": "AI Realm is a browser RPG with an AI game master, a fifth-edition-inspired character sheet and editable campaign records. Play solo or join an online party.",
+      "description": "Choose a built-in setting or build a custom solo world. NPC Cards store recurring characters, GM Guides hold setting details, and System Instructions govern how the narrator should run a turn. Roll from the sheet to bring ability and proficiency bonuses into the chat. Book, Portrait and Visual Novel modes offer different ways to read the same adventure.",
+      "bestFor": "Solo players who want a rules-based character and enjoy managing a homebrew campaign.",
+      "tradeoff": "The player may need to correct both a ruling and the stored notes that later replies use.",
+      "sources": [
+        {
+          "label": "AI Realm's Player’s Guide",
+          "url": "https://airealm.com/home/playersGuide"
+        },
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        },
+        {
+          "label": "Arcanum RPGs’ AI Realm review and V2 retest",
+          "url": "https://arcanumrpgs.com/blog/ai-realm-review/"
+        },
+        {
+          "label": "LowEndBox’s play report from a rogue campaign",
+          "url": "https://lowendbox.com/blog/play-dungeons-dragons-5e-with-ai-a-review-of-ai-realm-pros-cons-and-a-little-bit-about-what-makes-roleplaying-human/"
+        },
+        {
+          "label": "Nikita Vorontsov’s campaign comparison for CharGen",
+          "url": "https://char-gen.com/alternatives/ai-dungeon-master-apps"
+        },
+        {
+          "label": "AI Realm | System Instructions and linked dice release notes",
+          "url": "https://airealm.com/patch-notes/view/10"
+        },
+        {
+          "label": "AI Realm | Portrait and Visual Novel modes",
+          "url": "https://airealm.com/patch-notes/view/2"
+        }
+      ],
+      "playMode": "Solo or online multiplayer",
+      "accessSummary": "Free solo message allowance. Bronze is listed at US$7.99 per month. Hosting and premium-model use depend on the plan."
+    },
+    {
+      "slug": "ai-game-master",
+      "name": "AI Game Master",
+      "genre": "Party RPG",
+      "platform": "iOS, Android",
+      "official": "https://www.aigamemaster.app/",
+      "summary": "AI Game Master is a mobile, quest-based RPG for solo players and parties. Players type their moves while the app manages a main objective, encounters and recruitable companions.",
+      "description": "Build a custom adventure or choose a published one. Local Group supports up to four people on a single phone. Online groups join by code. Enemy cards expose health and defenses, while the encounter log records rolls and bonuses. A promoted champion can carry equipment and progress into another adventure.",
+      "bestFor": "Friends sharing a phone who want a mobile RPG with explicit quests and party actions.",
+      "tradeoff": "In online play each participant needs gameplay tokens, and creating the room requires a subscription.",
+      "sources": [
+        {
+          "label": "AI Game Master’s official FAQ",
+          "url": "https://www.aigamemaster.app/faq"
+        },
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "AI Game Master’s published US plans and token prices",
+          "url": "https://www.aigamemaster.app/pricing"
+        },
+        {
+          "label": "Arcanum RPGs’ AI Game Master play report",
+          "url": "https://arcanumrpgs.com/blog/ai-game-master-review/"
+        },
+        {
+          "label": "US App Store player reviews of AI Game Master",
+          "url": "https://apps.apple.com/us/app/ai-game-master-dungeon-rpg/id6475002750?platform=ipad&see-all=reviews"
+        },
+        {
+          "label": "Google Play player reviews of AI Game Master",
+          "url": "https://play.google.com/store/apps/details?gl=US&hl=en&id=com.aisuccess.ai_game_master"
+        }
+      ],
+      "playMode": "Solo, shared device for up to four, or online group",
+      "accessSummary": "Free manual token claims and optional packs. US packs start at $0.99 for 25 turns. Extra images and clips use Wonders."
+    },
+    {
+      "slug": "everweave",
+      "name": "Everweave",
+      "genre": "Fantasy RPG",
+      "platform": "Web, iOS, Android",
+      "official": "https://everweave.ai/",
+      "summary": "Everweave is a solo fantasy RPG for browsers, iOS and Android. You create a class-based hero, describe actions in text and resolve checks with visible dice.",
+      "description": "Creative mode uses a simpler memory system. Immersive mode gives individual characters memory and a dedicated dialogue view. Trade screens track purchases in silver, while combat tracks initiative, range, resources and turns. Free play is metered. Check the message allowance and the price of extra play inside your account.",
+      "bestFor": "Solo players who want open-ended actions, an illustrated cast and a referee who can let a risky move fail.",
+      "tradeoff": "A single encounter can occupy much of a session, and a character’s account can still disagree with the narrator or equipment panel.",
+      "sources": [
+        {
+          "label": "Everweave’s official game page",
+          "url": "https://everweave.ai/"
+        },
+        {
+          "label": "Endgame Studio’s November 4 Bugtober patch notes",
+          "url": "https://everweave.ai/news/bugtober-update"
+        },
+        {
+          "label": "Arcanum RPGs’ Everweave review and November retest",
+          "url": "https://arcanumrpgs.com/blog/everweave-review/"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        },
+        {
+          "label": "UK App Store player reviews of Everweave",
+          "url": "https://apps.apple.com/gb/app/everweave/id6747261740?platform=iphone&see-all=reviews"
+        }
+      ],
+      "playMode": "One player with AI companions",
+      "accessSummary": "A free message allowance is available. Additional play is sold through packs and subscriptions. Check the offer shown in your account."
+    },
+    {
+      "slug": "character-ai",
+      "name": "Character.AI",
+      "genre": "Character roleplay",
+      "platform": "Web, iOS, Android",
+      "official": "https://character.ai/",
+      "summary": "Character.AI is a character-chat platform on web, iOS and Android. Adults can use open-ended chat to improvise dialogue with a community-created character or one they design themselves.",
+      "description": "A persona gives you a role in the conversation. Story Memory holds a written recap and exact pinned exchanges, and a creator can attach a Lorebook for recurring setting details. Paid features include automatically captured Facts. Character.AI announced a court-supervised sale process in October 2026, a consideration for anyone starting a long-running project.",
+      "bestFor": "Adult solo roleplayers looking for interactive dialogue, distinctive speakers and control over the premise of a scene.",
+      "tradeoff": "Chat can improvise a convincing response while changing a clue or forgetting a consequence. The player supplies any independent rules or inventory.",
+      "sources": [
+        {
+          "label": "Character.AI’s Story Memory and Facts documentation",
+          "url": "https://blog.character.ai/memory/"
+        },
+        {
+          "label": "Character.AI’s September age and access update",
+          "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
+        },
+        {
+          "label": "Character.AI’s October 12 Chapter 11 announcement",
+          "url": "https://blog.character.ai/an-update-on-character-ai/"
+        },
+        {
+          "label": "Arcanum RPGs’ Character.AI review and dated updates",
+          "url": "https://arcanumrpgs.com/blog/characterai-review/"
+        },
+        {
+          "label": "DreamGen’s report on two Character.AI roleplay sessions",
+          "url": "https://dreamgen.com/blog/articles/character-ai-review"
+        },
+        {
+          "label": "Revtons’ Character.AI review",
+          "url": "https://www.revtons.com/review/characterai/"
+        }
+      ],
+      "playMode": "Solo character chat. Open-ended chat is restricted to adults",
+      "accessSummary": "Free chat includes Story Memory and pins. Subscriber features and model availability depend on the plan."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "ai-realm-review",
+      "title": "AI Realm review: editable campaigns and strong character sheets reward an involved player",
+      "category": "Review",
+      "summary": "AI Realm suits solo tabletop players who want control over the world, the character sheet and the GM’s instructions. Its dice and editable notes make errors easier to investigate. Players expecting the software to settle every ruling or remember every relationship unaided will have more work than they bargained for.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-realm"
+      ],
+      "sections": [
+        {
+          "heading": "Solo campaigns offer custom settings, while multiplayer has tighter limits",
+          "paragraphs": [
+            "AI Realm starts where a tabletop game usually starts: pick a world, choose a class, assign ability scores and give the character a background. The introductory form places important abilities first and offers to reassign rolled scores for the class. Experienced players can enter their own values. You can get to a recognizable fifth-edition-style character quickly, and inspect later rolls against a sheet whose numbers you helped choose.",
+            "For solo play, the default Al’Mundi setting is a practical introduction. It has a map and background material, and you can also choose a cyberpunk setting or supply a custom one. Each chat is its own campaign. The Player’s Guide describes multiplayer creation with the default fantasy setting, so a group coming specifically to play someone’s custom world should check that in the host’s account first. The custom solo campaign is the clearest reason to pick AI Realm over an adventure that chooses its world for you."
+          ]
+        },
+        {
+          "heading": "Linked dice expose the arithmetic behind a ruling",
+          "paragraphs": [
+            "In Dice Mode, clicking a skill or weapon can roll it and send the result to chat. A linked roll can draw its bonus from separate fields, including ability and proficiency. Updating those fields then updates the roll. For a character gaining levels or changing equipment, this saves recalculating the same bonus in several places. It also gives you a way to check a surprising result without having to reconstruct an entire combat in prose.",
+            "The rules still need a referee. LowEndBox’s earlier play report includes an enemy attack calculated using the player’s Strength modifier. Distinguishing the two characters is easy for someone who knows the rule, and much harder for someone trying to learn it from the narrator. This is why AI Realm scores 4 for mechanics and 3 for fairness. There are several meaningful systems behind a turn, but selecting the right rule and applying it to the right person remain separate jobs."
+          ]
+        },
+        {
+          "heading": "NPC Cards and the campaign summary make continuity repairable",
+          "paragraphs": [
+            "AI Realm stores character details, campaign history, GM Guides and NPC Cards separately. A guide can describe a rule that holds anywhere in a region. A card can hold what one person knows and wants. The summary records changes during play. Because you can edit each of them, a recurring mistake is often repairable at its source. Disable an NPC Card when its character is absent and it stops consuming active context while remaining available for a return visit.",
+            "The quality of that record depends partly on how you maintain it. A summary can preserve what a character did while losing the reason. A private entry on a card can supply a motive, but an enabled card cannot by itself prevent another character from acting on the same information. Players who like organizing an ongoing campaign gain leverage here. Someone looking to hand all the work of remembering and roleplaying a cast to the GM will still have to intervene."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where to correct an AI Realm campaign",
+            "columns": [
+              "Issue",
+              "Record or control",
+              "Effect on future play"
+            ],
+            "rows": [
+              [
+                "Incorrect equipment or modifier",
+                "Character Data or sheet field",
+                "A linked roll uses the updated field."
+              ],
+              [
+                "Returning character has the wrong goal",
+                "NPC Card",
+                "Enable the corrected card for relevant scenes."
+              ],
+              [
+                "A setting rule is missing",
+                "GM Guide",
+                "Keeps the rule available while that guide is active."
+              ],
+              [
+                "GM keeps taking the player’s turn",
+                "System Instructions",
+                "Applies the revised direction on the next generation."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "System Instructions let you tell the GM to leave your dialogue and decisions alone",
+          "paragraphs": [
+            "In Campaign Notes, the System Instructions editor lets you change how the GM handles pacing, checks, travel and character control. Enabled instructions apply to the next response, including a regenerated reply. The built-in agency guidance asks the narrator to leave decisions and speech to the player. Those instructions take priority over conflicting narration directions in GM Guides. That makes this the first setting to inspect if a GM keeps advancing a scene before you have finished talking.",
+            "An instruction is a request to the model, so leave room for an occasional overstep. The pencil below an AI message lets you remove an unwanted line while preserving the conversation after it. Editing your own earlier move has broader consequences: later turns are removed and the game continues from that decision. The distinction is valuable when most of a reply is worth keeping."
+          ]
+        },
+        {
+          "heading": "Portrait Mode gives dialogue clearer speakers. Visual Novel Mode changes its pace",
+          "paragraphs": [
+            "The plain Book view suits players who like reading a full response in one pass. Portrait Mode adds names, speaker colors and expressions beside dialogue. Visual Novel Mode uses character sprites and a background, with lines advanced individually. Free stock portraits and backgrounds make it possible to try the format before spending credits on custom expressions. The full chat log remains useful for finding an exact earlier exchange.",
+            "I would choose Portrait Mode for conversations with a larger cast. It answers the immediate question of who is speaking without asking you to page through every line. Visual Novel Mode is the more deliberate reading experience. Neither presentation changes what the character remembers or which modifier the GM should apply."
+          ]
+        },
+        {
+          "heading": "Check the model’s message cost before buying a larger allowance",
+          "paragraphs": [
+            "The free solo tier gives you room to try the sheet, adjust an instruction and bring a saved character back into play. Paid plans increase allowances and unlock hosting at eligible tiers. Model choice matters: one reply can cost several Premium Messages, and expanded context can raise the rate. Check the price on the selected model as well as the headline number of messages on the plan.",
+            "If you enjoy building a world and inspecting how the GM runs it, those controls support a campaign you can keep refining. For a player who primarily wants a prepared solo expedition with fewer records to tend, Everweave is the more direct route to play."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Realm's Player’s Guide",
+          "url": "https://airealm.com/home/playersGuide"
+        },
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        },
+        {
+          "label": "LowEndBox’s play report from a rogue campaign",
+          "url": "https://lowendbox.com/blog/play-dungeons-dragons-5e-with-ai-a-review-of-ai-realm-pros-cons-and-a-little-bit-about-what-makes-roleplaying-human/"
+        },
+        {
+          "label": "Nikita Vorontsov’s campaign comparison for CharGen",
+          "url": "https://char-gen.com/alternatives/ai-dungeon-master-apps"
+        },
+        {
+          "label": "Arcanum RPGs’ AI Realm review and V2 retest",
+          "url": "https://arcanumrpgs.com/blog/ai-realm-review/"
+        },
+        {
+          "url": "https://airealm.com/patch-notes/view/2",
+          "label": "AI Realm’s Portrait Mode and Visual Novel Mode release notes"
+        },
+        {
+          "url": "https://www.reddit.com/r/AIRealm/comments/1vsmiu3/how_to_stop_airealm_from_losing_the_plot/",
+          "label": "A player’s account of the AI Realm GM speaking for their hero"
+        },
+        {
+          "url": "https://www.reddit.com/r/AIRealm/comments/1ue9yyd/npcs_know_everything/",
+          "label": "AI Realm players discuss NPCs knowing private information"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/ai-realm-vs-everweave/",
+          "label": "AI Realm and Everweave compared for solo campaign play"
+        },
+        {
+          "label": "AI Realm | System Instructions and linked dice release notes",
+          "url": "https://airealm.com/patch-notes/view/10"
+        },
+        {
+          "label": "Dungeons Deep | AI Realm’s free allowance and monthly plan prices",
+          "url": "https://dungeonsdeep.ai/blog/ai-realm-review-2026"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3.5,
+          "reason": "Inventory, running summaries and enabled NPC Cards are editable. A compressed summary can still omit a detail that mattered in a later scene."
+        },
+        "npc": {
+          "score": 3,
+          "reason": "Character cards can retain individual goals and knowledge, but an NPC can still act on information another person learned privately."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "Solo players can choose a custom setting and reserve dialogue and decisions in System Instructions. Occasional narrator overreach may still need a manual edit."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "A roll from the skill or weapon sheet carries its modifier into chat, and classes, spell slots and equipment give successive turns real constraints."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "The sheet lets you audit a disputed modifier. In an earlier build, the GM applied a hero’s Strength to an enemy’s damage, an error a novice could easily accept."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Portrait Mode ties expressions to speakers, and Visual Novel Mode stages their dialogue against a scene background. Missing expressions fall back to a single portrait."
+        },
+        "access": {
+          "score": 4,
+          "reason": "Solo play includes a limited free message allowance. Bronze is listed at US$7.99 a month. The number of free messages and the cost of premium-model replies can vary."
+        },
+        "xFactor": {
+          "score": 3.5,
+          "reason": "Everweave suits a solo fantasy outing too. AI Realm is the harder one to replace for a player who enjoys designing a homebrew setting and its GM instructions as part of the hobby."
+        }
+      }
+    },
+    {
+      "slug": "ai-game-master-review",
+      "title": "AI Game Master review: shared-device quests work well, online groups need individual tokens",
+      "category": "Review",
+      "summary": "AI Game Master gives up to four local players a shared quest, recruitable characters and encounters with visible dice. It is an appealing choice for a group in one room. Online, a subscription opens the room and each player spends their own gameplay tokens.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-game-master"
+      ],
+      "sections": [
+        {
+          "heading": "Local Group is the strongest reason to choose AI Game Master",
+          "paragraphs": [
+            "AI Game Master is an iOS and Android RPG organized around adventures with a main objective. In Local Group, up to four players share one device and a party. Everyone can see the same enemy, argue over an approach and hand the phone to the person entering the move. A built-in game master gives the group enough structure to play without asking one friend to prepare an evening of material. Concise responses and adjustable text size are practical advantages when more than one person has to read the screen.",
+            "Solo Campaign also works, with NPCs available to recruit. The appeal is different from an unrestricted story generator. The main objective gives the player a way to finish, and side quests supply reasons to depart from it. Completing the main quest closes the chapter. If your favorite kind of campaign stays in one setting indefinitely, check the terms for sequels before investing in the run."
+          ]
+        },
+        {
+          "heading": "Custom and community adventures reduce preparation in different ways",
+          "paragraphs": [
+            "A community adventure provides someone else’s premise immediately. Building your own gives you separate fields for the world and for the story, characters and objective, with up to 1,500 characters in each. The separation is useful in play. A setting description can establish the rules of the world while a clear objective gives the party a reason to do something now. The game recognizes multiple genres, although some themes depend on a subscription or progress.",
+            "Intensity changes the sort of evening you are buying. A Peaceful custom adventure normally avoids fights, while higher settings give more space to encounter decisions. Keep Publish unchecked for a private custom adventure. Group members who primarily want to play together can reasonably choose a published starting point and put their time into party decisions instead of trying to author a whole setting before anyone plays."
+          ]
+        },
+        {
+          "heading": "Multiple attackers share a hit check and can deal separate damage",
+          "paragraphs": [
+            "Encounters accept up to three actions in one turn, which can belong to a single hero or several party members. In an ordinary attack the app uses a d20. Two attacks change the main dice to d12s and apply a split penalty. Three change them again. The offensive actions contribute to one result against Armor Class. If the combined attack succeeds, several actions can deal damage. Healing, recruitment and escape use their own checks. The interesting decision is whether the additional possible damage makes the changed odds worth taking.",
+            "The guide tells you how those rolls work. It also leaves the model to interpret which actions the player meant, which trait fits and whether a special ability or weakness applies. That distinction explains our 4 for mechanics and 3 for fairness. The party can plan around an enemy’s defenses, but it may have to read the result closely to discover how the app interpreted a maneuver."
+          ]
+        },
+        {
+          "heading": "Equipment bonuses matter more than rarity or item descriptions",
+          "paragraphs": [
+            "The illustrated enemy card puts health, armor, attack and conditions together. Its reverse shows information the party has uncovered. That is more useful during play than a decorative portrait alone: a group can look at the same information before agreeing on a turn. Paid Wonders can add extra pictures and scene videos. Those are optional purchases and have no bearing on whether an equipped weapon adds to an attack.",
+            "Earlier reviews reported strikingly named items that were easy to invent and unreliable to use. The encounter overhaul introduced visible equipment bonuses. Some gear adds to Attack, some adds to Armor Class and some serves only as a story object. The developer notes that old items can load without the newer fields. If a favorite item from an earlier adventure disappoints, check its current bonus before interpreting the result as a broken roll."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Read the enemy and equipment cards before attacking",
+            "columns": [
+              "Display",
+              "What to inspect"
+            ],
+            "rows": [
+              [
+                "Enemy card front",
+                "Health, Armor Class, attack and current conditions."
+              ],
+              [
+                "Enemy card back",
+                "Abilities or weaknesses the party has uncovered."
+              ],
+              [
+                "Equipped weapon",
+                "Attack bonus that can apply when the weapon is used."
+              ],
+              [
+                "Equipped armor",
+                "AC bonus on the character’s defense breakdown."
+              ],
+              [
+                "Legacy or story item",
+                "Whether a mechanical bonus is present at all."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Companions add distinct voices, but players still direct their actions",
+          "paragraphs": [
+            "An interested NPC can join the party with a generated sheet. The ability to recruit certain opponents makes an encounter more flexible than a race to zero health. Wound an enemy and it becomes easier to recruit, with Charm helping the attempt. A voice that remains recognizable in later dialogue makes a recruited companion worth more than a spare set of actions.",
+            "The combat guide says the game does not guarantee every party member will act independently. Include a companion’s name and intended move in the prompt when their help matters. For continuity outside a chapter, promoting a hero to champion allows equipment and progress to carry into other adventures. That is valuable for recurring characters, while an adventure’s social history can still require notes or a reminder."
+          ]
+        },
+        {
+          "heading": "Budget for individual turns before moving a group online",
+          "paragraphs": [
+            "Turn tokens fund play, and free claims require opening the app. A US pack starts at $0.99 for 25 turns. Explorer lists 1,000 monthly tokens for $14.99. Enthusiast lists unlimited gameplay tokens, revivals and sequels at $24.99 a month. Check your storefront, particularly if continued chapters or online hosting are the reason to subscribe.",
+            "Every online participant spends their own tokens. A host with an unlimited plan cannot cover the remaining party by upgrading. For an occasional game night, I would begin with Local Group and one complete quest. If the party wants a sequel or asynchronous play on separate phones, there will then be a specific feature worth paying for."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Game Master’s official FAQ",
+          "url": "https://www.aigamemaster.app/faq"
+        },
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "AI Game Master’s published US plans and token prices",
+          "url": "https://www.aigamemaster.app/pricing"
+        },
+        {
+          "label": "AI Game Master’s dated release notes",
+          "url": "https://www.aigamemaster.app/changelog"
+        },
+        {
+          "label": "Arcanum RPGs’ AI Game Master play report",
+          "url": "https://arcanumrpgs.com/blog/ai-game-master-review/"
+        },
+        {
+          "label": "US App Store player reviews of AI Game Master",
+          "url": "https://apps.apple.com/us/app/ai-game-master-dungeon-rpg/id6475002750?platform=ipad&see-all=reviews"
+        },
+        {
+          "label": "Google Play player reviews of AI Game Master",
+          "url": "https://play.google.com/store/apps/details?gl=US&hl=en&id=com.aisuccess.ai_game_master"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/everweave-vs-ai-game-master/",
+          "label": "Everweave and AI Game Master compared for solo and party play"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3,
+          "reason": "The quest log holds an objective in place and a promoted champion can carry gear into another adventure. Private details are easier to lose than equipment or quest progress."
+        },
+        "npc": {
+          "score": 3.5,
+          "reason": "Recruited companions can keep recognizable voices and respond differently to the same party. Evidence for a changed allegiance lasting across chapters is thinner."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "A party can take side jobs or recruit an enemy, although finishing the main quest closes the chapter. The player supplies the heroes’ moves, with limited evidence on how often the narrator adds unchosen dialogue."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Splitting attacks changes the dice and penalty, while a wounded enemy becomes easier to recruit. The party has good mechanical reasons to discuss a turn before typing it."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "Armor Class and equipped bonuses give the party an attack result it can check. The GM still decides which trait fits an improvised move and whether an ability counts."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Illustrated enemy cards put the portrait, health, defenses and conditions in one glanceable place. Scene pictures and clips offer extra atmosphere through the separate Wonders currency."
+        },
+        "access": {
+          "score": 4,
+          "reason": "Free tokens require a manual claim, and online guests spend their own turns even when the host subscribes. Local group play needs just one device."
+        },
+        "xFactor": {
+          "score": 4,
+          "reason": "A party can share a single phone in Local Group. Everweave covers a similar solo adventure but lacks this format for friends in the same room."
+        }
+      }
+    },
+    {
+      "slug": "everweave-review",
+      "title": "Everweave review: strong solo exploration, uneven rulings in dialogue",
+      "category": "Review",
+      "summary": "Everweave gives a solo player unusual freedom to improvise and enough visible rules to make a fight interesting. Choose it for a short fantasy expedition. Metered messages, variable character memory and social checks that can override good evidence weaken its case for a long mystery.",
+      "date": "2026-12-01",
+      "games": [
+        "everweave"
+      ],
+      "sections": [
+        {
+          "heading": "Character creation gets a solo player into a prepared fantasy setting",
+          "paragraphs": [
+            "Everweave runs in a browser and on iOS and Android. Choose a race, class, skills, stats, name and biography, then a mode and starting scene. Its appeal is the short distance from building a recognizable fantasy character to playing them. You can spend the first session seeing what the character does instead of designing the world that the GM will describe. For players who want a custom homebrew setting and detailed control of its records, AI Realm has the stronger preparation tools.",
+            "Once the opening is underway, the text box gives you considerable room to change direction. Old Greg’s Tavern, which develops a competing RPG, documented a run where Everweave abandoned its own opening and accepted an entirely different premise. The same run also shows the narrator adding actions after the player asked it to stop. Another play report found the game unusually restrained about controlling the hero. There is good evidence for route freedom, and less certainty about how reliably the narrator leaves every word and action to you."
+          ]
+        },
+        {
+          "heading": "Trade, dialogue and encounters give the text adventure distinct modes of play",
+          "paragraphs": [
+            "A conversation with an individual character can open a dedicated dialogue view. Shopping can open a trade menu with prices and a Deal button. A confrontation can move into an initiative sequence. The differences are consequential. Text entered while enemies are active can be treated as an action in the fight, even when the player was trying to leave that part of the story. Check the on-screen state before committing another message.",
+            "The trade screen is particularly useful. It gives a purchase a price, a clear point of agreement and an inventory result you can inspect. In one published transaction, both the narrator and the equipment screen deducted a coin correctly but disagreed about the starting balance. For another purchase, the amount the interface lets you spend is the practical figure. For a campaign with an important economy, the disagreement is worth knowing about."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "What state does each Everweave screen establish?",
+            "columns": [
+              "Screen",
+              "Information you can verify",
+              "Where interpretation still matters"
+            ],
+            "rows": [
+              [
+                "Dialogue",
+                "Which named character is in the conversation.",
+                "Whether they remember a disclosure and react consistently."
+              ],
+              [
+                "Trade",
+                "Price, selected items and confirmation of a deal.",
+                "Whether the narrated balance matches Equipment."
+              ],
+              [
+                "Initiative",
+                "Participants, health and whether the fight is still active.",
+                "Whether the next free-text move is interpreted as intended."
+              ],
+              [
+                "Roll card",
+                "The displayed result and target for a check.",
+                "Whether this particular choice warranted a check."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Distance, initiative and visible rolls make combat Everweave’s best rules system",
+          "paragraphs": [
+            "The combat revision tracks simplified distance, resources and actions. Weapon or spell range can therefore matter. The player explicitly ends the turn, and the initiative panel shows who is participating and how their health has changed. Enemies can flee or surrender. A companion may resist an order that conflicts with their own goals. These details give a player more meaningful choices than selecting attacks until the narrator declares victory.",
+            "The roll cards are readable against the illustrated scenery, and character portraits provide a face for dialogue. Some reported portraits conflict with the character described in the text, which is noticeable in a game that asks you to distinguish recurring people. Still, the visuals serve play particularly well in a fight. A result you might have missed in a paragraph of action is visible as a card beside the current encounter state."
+          ]
+        },
+        {
+          "heading": "Social checks can overrule evidence already established in play",
+          "paragraphs": [
+            "Everweave scores higher for mechanical depth than fairness. The gap is clearest in social scenes. Arcanum’s published courtroom sequence had a rational judge ignore decisive evidence after the player failed a Charisma check. A penalty for stumbling through an argument could have been credible. Treating the evidence itself as ineffective made the player’s earlier work feel irrelevant. A roll can be mathematically fair while deciding something it had little reason to decide.",
+            "Players can inspect roll statistics and choose optional Karmic Dice to reduce streaks on eligible checks outside combat. Neither setting changes the question the GM assigns to a roll. If you most enjoy solving a mystery by producing evidence with established consequences, the courtroom example is a substantive drawback. It is less central to a short expedition where a failed check can lead to another route."
+          ]
+        },
+        {
+          "heading": "New characters use Everweave’s revised AI. Existing adventures keep the earlier version",
+          "paragraphs": [
+            "Creative and Immersive modes approach memory differently. Immersive gives individual characters memory of their own, and the developer has worked on the handoff between dialogue and the narrator. The revised AI core was introduced for new characters. Existing adventures kept their previous core to avoid changing the behavior of an established cast. Installing the same game version does not make an old hero and a fresh hero equivalent tests.",
+            "Independent returns found better recall in a new adventure and occasional errors over a longer stretch. A private disclosure can disappear, or a remembered item can become attached to the wrong person. That is why I would choose Everweave more readily for exploration than for a campaign that relies on who knew what. The game has enough structure to make choices matter now. Long-term social consequences are a less dependable part of the bargain."
+          ]
+        },
+        {
+          "heading": "US players can buy 100 messages for $2.99 or subscribe from $5.99 a month",
+          "paragraphs": [
+            "Everweave offers free messages, subscriptions and one-off packs. Apple’s US listing shows $2.99 for 100 messages and $5.99 per month for the Adventurer plan. Prices and account allowances can vary, so check the balance, reset date and purchase terms where you play. A long dialogue uses turns just as surely as an encounter does, and a clarification can use one without advancing either.",
+            "Start with a short solo adventure that includes a conversation and a fight. If you like both and want more moves, a pack has an obvious purpose. A subscription makes more sense once you know how quickly your style of play exhausts the allowance."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Everweave’s official game page",
+          "url": "https://everweave.ai/"
+        },
+        {
+          "label": "Endgame Studio’s November 4 Bugtober patch notes",
+          "url": "https://everweave.ai/news/bugtober-update"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        },
+        {
+          "label": "Arcanum RPGs’ Everweave review and November retest",
+          "url": "https://arcanumrpgs.com/blog/everweave-review/"
+        },
+        {
+          "label": "UK App Store player reviews of Everweave",
+          "url": "https://apps.apple.com/gb/app/everweave/id6747261740?platform=iphone&see-all=reviews"
+        },
+        {
+          "label": "Everweave’s Google Play listing and player reviews",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.endgame.everweave"
+        },
+        {
+          "url": "https://arcanumrpgs.com/blog/ai-realm-vs-everweave/",
+          "label": "AI Realm and Everweave compared for solo campaign play"
+        },
+        {
+          "label": "Apple App Store | Everweave US pricing and in-app purchases",
+          "url": "https://apps.apple.com/us/app/everweave/id6747261740"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3,
+          "reason": "Fresh heroes use the revised memory system, and some early details survive a return to the same scene. A companion’s private disclosure or the owner of a keepsake can still get lost."
+        },
+        "npc": {
+          "score": 2.5,
+          "reason": "Companions have individual conversations and may resist orders that clash with their aims. A bad persuasion roll can also make an established character abandon a conviction the scene had just demonstrated."
+        },
+        "agency": {
+          "score": 3.5,
+          "reason": "Players can redirect the opening or leave a quest. Published play accounts disagree about whether the narrator reliably leaves the hero’s subsequent actions to the player."
+        },
+        "mechanics": {
+          "score": 4,
+          "reason": "Initiative, distance, remaining actions, equipment and class abilities all affect what a hero can attempt before ending a turn."
+        },
+        "fairness": {
+          "score": 3,
+          "reason": "Defense targets and roll breakdowns make an ordinary fight easy to follow. A social roll can still outweigh conclusive evidence already in the scene."
+        },
+        "visuals": {
+          "score": 4,
+          "reason": "Painted scenery surrounds compact roll cards, and the initiative panel keeps health visible during a fight. NPC portraits occasionally clash with the person described in the text."
+        },
+        "access": {
+          "score": 4,
+          "reason": "Browser and mobile versions make it easy to start, but the message balance and reset window can interrupt an expedition even when the next turn is just a correction."
+        },
+        "xFactor": {
+          "score": 3.5,
+          "reason": "Everweave provides a prepared fantasy setting for a solo player who wants to begin exploring. AI Realm gives more of the worldbuilding work to the player."
+        }
+      }
+    },
+    {
+      "slug": "character-ai-review",
+      "title": "Character.AI review: a strong character-chat library with few RPG rules",
+      "category": "Review",
+      "summary": "Character.AI is a good choice for adults who want one-to-one roleplay, a wide choice of creator-made characters and control over selected memories. Its core chat has little independent adjudication, so a paid plan will not turn it into a reliable referee for an RPG campaign.",
+      "date": "2026-12-01",
+      "games": [
+        "character-ai"
+      ],
+      "sections": [
+        {
+          "heading": "Creator-made characters are a better reason to join than game-style bots",
+          "paragraphs": [
+            "Character.AI’s basic proposition is easy to understand. Browse a library of characters, open a conversation and supply your side of the exchange. A persona establishes who you are playing. The character creator’s greeting and setup establish who you are talking to. There is little preparation between choosing a role and finding out whether the writing suits you. In a genre where setting up the world can take a full session, that is a genuine strength.",
+            "The consequences of the creator’s choices become apparent quite quickly. A character with a clear point of view can sustain disagreement and make a short scene feel collaborative. An elaborate greeting can lead to surprisingly interchangeable replies if the character has little motivation beyond answering you. Sampling several creators’ interpretations of the same role is a better use of the library than assuming the first popular result represents the quality of the whole service."
+          ]
+        },
+        {
+          "heading": "Single-character chats sustain a voice more readily than group cards",
+          "paragraphs": [
+            "The strongest published roleplay accounts are about exchanges with one character. A recognizable manner of speaking and a reason to resist the player do a great deal for a scene. Cards that try to speak for several people have a harder job. Over a long exchange the voices can converge, and information given to one character can appear in another’s account. The same platform can feel quite different depending on how much the creator is asking one card to do.",
+            "Control of the player’s side also varies. You can steer an exchange in a new direction without waiting for an authored quest branch. Players have nevertheless reported bots supplying their persona’s reactions or writing their replies. That is a more important limit for someone who wants exclusive control of a protagonist than for a writer happy to improvise on whatever the model contributes. A fresh chat with a different card is inexpensive, and often more revealing than upgrading the one that already frustrated you."
+          ]
+        },
+        {
+          "heading": "Memory tools preserve selected facts, with extra controls behind c.ai+",
+          "paragraphs": [
+            "Story Memory gives a chat a short written premise. Pinning protects the wording of a particular message. Both are available on the free experience. The paid Facts feature can collect details about the persona, the main character or side characters, and the user can edit or disable those entries. When starting another chat, an eligible user can decide whether to copy Facts into the new one. That gives a recurring relationship some continuity without forcing every conversation to continue the same plot.",
+            "Memory and reasoning deserve separate judgments. In a mystery session published by DreamGen, a competing roleplay service, characters could refer back to details while producing contradictory accounts of an alibi. Inspecting memory can tell you whether an important admission is available. It cannot determine whether a later accusation logically follows from it. That difference is particularly noticeable in mysteries, where a player expects the answer to exist before proposing it."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "What Character.AI can preserve during roleplay",
+            "columns": [
+              "Control",
+              "What stays available",
+              "Practical limit"
+            ],
+            "rows": [
+              [
+                "Story Memory",
+                "A short premise you write.",
+                "Update it when the situation changes."
+              ],
+              [
+                "Pin to Memory",
+                "The original wording of a selected message.",
+                "A pinned event can be historical rather than current."
+              ],
+              [
+                "Facts on c.ai+",
+                "Selected persona and character details, including automatic entries.",
+                "Review details before copying them into another chat."
+              ],
+              [
+                "Imagine Gallery on mobile",
+                "Images generated from chat moments.",
+                "An image is not an authoritative record of a character’s knowledge."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Core chat has no independent rules for equipment, checks or consequences",
+          "paragraphs": [
+            "A game-style character can describe a failed attempt, offer choices or narrate a cost. Those consequences depend on what the character writes next. Ordinary chat supplies no shared character sheet that different creators’ characters must honor, and no common procedure for deciding a disputed roll. Our higher score for NPC behavior and lower one for mechanical depth reflect that difference. A convincing exchange can be a satisfying form of play even when the software would make an unreliable judge of a contest.",
+            "If the hobby is writing dialogue, the freedom to continue or reconstruct a scene is often desirable. If the hobby is managing a limited resource or winning a challenge under known rules, it removes an essential part of the activity. Before paying, decide which kind of satisfaction you want from the service."
+          ]
+        },
+        {
+          "heading": "Imagine illustrates selected messages without tracking the game world",
+          "paragraphs": [
+            "The main interface uses small avatars and speech bubbles. On mobile, Imagine Message can turn a particular character reply into an illustration, and Imagine Gallery collects the generated images. You can browse them by persona, save a favorite or explore variations. This is most useful as a way to keep visual highlights from a conversation you already like. The gallery gives them a place outside a long scroll of messages.",
+            "An illustration is a separate interpretation of the text. If a location, object or appearance must stay consistent for later play, preserve the relevant description in memory. Selecting an attractive variation establishes which image you saved. It does not record an inventory change or settle what the character knows."
+          ]
+        },
+        {
+          "heading": "Adults can try character chat free. Paid plans add memory and style controls",
+          "paragraphs": [
+            "Open-ended character chat is for adults. Under-18 users have a separate experience. The free offering includes messaging and basic memory tools. Lite introduced a daily allowance of premium-style messages and extra pins, with a published US monthly price of $4.99. c.ai+ includes the fuller memory suite. Check current regional terms and distinguish the chat style you want from the memory control you need.",
+            "The company announced a Chapter 11 sale process in October 2026. Keep your own copy of writing you want to retain. For a short exchange with a favorite character, the free route is an easy recommendation. Pay when an actual limitation, such as managing facts across recurring chats, is getting in the way. A larger allowance for a chat model will do little for a campaign that needs an inventory and a referee."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arcanum RPGs’ Character.AI review and dated updates",
+          "url": "https://arcanumrpgs.com/blog/characterai-review/"
+        },
+        {
+          "label": "DreamGen’s report on two Character.AI roleplay sessions",
+          "url": "https://dreamgen.com/blog/articles/character-ai-review"
+        },
+        {
+          "label": "Revtons’ Character.AI review",
+          "url": "https://www.revtons.com/review/characterai/"
+        },
+        {
+          "label": "Character.AI’s Story Memory and Facts documentation",
+          "url": "https://blog.character.ai/memory/"
+        },
+        {
+          "label": "Character.AI’s September age and access update",
+          "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
+        },
+        {
+          "label": "Character.AI’s October 12 Chapter 11 announcement",
+          "url": "https://blog.character.ai/an-update-on-character-ai/"
+        },
+        {
+          "label": "Character.AI’s November 5 transaction notice",
+          "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/"
+        },
+        {
+          "url": "https://blog.character.ai/imagine-gallery/",
+          "label": "Character.AI’s Imagine Message and Gallery announcement"
+        },
+        {
+          "url": "https://www.reddit.com/r/CharacterAI/comments/1kw9cjx/",
+          "label": "Character.AI players describe bots speaking for their personas"
+        },
+        {
+          "url": "https://blog.character.ai/new-styles-new-plan/",
+          "label": "Character.AI’s free messaging and subscription tier comparison"
+        }
+      ],
+      "ratings": {
+        "continuity": {
+          "score": 3,
+          "reason": "Story Memory and pins retain selected details, while paid Facts can be edited. Remembering a detail does not ensure the model reasons consistently from it."
+        },
+        "npc": {
+          "score": 3.5,
+          "reason": "A well-written one-to-one character can resist a request and retain a distinct voice. A large cast on one card can start to sound alike, making a lasting change of heart harder to follow."
+        },
+        "agency": {
+          "score": 3,
+          "reason": "There is considerable freedom to steer a conversation or try a different creator’s version of the same role. Players also report bots writing their persona’s actions or replies for them."
+        },
+        "mechanics": {
+          "score": 1.5,
+          "reason": "Personas and memory controls help stage a conversation, but ordinary chat has no shared procedure for rolling a check, spending a resource or resolving a contested move."
+        },
+        "fairness": {
+          "score": 2,
+          "reason": "A character can refuse a request in a way that fits the role, yet core chat offers no independent procedure for resolving incompatible accounts or disputed outcomes."
+        },
+        "visuals": {
+          "score": 3,
+          "reason": "Speech bubbles and small avatars keep the exchange easy to read. On mobile, Imagine can illustrate a selected message and save the image to a gallery, while most of the scene still unfolds in text."
+        },
+        "access": {
+          "score": 5,
+          "reason": "Adults can try characters, send messages and pin key exchanges for free. Automatic Facts and the more detailed memory controls require c.ai+."
+        },
+        "xFactor": {
+          "score": 3.5,
+          "reason": "Several services offer creator-made characters. The mobile Imagine gallery gives a player a way to turn a favorite exchange with one of those characters into a saved, illustrated scene."
+        }
+      }
+    },
+    {
+      "slug": "ai-realm-npc-cards",
+      "title": "How to create, organize and verify an NPC Card in AI Realm",
+      "category": "Guide",
+      "summary": "Open NPC Cards in an active campaign’s Notes, create a record with the AI NPC Assistant, then check its contents and enabled state. Labels and the context footer help you keep a growing cast usable.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-realm"
+      ],
+      "sections": [
+        {
+          "heading": "Open NPC Cards in the campaign that needs the character",
+          "paragraphs": [
+            "Choose the active adventure, open Notes and select NPC Cards. Cards belong to the campaign and can be kept even while their contents are disabled. Before creating one, search or filter the existing cast. Different spellings, titles or aliases can make one recurring person look like several. Correcting a single existing card is easier than persuading the GM to reconcile two descriptions.",
+            "Expand the AI NPC Assistant and supply the information that has already been established: a name, role, current goal and one relevant relationship. Select Update NPCs. AI Realm’s V2 guide lists a cost of one message for this action. The assistant generates a fuller description from what you gave it, so read the result. Anything it has invented becomes potential material for a later reply if you leave it on the card."
+          ]
+        },
+        {
+          "heading": "Edit motives and private knowledge separately from public rules",
+          "paragraphs": [
+            "Open the card and use its edit control to correct an entry. Add Section is useful when a character has private knowledge, a changing relationship or a specific obligation that gets lost inside a general biography. One sentence identifying who learned what, and from whom, is often enough. A section labeled private organizes your own record. The label does not enforce an information barrier between people in the fiction.",
+            "Put setting-wide instructions and procedures in a GM Guide. Record a completed event in Campaign Summary. Keep the current owner of a carried item in Character Data. Duplicating the same information across all three places and an NPC Card can make a later change surprisingly laborious. If the character changes allegiance, update the current allegiance on the card. The summary can still retain the earlier alliance as part of the campaign history."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "A compact NPC Card template",
+            "text": "Name and aliases: [names used in dialogue]\nRole and current goal: [one role and one immediate priority]\nKnows: [established detail and how it was learned]\nRelationship: [person or faction, current position, reason]\nLast change: [event that altered the goal or relationship]"
+          }
+        },
+        {
+          "heading": "Use labels to enable the cast relevant to the scene",
+          "paragraphs": [
+            "Create a label with New Label and assign it from Edit Labels on the individual card. Location and faction are useful first choices. Each card can have multiple labels, so you can find the same character with either filter. After filtering, the bulk actions can enable or disable that group. Check exceptions individually when changing location, particularly companions who travel with the party.",
+            "Enabled NPC Cards take up active context alongside Character Data, GM Guides and the summary. Look at the footer in Notes after switching a large group on. Disabling a group releases space while retaining the cards for a future return. When a town contains many people but only two of them are present, enable those two. The others’ portraits and records remain available to you."
+          ]
+        },
+        {
+          "heading": "Check the saved card and the next reply separately",
+          "paragraphs": [
+            "Reopen the card, confirm the text saved and check that it is enabled. Then let the character answer a request affected by the recorded motive. Leave the motive out of the player’s message. If the response fits, the card is serving its purpose. If it does not, check for a duplicate card, a conflicting campaign summary or an automatic note that changed the character’s current position.",
+            "A correct card followed by a disappointing answer is also possible. The game has access to a useful description but still has to write someone who acts on it. Change a vague motive into a concrete priority if the character keeps agreeing with everything. Adding more unrelated biography consumes context without necessarily improving the next decision."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Diagnose an NPC who keeps contradicting the campaign",
+            "columns": [
+              "What you find",
+              "What to change"
+            ],
+            "rows": [
+              [
+                "The right card exists but is disabled",
+                "Enable it and check the context footer."
+              ],
+              [
+                "Two enabled cards describe the same person",
+                "Reconcile the records and disable the obsolete one."
+              ],
+              [
+                "The active card and summary disagree",
+                "Update the current state and preserve the historical event separately."
+              ],
+              [
+                "All records agree but the response is generic",
+                "Clarify the immediate motive or revise that response."
+              ]
+            ]
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        },
+        {
+          "label": "AI Realm's Player’s Guide",
+          "url": "https://airealm.com/home/playersGuide"
+        },
+        {
+          "label": "Nikita Vorontsov’s campaign comparison for CharGen",
+          "url": "https://char-gen.com/alternatives/ai-dungeon-master-apps"
+        }
+      ]
+    },
+    {
+      "slug": "ai-realm-edit-or-regenerate",
+      "title": "How to edit or regenerate an AI Realm message without losing the turns you want",
+      "category": "Guide",
+      "summary": "Use the pencil on an AI reply for a local correction. Regenerate replaces the latest AI answer. Editing an earlier player message removes the subsequent conversation, so inspect what depends on the change before choosing that option.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-realm"
+      ],
+      "sections": [
+        {
+          "heading": "Identify whether the error is in the reply, the player input or Notes",
+          "paragraphs": [
+            "Start with the exact sentence you want to change and the last correct turn before it. If the GM misspelled a name once, the problem may occupy one message. If the player entered a different action from the one they intended, everything after that action may need to change. If the same error reappears across replies, inspect the persistent record first. Correcting the latest sentence is unlikely to remove an outdated entry in Character Data.",
+            "In Notes, check the records appropriate to the issue. Equipment belongs with the character data, a recurring person has an NPC Card, and a campaign event may be in the summary. An instruction about pacing or when the GM should pause may instead be active in System Instructions. Knowing which of these is wrong lets you avoid rewriting turns that were based on sound information."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "AI Realm message controls and what each preserves",
+            "columns": [
+              "Control",
+              "Use it when",
+              "What to expect"
+            ],
+            "rows": [
+              [
+                "Edit an AI message",
+                "A specific narrator detail is wrong.",
+                "Only the selected message changes."
+              ],
+              [
+                "Regenerate",
+                "The latest entire answer needs another take.",
+                "A replacement follows the same player input."
+              ],
+              [
+                "Edit a player message",
+                "You intend to change the decision that subsequent events followed.",
+                "Later turns are removed and a new continuation starts."
+              ],
+              [
+                "Edit Notes",
+                "Multiple replies inherit the same stale fact.",
+                "Future replies can use the correction. Existing chat text still needs its own edit."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Edit an AI reply to preserve the messages that follow it",
+          "paragraphs": [
+            "Select the pencil beneath the narrator’s message, change the incorrect portion and save. AI Realm documents that editing an AI response changes only that message. This is the least disruptive way to repair a wrong name, equipment description or line of unwanted player dialogue when you want to keep the remainder of the exchange. Read the next message after saving. It stays as originally written even if it repeated the earlier error.",
+            "For a significant fact, check the related note once as well. A sentence about handing over an item and an inventory entry answer different questions. Correcting the sentence does not establish that the saved inventory now reflects the intended transfer. If both persisted correctly, continue from the latest turn rather than replaying the exchange."
+          ]
+        },
+        {
+          "heading": "Use Regenerate when the latest answer needs a fresh interpretation",
+          "paragraphs": [
+            "Regenerate replaces the most recent AI reply while keeping the player input that produced it. It is the right scale for an answer whose tone or timing is wrong throughout. Copy a line you particularly want to keep before requesting the alternative. If there is only one sentence to repair and the rest is strong, the narrator-message pencil is the smaller intervention.",
+            "A second reply can repeat a problem caused by the original instruction. If the GM keeps skipping time or supplying the player’s speech, inspect the enabled rules in Campaign Notes. System Instructions apply when a reply is regenerated too. Put the intended behavior there if it should apply generally, or make the immediate action clearer if it applies to just this turn."
+          ]
+        },
+        {
+          "heading": "Edit a player message only when a new continuation is intended",
+          "paragraphs": [
+            "The pencil under your own earlier message changes that input, removes later messages on both sides and asks the GM to continue from the revised point. The guide describes a limited range of recent messages for this operation. Check that the edit control exists on the turn you want. Copy any later text that you want to retain before committing the change.",
+            "After a consequential rewrite, reopen the relevant Notes sections and check the actual current state. Confirm the new player message, the continuation immediately after it and the corresponding inventory, relationship or summary entry. That short readback is a stronger verification than simply seeing a new paragraph appear in chat."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Realm's Player’s Guide",
+          "url": "https://airealm.com/home/playersGuide"
+        },
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        },
+        {
+          "label": "LowEndBox’s play report from a rogue campaign",
+          "url": "https://lowendbox.com/blog/play-dungeons-dragons-5e-with-ai-a-review-of-ai-realm-pros-cons-and-a-little-bit-about-what-makes-roleplaying-human/"
+        },
+        {
+          "label": "AI Realm | System Instructions and linked dice release notes",
+          "url": "https://airealm.com/patch-notes/view/10"
+        }
+      ]
+    },
+    {
+      "slug": "ai-game-master-shared-device",
+      "title": "How to set up AI Game Master for up to four people on one phone",
+      "category": "Guide",
+      "summary": "Choose Local Group, add the players’ heroes and agree how the group will read and submit turns. A shared encounter prompt can contain up to three actions, even when four people are playing.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-game-master"
+      ],
+      "sections": [
+        {
+          "heading": "Choose Local Group for players sharing the same device",
+          "paragraphs": [
+            "Start a new adventure on the iOS or Android app and choose Local Group. The mode supports up to four people on one device. Each player can take responsibility for a hero, while the app handles the setting, the main objective and the consequences of submitted actions. The other modes solve different problems. Solo Campaign can include recruitable NPC companions. Online Campaign lets people join by code from separate devices and requires a subscriber to create the room.",
+            "For a first local game, agree who will handle the phone during setup. In character creation, players can define an appearance, class and background, or let the GM fill omitted fields from the main character concept. Confirm the names together. Those names are useful later when several people want to contribute to the same turn."
+          ]
+        },
+        {
+          "heading": "Choose an existing adventure or define one clear main objective",
+          "paragraphs": [
+            "A community adventure provides a prepared opening. If the group wants its own premise, Build Your Own Quest offers up to 1,500 characters for the world and another 1,500 for the story, objectives and major characters. Use the setting field for boundaries the GM should respect throughout play. Put the main objective in the second field so everyone can recognize when the group has finished. Leave Publish unchecked for a private creation.",
+            "Choose the intensity together. Peaceful adventures normally avoid fights. A group that came to try the encounter system will get more out of Balanced or a tougher setting. This decision affects how the evening is spent, so make it before spending time polishing portraits or arguing over music. Those presentation choices are easier to adjust for the people in the room."
+          ]
+        },
+        {
+          "heading": "Adjust response length and type size before the first full turn",
+          "paragraphs": [
+            "Set the narration to Concise, Balanced or Verbose according to how the group intends to read. A short response is easier to pass around. Longer narration can work when one person enjoys reading aloud. Increase type size if two people will be reading over the same screen, and check text speed so the reader does not have to wait for each sentence to appear.",
+            "Read the first complete answer before settling on the setup. The playback options affect how long people wait between decisions. Changing response length or asking someone else to type can be more effective than urging a quieter player to contribute. Wait for GM generation to finish before minimizing the app, especially during an encounter or character generation."
+          ]
+        },
+        {
+          "heading": "Name the actors and limit an encounter turn to three actions",
+          "paragraphs": [
+            "Discuss the intended order before submitting a move. The encounter prompt supports up to three actions total, which can belong to one or more characters. State the actor, their action and the target. An instruction involving four players is not automatically four separate actions. Extra attacks change the main attack dice and introduce a split penalty, while healing or an attempt to recruit uses its own resolution.",
+            "Read the result back to the group: which actions did the app recognize, whose ability did it apply, and did initiative advance? If two actions were treated as one, use shorter clauses and name the people involved next time. Rotate who gets first choice across encounters. There is no need to squeeze a fourth hero into a crowded prompt simply to ensure everyone gets time on the phone."
+          ],
+          "artifact": {
+            "type": "checklist",
+            "caption": "Before sending a Local Group encounter turn",
+            "items": [
+              "Read back the names, intended actions and targets.",
+              "Count no more than three intended actions in the message.",
+              "Check whether the party intends one focused attack or several combined attacks.",
+              "Inspect the resulting rolls before ending or planning the next turn."
+            ]
+          }
+        },
+        {
+          "heading": "Check every player’s token balance before switching to online play",
+          "paragraphs": [
+            "To move to separate devices, arrange an Online Campaign and distribute its join code. The subscribed host creates the adventure. Each participant spends their own gameplay tokens, and a guest who runs out cannot take a turn. Pick the online turn convention before starting: fixed order for an evening together, or the first available player to act for a group playing at different times. The practical sign of a successful setup is that every participant can join and submit a move under the rule the group chose."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "AI Game Master’s official FAQ",
+          "url": "https://www.aigamemaster.app/faq"
+        },
+        {
+          "label": "AI Game Master’s published US plans and token prices",
+          "url": "https://www.aigamemaster.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "ai-game-master-token-budget",
+      "title": "AI Game Master token prices: compare packs, monthly plans and multiplayer costs",
+      "category": "Guide",
+      "summary": "Subtract your existing balance before paying for more turns. In the US listing, 25 tokens cost $0.99 and 350 cost $9.99. A $14.99 Explorer month makes sense for heavier play, while extra art, subscription benefits and online guests have separate costs.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-game-master"
+      ],
+      "sections": [
+        {
+          "heading": "A gameplay token buys a turn. Wonders pay for extra media",
+          "paragraphs": [
+            "Open the gameplay balance before visiting the shop. The developer prices gameplay at one token per turn. Record how many turns remain and estimate the additional turns you expect to need before the next planned break. A player with eight tokens who expects to make twenty more moves needs twelve additional tokens. A 25-token pack covers that gap. More tokens per dollar only amounts to a saving if you use them.",
+            "Wonders belong to a separate balance used for additional AI pictures and cinematic videos. Even the unlimited gameplay plans distinguish these purchases. If your immediate problem is an interrupted adventure, verify which balance the purchase adds to. A successful media purchase can leave the number of playable turns unchanged."
+          ]
+        },
+        {
+          "heading": "Compare the smallest pack combinations that cover the shortfall",
+          "paragraphs": [
+            "The developer’s published US prices checked December 1, 2026 were $0.99 for 25 tokens, $4.99 for 150 and $9.99 for 350. That makes the approximate per-turn prices 4.0, 3.3 and 2.9 cents. Those unit prices answer a different question from the total bill. To cover forty more turns, two small packs cost $1.98, well below a medium pack. To cover about 140 turns, one medium pack beats six small ones.",
+            "At a shortfall of exactly 300, two medium packs cost $9.98. One larger pack costs one cent more and supplies fifty more turns. That is a useful example of when the nominally more expensive cart has greater practical value. Compare your own storefront’s price, tax and offers before buying. The arithmetic below uses listed US prices without tax or free claims."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "US one-time pack examples for additional gameplay turns",
+            "columns": [
+              "Additional turns needed",
+              "Purchase",
+              "Listed US cost"
+            ],
+            "rows": [
+              [
+                "12",
+                "One 25-token pack",
+                "$0.99"
+              ],
+              [
+                "40",
+                "Two 25-token packs",
+                "$1.98"
+              ],
+              [
+                "140",
+                "One 150-token pack",
+                "$4.99"
+              ],
+              [
+                "300 exactly",
+                "Two 150-token packs",
+                "$9.98"
+              ],
+              [
+                "301 to 350",
+                "One 350-token pack",
+                "$9.99"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Explorer costs less than two large packs for a 600-turn month",
+          "paragraphs": [
+            "Explorer lists 1,000 gameplay tokens per month for $14.99. A player expecting roughly 600 turns in a single billing month spends less on Explorer than on two large packs at $19.98. For roughly 300 turns, the one-off options above cost less. Estimate activity within the billing period. The Explorer allowance resets monthly, which makes the gap between a thousand available turns and the number actually played important.",
+            "Enthusiast lists unlimited gameplay tokens, free revivals and free sequels at $24.99 a month. The higher Game Master tier lists unlimited stories and additional privileges. Compare the benefits you expect to use. A player who finishes short quests and starts a different character each time has little reason to count sequels as a saving. Confirm the renewal terms and local price in the purchase screen."
+          ]
+        },
+        {
+          "heading": "Each online player needs tokens even when the host subscribes",
+          "paragraphs": [
+            "Online Campaign requires a subscriber to create the room, but an online participant uses their own tokens. When estimating the cost for several people, write down the deficit for each account. Combining everybody’s balances into a group total can conceal the fact that a single guest will run out halfway through. A larger purchase by the host cannot fill that gap.",
+            "The player guide describes five free tokens claimable every four hours by opening the app and pressing the receive button. Count the claims you are likely to make before the next session. Once the pack or subscription is active, verify the gameplay balance or entitlement on the account that will use it, particularly before inviting guests into an online campaign."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Game Master’s published US plans and token prices",
+          "url": "https://www.aigamemaster.app/pricing"
+        },
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "US App Store player reviews of AI Game Master",
+          "url": "https://apps.apple.com/us/app/ai-game-master-dungeon-rpg/id6475002750?platform=ipad&see-all=reviews"
+        }
+      ]
+    },
+    {
+      "slug": "everweave-dice-history",
+      "title": "How to read Everweave’s roll statistics and choose Karmic Dice",
+      "category": "Guide",
+      "summary": "Use a roll card to investigate one failed check and the profile statistics to inspect a longer sequence. Karmic Dice only changes eligible player rolls outside combat. A difficult target, missing modifier or questionable ruling calls for a different diagnosis.",
+      "date": "2026-12-01",
+      "games": [
+        "everweave"
+      ],
+      "sections": [
+        {
+          "heading": "Start with the individual roll and the target it had to beat",
+          "paragraphs": [
+            "Find the roll card in the scene that produced the surprising outcome. Note the displayed result and target and, when available, the die face and modifiers. Keep the action that triggered it alongside those numbers. A low die result, a high difficulty and a missing skill adjustment can all produce a failure. Only the first is about luck. Endgame Studio’s combat update added more detailed roll breakdowns directly in the chat.",
+            "Use a plain threshold calculation to read the result. If a single ordinary d20 roll plus 3 must reach 15, the lowest successful face is 12. Nine faces out of twenty succeed. With a +1 bonus the lowest successful face becomes 14, leaving seven successful faces. This simplified example assumes no advantage or special rules. It shows why two identical-looking failures can come from quite different odds."
+          ]
+        },
+        {
+          "heading": "Open the profile to inspect a run of die results",
+          "paragraphs": [
+            "Everweave added Dice Roll Statistics to the profile in September 2026. The section includes individual die results and combined account statistics. Use the individual records to inspect the sequence that caught your attention. Use the aggregate for a broader view of the faces that have appeared. The aggregate alone does not tell you how challenging the actions were, what the individual targets were, or whether the GM selected the appropriate ability.",
+            "A small sample can look much stranger than it is. In the first example, eleven faces out of twenty fail. If all three checks were independent and otherwise identical, the chance of three consecutive failures would be (11/20)³, about 16.6 percent. Different targets or conditions invalidate that calculation. A list of three failed actions is therefore a poor substitute for three records that show the actual rolls."
+          ]
+        },
+        {
+          "heading": "Karmic Dice excludes combat, advantage and disadvantage",
+          "paragraphs": [
+            "The optional Karmic Dice setting was introduced in November and is off by default. According to the studio it limits long streaks of successes and failures and gives some help to less optimized builds. The documented scope is rolls by the player character outside combat. Checks made with advantage or disadvantage are excluded, and the game keeps statistics for Karmic Dice separately.",
+            "Choose the setting for the experience you want on eligible checks. An exploration-focused player frustrated by repeated ordinary failures has a reason to try it. A player who prefers unadjusted streaks can leave it off. If the frustration comes from attacks during initiative, the switch cannot explain the earlier results or repair future attacks. Compare records from the same kind of check before drawing conclusions about the change."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which Everweave results can Karmic Dice adjust?",
+            "columns": [
+              "Recorded situation",
+              "Eligible?",
+              "How to interpret it"
+            ],
+            "rows": [
+              [
+                "Ordinary player check outside combat with setting on",
+                "Yes",
+                "Compare with other eligible checks using the same setting."
+              ],
+              [
+                "Ordinary player check outside combat with setting off",
+                "No",
+                "Useful as a baseline when the conditions are comparable."
+              ],
+              [
+                "Player attack during combat",
+                "No",
+                "Inspect the attack, equipment, modifier and defense."
+              ],
+              [
+                "Check with advantage or disadvantage",
+                "No",
+                "Account for the special roll condition separately."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Save the action and consequence when the ruling was the problem",
+          "paragraphs": [
+            "Even a correct roll can produce a consequence that makes little sense. In a documented Everweave courtroom scene, a failed social roll led the judge to dismiss decisive evidence. If that sort of result is the issue, the useful record contains the original action, what had already been established, the requested check, the result and the resulting change in the scene. The die face alone says nothing about whether the GM should have called for persuasion.",
+            "For a mechanical concern, include the character’s equipment, relevant ability, whether initiative was active and whether Karmic Dice was eligible. A report that distinguishes an absent bonus from an unreasonable narrated consequence makes the specific problem much easier to understand."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Endgame Studio’s September roll-statistics release",
+          "url": "https://everweave.ai/news/september-minor-update-roll-statistics-and-achievements"
+        },
+        {
+          "label": "Endgame Studio’s November 4 Bugtober patch notes",
+          "url": "https://everweave.ai/news/bugtober-update"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        },
+        {
+          "label": "Arcanum RPGs | Everweave courtroom play report",
+          "url": "https://arcanumrpgs.com/blog/everweave-review/"
+        }
+      ]
+    },
+    {
+      "slug": "character-ai-story-memory-guide",
+      "title": "Character.AI memory guide: when to write a note, pin a message or edit a Fact",
+      "category": "Guide",
+      "summary": "Use written Story Memory for the current situation and a pin for an exchange whose exact words matter. Subscribers can also correct automatically captured Facts and decide whether to carry them into a new chat.",
+      "date": "2026-12-01",
+      "games": [
+        "character-ai"
+      ],
+      "sections": [
+        {
+          "heading": "The notebook opens Memory for the current conversation",
+          "paragraphs": [
+            "Tap the notebook icon in the chat header or open Memory from the chat menu. Start with one contradiction you can describe precisely. A character using the wrong name, repeating a promise that has already been fulfilled and misunderstanding why someone is angry are different problems. A corrected name may take four words. The reason for the anger may need the speaker, the decision and its consequence.",
+            "Written Story Memory and pinned messages are available on the free tier. The subscriber tools add capacity and finer control over what the system captures. For someone whose main problem is a single stale detail, start with the free controls. Buying additional memory space leaves the incorrect information in place until somebody changes it."
+          ]
+        },
+        {
+          "heading": "Write the present state and pin the exchange that established it",
+          "paragraphs": [
+            "Use a short written note for something the next reply needs to know. Name the people involved, state what changed and remove the previous arrangement when it expires. A line such as “The original delivery was cancelled. The replacement is due on Monday” conveys more than two pinned discussions about possible delivery dates. The character can still decide how to react to the delay.",
+            "Long-press a message and choose Pin when exact wording is important. A promise with a deadline, an admission or an agreement the player plans to quote is a good candidate. Character.AI says written and pinned material is protected when older chat context gets condensed. Keeping a message available makes it useful evidence for a later reply. The character may still interpret it incorrectly. A pin that says an object was borrowed can remain accurate long after the object has been returned."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Where to correct a Character.AI memory problem",
+            "columns": [
+              "What needs to survive",
+              "Control",
+              "What to check later"
+            ],
+            "rows": [
+              [
+                "A precise line of dialogue",
+                "Long-press the message and pin it.",
+                "The exchange is available in Story Memory."
+              ],
+              [
+                "The current status of an agreement",
+                "Write a short update in Story Memory.",
+                "An older pin still describes history accurately."
+              ],
+              [
+                "A trait attributed to the wrong person",
+                "Open that person’s Facts tab on an eligible plan.",
+                "The incorrect Fact was edited or disabled."
+              ],
+              [
+                "Established facts in a new conversation",
+                "Review Facts before choosing whether to copy them.",
+                "Only the intended continuity follows the character."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Subscribers can correct Facts under the person they describe",
+          "paragraphs": [
+            "Facts can be captured automatically for the player’s persona, the character in the chat or another character mentioned in it. Inspect the corresponding tab before writing a second correction elsewhere. An opinion assigned to the wrong person is especially troublesome: another sentence explaining the opinion may strengthen the mistake if the original entry still names the wrong speaker. Edit or disable the incorrect Fact. You can also add a specific one yourself.",
+            "Memory Usage shows which material is occupying space. Free accounts get a simpler view, while subscribers get the full visualization. Check it when deciding what to retire from a long campaign. The display is useful for housekeeping. It cannot tell you which part of a particular response followed from an old pin, a Fact or the model’s own guess."
+          ]
+        },
+        {
+          "heading": "Verify the change in play before copying Facts to another chat",
+          "paragraphs": [
+            "Ask for an action whose outcome depends on the correction without giving the answer away in the question. If the replacement is due on Monday, ask what remains outstanding. The character should be able to account for the original cancellation and leave the replacement open. Simply asking whether Monday is the new date puts the missing information in your own message.",
+            "When a subscriber starts a new chat with the character, the service offers an option to copy Facts forward. Choose it for an actual continuation after checking the persona and side-character entries. Start an unrelated version of the character with fresh memory. A clean chat is particularly useful for replaying an opening because the character can learn a relationship again in the order this version of the story establishes it."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Character.AI’s Story Memory and Facts documentation",
+          "url": "https://blog.character.ai/memory/"
+        },
+        {
+          "label": "DreamGen’s report on two Character.AI roleplay sessions",
+          "url": "https://dreamgen.com/blog/articles/character-ai-review"
+        },
+        {
+          "label": "Revtons’ Character.AI review",
+          "url": "https://www.revtons.com/review/characterai/"
+        }
+      ]
+    },
+    {
+      "slug": "ai-realm-vs-everweave",
+      "title": "AI Realm vs Everweave: campaign editing or a stronger solo referee?",
+      "category": "Comparison",
+      "summary": "Choose AI Realm to write a setting, inspect character records and correct the campaign yourself. Choose Everweave for a solo fantasy game with visible checks, turn-based encounters and companions the game manages.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-realm",
+        "everweave"
+      ],
+      "sections": [
+        {
+          "heading": "AI Realm suits homebrew authors and Everweave suits solo fantasy players",
+          "paragraphs": [
+            "AI Realm makes an unusually large share of a campaign accessible to the person playing it. NPC Cards, GM Guides, a Campaign Summary and editable character data let you specify which information the narrator should use. That is attractive to a player bringing an existing setting, a custom class or recurring characters from another campaign. It takes work even when the opening adventure is already satisfactory.",
+            "Everweave starts from a fantasy hero and a prepared situation. You can take actions outside the suggested direction, but equipment, trade and encounters have their own screens and state. A refusal matters here: the game can reject a claim, call for a check or keep a fight in progress when the player would like to move on. It is the closer fit for someone who wants to sit on the player’s side of a solo table."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "AI Realm and Everweave by campaign priority",
+            "columns": [
+              "What you want to do",
+              "AI Realm",
+              "Everweave"
+            ],
+            "rows": [
+              [
+                "Author a setting",
+                "Write and toggle GM Guides and NPC Cards.",
+                "Choose a fantasy character and start, then redirect the adventure through play."
+              ],
+              [
+                "Repair a continuity error",
+                "Inspect and edit relevant notes, summary and character data.",
+                "Consult the dialogue, equipment or trade record associated with the error."
+              ],
+              [
+                "Play a fight",
+                "Roll from the character sheet and review the ruling.",
+                "Use initiative, range, resources, roll details and End Turn."
+              ],
+              [
+                "Play with a recurring cast",
+                "Maintain active cards for the people who matter now.",
+                "Immersive mode gives individual characters memory."
+              ],
+              [
+                "Budget your time",
+                "Allow time to maintain editable records.",
+                "Allow time for a single encounter to hold the scene."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "AI Realm exposes the notes behind a returning character",
+          "paragraphs": [
+            "An AI Realm NPC Card can hold a character’s role, relationships and other custom sections. Enable the card when that character matters, or leave it stored but inactive when the campaign moves elsewhere. Put shared customs and setting instructions in a GM Guide. Use Campaign Summary for developments that happened in play. These records share a finite context allowance, so activating the entire cast makes it harder to spend that space on the people actually present.",
+            "There is a practical reason to accept the upkeep. If the GM gives a returning character the wrong affiliation, you can inspect the card, check its enabled state and amend the information available for the next turn. Decisions about what to remember remain accessible even after several sessions. Players who dislike stopping to edit may find the same control laborious, particularly when a correct note still produces an inconsistent reply."
+          ]
+        },
+        {
+          "heading": "Everweave gives companions their own memory and room to refuse",
+          "paragraphs": [
+            "Immersive mode handles individual characters through dialogue and separate memories. Companions can follow an order in combat when it fits their motives. Leaving a companion behind or exchanging equipment also gives those relationships practical consequences outside conversation. You usually interact with the person and their gear directly, without writing a dossier to explain them to the game.",
+            "This works less well for a campaign where precise ownership or a private disclosure must survive intact. The game passes information between individual dialogue and narration. A correct detail can become associated with the wrong person in a later reply. AI Realm gives a meticulous campaign author more places to diagnose that failure. Everweave offers the solo player more uncertainty about how a companion will take an instruction, which may be exactly what makes the relationship worth playing."
+          ]
+        },
+        {
+          "heading": "Everweave’s encounter sequence makes combat harder to overrule",
+          "paragraphs": [
+            "Everweave tracks initiative, simplified distance and the resources available on a turn. An attack has a roll breakdown, equipment can affect the result, and End Turn moves the encounter forward. In Old Greg’s published trial a fight with one opponent occupied turns 16 through 29. That is one encounter, but it illustrates a genuine pacing difference: switching subjects in the text box needn’t end combat. A player wanting an evening of dialogue may resent the same persistence that makes a difficult battle satisfying.",
+            "AI Realm lets you roll from its character sheet and inspect or edit individual fields. Dice Mode and Edit Mode give a click on the same field quite different jobs. The arrangement suits a player who recognizes an incorrect modifier and wants to repair it. It is a weaker reason to choose the game if part of the attraction of a referee is having someone else settle an unfavorable result."
+          ]
+        },
+        {
+          "heading": "Compare AI Realm’s active context with Everweave’s message allowance",
+          "paragraphs": [
+            "Before committing to AI Realm, check that the active material for your actual cast will fit the account allowance. Test one note change and one roll from the sheet. If those controls are the reason you want to play, a longer campaign gives them time to earn their keep. For Everweave, check the message allowance inside the account and give it enough turns for a conversation and a fight, not just character creation. People resuming an old hero should also know that November’s revised AI core applied to newly created characters. The hero you intend to resume is the most relevant basis for a purchase."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        },
+        {
+          "label": "LowEndBox’s play report from a rogue campaign",
+          "url": "https://lowendbox.com/blog/play-dungeons-dragons-5e-with-ai-a-review-of-ai-realm-pros-cons-and-a-little-bit-about-what-makes-roleplaying-human/"
+        },
+        {
+          "label": "Endgame Studio’s November 4 Bugtober patch notes",
+          "url": "https://everweave.ai/news/bugtober-update"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        },
+        {
+          "label": "Arcanum RPGs’ Everweave review and November retest",
+          "url": "https://arcanumrpgs.com/blog/everweave-review/"
+        }
+      ]
+    },
+    {
+      "slug": "everweave-vs-ai-game-master",
+      "title": "Everweave vs AI Game Master: solo fantasy or a party on one phone?",
+      "category": "Comparison",
+      "summary": "AI Game Master supports up to four local players and lets a group build its own quest. Everweave is the better mobile choice for one player who wants a class-based fantasy campaign with explicit range, turns and companion behavior.",
+      "date": "2026-12-01",
+      "games": [
+        "everweave",
+        "ai-game-master"
+      ],
+      "sections": [
+        {
+          "heading": "Local Group gives AI Game Master a clear advantage for a shared device",
+          "paragraphs": [
+            "AI Game Master has an actual Local Group mode. Up to four people can play their heroes on one device, discuss a move and enter it together. That matters for choices outside combat as much as for dividing up attacks. Each person has a character whose interests can differ from the others’. Groups playing from different devices can start an Online Campaign, where different hosting and token rules apply.",
+            "Everweave has one player hero. The companions who travel and fight alongside that hero are controlled by the game. A second person can help choose an action or read the dialogue aloud, but the game gives them no separate player slot. For a party on a sofa that is a substantial limitation. Alone, it is part of the appeal: you can give a companion an order and discover whether it fits the character’s goals."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Everweave and AI Game Master for mobile play",
+            "columns": [
+              "Session requirement",
+              "Everweave",
+              "AI Game Master"
+            ],
+            "rows": [
+              [
+                "People on one device",
+                "One player hero and AI companions.",
+                "Local Group supports up to four players."
+              ],
+              [
+                "Starting material",
+                "Fantasy classes and prepared starts.",
+                "Custom world and quest fields, or a community adventure."
+              ],
+              [
+                "During combat",
+                "Range, resources and a manual end to each turn.",
+                "Up to three named actions interpreted from a message."
+              ],
+              [
+                "Dice visibility",
+                "Roll cards explain checks and attacks.",
+                "Show All Rolls, hide enemy tables or hide both sides’ tables."
+              ],
+              [
+                "Play from separate homes",
+                "Continue the solo adventure.",
+                "A subscribed host creates an online campaign. Players join by code and use their own tokens."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Everweave builds around a fantasy class. AI Game Master starts with a quest brief",
+          "paragraphs": [
+            "Everweave’s classes come with identifiable abilities rather than just a descriptive label. A fighter’s Action Surge and a rogue’s Sneak Attack give two characters different reasons to care about the order of a fight. Prepared starts reduce the amount of setting design before play. The free-text input leaves considerable room to change direction once the campaign begins.",
+            "AI Game Master lets the creator enter up to 1,500 characters of world settings and another 1,500 for the story, objectives and major characters. Intensity ranges from Peaceful to Brutal. Its themes include fantasy, horror and science fiction, with some genre options tied to subscription or progression. A group that wants to agree on tone and objective in advance gets more from those controls than a player hoping to discover a world with minimal preparation. Community Adventures offer a shorter route if you want to try the system before composing a brief."
+          ]
+        },
+        {
+          "heading": "Everweave tracks position and resources. AI Game Master resolves a written party plan",
+          "paragraphs": [
+            "Everweave’s simplified distance tracking gives weapon and spell range a job. Initiative, resource use and the End Turn control let you see where the hero stands before committing. The dialogue and trade screens offer different interactions during exploration. An encounter already in progress can take a substantial part of an evening, especially when the rolls go badly.",
+            "AI Game Master lets the party describe up to three actions in an encounter message. Name the actor and the intended action for each. Multiple offensive actions contribute to a combined result, with different attack dice and a split penalty. Healing, recruitment and escape have their own resolutions. It is worth reading the interpretation when a move fails: teaming up changed both the potential damage and the odds that the attack landed. Story Mode can hide the dice tables while keeping the rolls underneath, which is useful when everyone would rather follow the narration on a small screen."
+          ]
+        },
+        {
+          "heading": "Online AI Game Master uses each participant’s tokens, even with a paid host",
+          "paragraphs": [
+            "AI Game Master’s ordinary rate is one token per gameplay turn. Its published US pricing lists a 25-token pack at $0.99 and 150 tokens at $4.99. Additional images and clips use a separate currency, Wonders. The player guide also describes five free tokens claimable every four hours by opening the game and collecting them. Check current prices and conditions inside the app, particularly outside the US.",
+            "A subscriber creates an online adventure and other players join by code. Each person spends their own tokens. One member running out can therefore interrupt play even though the host still has an allowance. Local Group avoids that coordination problem when everybody is already together. Everweave’s allowance and offers are shown in the player’s account. For one fantasy player, compare the cost of enough messages to finish a real encounter. For a group, first check whether the service can seat everyone who is expected to play."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Game Master’s official FAQ",
+          "url": "https://www.aigamemaster.app/faq"
+        },
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "AI Game Master’s published US plans and token prices",
+          "url": "https://www.aigamemaster.app/pricing"
+        },
+        {
+          "label": "Everweave’s official game page",
+          "url": "https://everweave.ai/"
+        },
+        {
+          "label": "Endgame Studio’s November 4 Bugtober patch notes",
+          "url": "https://everweave.ai/news/bugtober-update"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        },
+        {
+          "label": "UK App Store player reviews of Everweave",
+          "url": "https://apps.apple.com/gb/app/everweave/id6747261740?platform=iphone&see-all=reviews"
+        }
+      ]
+    },
+    {
+      "slug": "character-ai-vs-ai-realm",
+      "title": "Character.AI vs AI Realm for mystery roleplay: character interviews or a case file?",
+      "category": "Comparison",
+      "summary": "Choose Character.AI for an adult dialogue-led mystery with a particular character. Choose AI Realm when the case requires an editable cast, a shared chronology and a record of what the player has discovered.",
+      "date": "2026-12-01",
+      "games": [
+        "character-ai",
+        "ai-realm"
+      ],
+      "sections": [
+        {
+          "heading": "Character.AI starts with one speaker. AI Realm tracks a cast between interviews",
+          "paragraphs": [
+            "Character.AI is the more direct route to an interesting conversation. Pick or create a suitable character, choose the player’s persona and begin asking questions. The appeal is in directing tone and following up on an unexpected response. A witness who refuses to answer can be a better contribution to an interview than one who supplies a perfect chronological recap. Open-ended character chat is restricted to adult accounts.",
+            "AI Realm asks how you want the campaign organized. An NPC Card can identify a character, a GM Guide can hold common setting rules and Campaign Summary can record the investigation so far. The work begins to pay off when a second or third interview must agree with the first about dates and locations while allowing the speakers to disagree about motives. One conversation rarely justifies much preparation. A case that the group intends to resume next month usually does."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Character.AI and AI Realm for a recurring mystery",
+            "columns": [
+              "What the case requires",
+              "Character.AI",
+              "AI Realm"
+            ],
+            "rows": [
+              [
+                "Start an interview",
+                "Choose a character and persona, then begin the chat.",
+                "Prepare an NPC Card if the witness will recur."
+              ],
+              [
+                "Preserve the exact statement",
+                "Pin the original message in the current chat.",
+                "Record important evidence in campaign notes."
+              ],
+              [
+                "Keep public facts consistent",
+                "Attach a shared, keyword-triggered Lorebook to relevant characters.",
+                "Put common setting facts in an enabled GM Guide."
+              ],
+              [
+                "Correct a mistaken relationship",
+                "Check Story Memory and, on supported plans, the relevant Facts tab.",
+                "Edit the NPC Card and check the active summary."
+              ],
+              [
+                "Resume a case with several witnesses",
+                "Review each chat and what the author deliberately shared.",
+                "Inspect one campaign’s summary, cards and active guides."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Character.AI can preserve exact testimony and still leave a contradiction unresolved",
+          "paragraphs": [
+            "Pinning a message preserves the words the speaker used. Written Story Memory gives the current conversation a concise account of what has been established. On an eligible subscription, Facts can capture information about the persona and other characters and can be edited. These tools help with the particular weakness of a long interview: a character can give a confident answer late in the chat that contradicts an earlier answer the player remembers clearly.",
+            "The player still has to decide whether that contradiction is a deliberate lie or a continuity error. In DreamGen’s published mystery session, a suspect could refer to specific earlier details while offering a confused account of the investigation. That is a drawback for a puzzle where every inconsistency is supposed to be a clue. For a character writer willing to accept, correct or develop a surprising reply, it is a tolerable price for spontaneous dialogue."
+          ]
+        },
+        {
+          "heading": "AI Realm lets you separate witness knowledge from the public timeline",
+          "paragraphs": [
+            "Put facts shared across the setting in a GM Guide. Give the relevant witnesses NPC Cards with individual relationships and limits on what they know. Record discoveries in Campaign Summary only after the player has made them. The system can update records as play progresses, and the player can edit them. A mistaken identification can therefore be corrected in the record most likely to bring it back, instead of being disputed afresh in every subsequent interview.",
+            "Enabled cards and guides use part of the campaign’s active context. Turning on every statement, rumor and personal connection at once makes it harder to learn why the GM gave someone a particular answer. Enable the material the current scene needs. This suits a campaign author or a player comfortable sharing responsibility for the case. A solo detective hoping to discover a fixed solution may dislike seeing so much of the material used to generate the mystery."
+          ]
+        },
+        {
+          "heading": "Share established setting facts and keep the answer under the designer’s control",
+          "paragraphs": [
+            "Character.AI’s linked Lorebooks can give several characters access to the same entry when a keyword appears. A building’s opening hours belong there if both interviewees would know them. A private confession is more convincing when kept with the character or conversation that established it. The in-chat Lorebook viewer is another reason to think carefully about putting a solution in a shared entry.",
+            "AI Realm has better places to maintain a case over several sittings, but an enabled guide remains information available to the GM. Separating notes improves consistency. Neither product promises that a character will reason correctly from every clue or that the narrator will keep the solution hidden until the player earns it. For a strict deduction game, give the case designer a private chronology and identify the earliest legitimate route to each decisive fact. For improvised interviews, Character.AI can be the simpler choice precisely because the player does not need that whole structure. A reversal can become part of the writing rather than invalidate a carefully constructed puzzle."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Character.AI’s Story Memory and Facts documentation",
+          "url": "https://blog.character.ai/memory/"
+        },
+        {
+          "label": "Character.AI’s July Lorebook announcement",
+          "url": "https://blog.character.ai/lorebook/"
+        },
+        {
+          "label": "DreamGen’s report on two Character.AI roleplay sessions",
+          "url": "https://dreamgen.com/blog/articles/character-ai-review"
+        },
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        },
+        {
+          "label": "AI Realm's Player’s Guide",
+          "url": "https://airealm.com/home/playersGuide"
+        },
+        {
+          "label": "Arcanum RPGs’ AI Realm review and V2 retest",
+          "url": "https://arcanumrpgs.com/blog/ai-realm-review/"
+        },
+        {
+          "label": "Character.AI’s September age and access update",
+          "url": "https://blog.character.ai/continuing-to-build-upon-our-safety-priorities/"
+        }
+      ]
+    },
+    {
+      "slug": "ai-game-master-november-encounter-update",
+      "title": "AI Game Master’s November 22 encounter update adds equipment bonuses",
+      "category": "News",
+      "summary": "AI Game Master added attack rolls, Armor Class and equipment bonuses to encounters on November 22, 2026. Returning players should inspect older items because their original records may lack the fields used by the new combat system.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-game-master"
+      ],
+      "sections": [
+        {
+          "heading": "An item’s Attack or AC field determines its combat benefit",
+          "paragraphs": [
+            "Digital Dynasty’s encounter overhaul gives players something more specific to inspect than the description of a weapon. An item with an Attack bonus can contribute when the character equips it and describes using it in an action. Gear with an AC bonus improves defense while equipped. An item with neither field can still serve a purpose in the story. Its name alone does not establish a combat benefit.",
+            "This changes how to read older coverage. Before the overhaul, Arcanum described a player who could introduce a legendary sword by writing it into the adventure. The current guide still allows players to create items by describing them. What changed is how a weapon contributes when the app resolves a confrontation. Creating a sword in the story and receiving a bonus on an attack are now separate events players can inspect."
+          ]
+        },
+        {
+          "heading": "Older items can reopen as Common or without a bonus",
+          "paragraphs": [
+            "A pre-update item may lack rarity or combat data. The player guide warns that it can then appear as Common or carry no bonus, even if it has considerable history in the campaign. Check the entry on the character who owns it before assuming a disappointing roll means the weapon has stopped working. A change to the description can leave its combat fields exactly as they were.",
+            "For equipment with a bonus, rarity sets the possible value. A Common item adds one. A Rare item can add one or two. Epic, Legendary and Gygax items use bonus dice of d4, d6 and d10 respectively. A higher-rarity die can still produce a low number on a particular roll, and rarity itself does not guarantee a combat bonus. Compare the actual fields before replacing a reliable equipped item."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "AI Game Master equipment checks after the November 22 update",
+            "columns": [
+              "What the item shows",
+              "Effect to expect",
+              "Where to verify it"
+            ],
+            "rows": [
+              [
+                "Attack bonus",
+                "Can apply when the equipped item is used in the action.",
+                "Use one named weapon and inspect the attack result."
+              ],
+              [
+                "AC bonus",
+                "Improves defense while equipped.",
+                "Open the Endurance breakdown on the wearer’s sheet."
+              ],
+              [
+                "No combat bonus",
+                "Still usable as a story object.",
+                "Read the actual fields before interpreting the item’s name."
+              ],
+              [
+                "Older item now showing Common",
+                "Legacy data may lack newer fields.",
+                "Check the loaded item before judging its fighting value."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Attack rolls show what the game recognized in an improvised move",
+          "paragraphs": [
+            "In the revised encounters, the game interprets a written move, selects the relevant trait and rolls against the enemy’s Armor Class. Describe one attack with a named equipped weapon to isolate its contribution. Using an unequipped item incurs a penalty of two. For a defensive item, open the Endurance explanation on the character sheet and check the AC breakdown. Its effect belongs on the defense, regardless of which weapon the player attacks with.",
+            "The encounter can resolve several party actions from one message. Additional offensive actions change the dice and introduce a split penalty, which makes that kind of turn a poor first check of an old weapon’s bonus. Choose Show All Rolls while inspecting the arithmetic. Hiding a dice table in Story Mode changes the display while the game continues to resolve the rolls. The November announcement introduced a first version of the system, so its release notes are evidence of the change and the current player guide is the better reference for the rules on screen."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "AI Game Master’s dated release notes",
+          "url": "https://www.aigamemaster.app/changelog"
+        },
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "Arcanum RPGs’ AI Game Master play report",
+          "url": "https://arcanumrpgs.com/blog/ai-game-master-review/"
+        }
+      ]
+    },
+    {
+      "slug": "everweave-bugtober-old-campaigns",
+      "title": "Everweave’s Bugtober patch updates old campaigns but reserves the new AI core for new heroes",
+      "category": "News",
+      "summary": "On November 4, 2026, Everweave revised combat, companion behavior and dialogue handoffs. Existing characters receive system fixes. Create a new character to play with the revised AI core.",
+      "date": "2026-12-01",
+      "games": [
+        "everweave"
+      ],
+      "sections": [
+        {
+          "heading": "Only newly created characters receive Bugtober’s revised AI core",
+          "paragraphs": [
+            "Endgame Studio spent October on reported problems with memory, combat, dialogue and equipment. Its November 4 release combined changes to the game systems with changes to the models and instructions behind the storyteller. Only newly created characters receive the revised AI core. The studio said switching it inside an ongoing campaign could alter the behavior of companions players already knew.",
+            "A returning player can therefore use an existing character to assess the combat and interface fixes. Creating a second hero is useful for comparing how the new storyteller plans and narrates. It also avoids giving up a long-running campaign solely to find out what changed. When discussing the update, identify the character’s creation date and whether it uses Creative or Immersive mode. Two people on the same app version can be hearing different narrators."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Which Everweave character receives each change?",
+            "columns": [
+              "Change",
+              "Applies to",
+              "Where it appears"
+            ],
+            "rows": [
+              [
+                "November 4 combat rework",
+                "Existing and new heroes.",
+                "Range, resources and End Turn in encounters."
+              ],
+              [
+                "November 4 dialogue and companion fixes",
+                "Existing and new heroes.",
+                "Handoffs between character dialogue and narration."
+              ],
+              [
+                "November 4 revised AI core",
+                "Newly created characters.",
+                "How the storyteller coordinates systems and plans scenes."
+              ],
+              [
+                "Optional Karmic Dice",
+                "Qualifying noncombat rolls when enabled.",
+                "The preference is off by default."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Combat now tracks simplified range and waits for End Turn",
+          "paragraphs": [
+            "The patch added explicit distance for weapon and spell ranges and started tracking actions and resources during the turn. Players finish by pressing End Turn. Initiative, surprise and roll breakdowns in chat make the order of a fight easier to inspect. Enemies can flee or surrender, and companions can act on instructions that fit their goals. These changes apply to the systems around the AI core, including fights played by an older hero.",
+            "The distinction matters for class abilities. An ability that depends on range or on another available action has a better chance to affect a choice when that state is recorded. The developer described a future tactical mode with battlemaps separately. Bugtober supplied simplified distances. It also added optional Karmic Dice, off by default, for noncombat rolls made without advantage or disadvantage. A missed combat attack is an occasion to inspect range and bonuses rather than change that preference."
+          ]
+        },
+        {
+          "heading": "Dialogue fixes target information lost when switching views",
+          "paragraphs": [
+            "In August the studio had addressed a problem with NPC memory documents filling up. November’s patch fixed bugs in the handoff between dialogue and narrative mode and gave a character in dialogue a way to consult the narrator for missing context. Changes to companions also addressed following a player who had asked them to stay behind, exchanging items and treating a temporary guide as a permanent party member.",
+            "Endgame reported 34 percent better detail recall on its internal Creative-mode benchmark. Immersive mode manages separate character memories. The reported figure describes a developer test in one mode and cannot be translated into a guaranteed number of retained messages. Independent November play still found occasional mistakes about who owned an object. For a returning player the practical question is narrower: does a known conversation or companion handoff now survive the transition that used to break it? Checking the same mode and character makes the result much easier to interpret."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Endgame Studio’s November 4 Bugtober patch notes",
+          "url": "https://everweave.ai/news/bugtober-update"
+        },
+        {
+          "label": "Endgame Studio’s August memory update",
+          "url": "https://everweave.ai/news/everweave-august-update"
+        },
+        {
+          "label": "Arcanum RPGs’ Everweave review and November retest",
+          "url": "https://arcanumrpgs.com/blog/everweave-review/"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        }
+      ]
+    },
+    {
+      "slug": "character-ai-two-witness-lorebook",
+      "title": "How to share a Character.AI Lorebook across characters without sharing their secrets",
+      "category": "Guide",
+      "summary": "Create one keyword-triggered entry for public setting facts, attach the same Lorebook to each character, and verify it in separate chats. Keep personal motives and discoveries out of the shared entry.",
+      "date": "2026-12-01",
+      "games": [
+        "character-ai"
+      ],
+      "sections": [
+        {
+          "heading": "Create the Lorebook on web and give its first entry a specific keyword",
+          "paragraphs": [
+            "Open Character.AI on desktop or mobile web and choose Create, then Lorebook. The July 2026 launch introduced creation and lore-linked chats in a subscriber beta. Check that the creation control is available on your account. If you are browsing instead, look for the blue +Lore tag on a character’s profile or discovery listing to identify a character with an attached book.",
+            "Start with a location, an item or a rule that several characters should know. The entry supplies text when its keyword comes up in conversation. Include the relevant fact and the name it describes in the entry. Choose a term readers are likely to use without prompting. A distinctive building name is better than “home” for an entry about a particular address, because ordinary small talk can contain the latter word in quite different circumstances."
+          ],
+          "artifact": {
+            "type": "example",
+            "caption": "Minimal location entry for several Character.AI characters",
+            "text": "Entry title: Visitor desk\nKeyword: West Annex visitor desk\nEntry text: The West Annex visitor desk admits visitors until 17:00. After that, visitors must arrange an appointment.\n\nVerification question: When should I arrive if I want to walk in through the West Annex visitor desk?"
+          }
+        },
+        {
+          "heading": "Attach the same book to the cast and keep individual knowledge with its owner",
+          "paragraphs": [
+            "Link the Lorebook to each character who should share its setting. This saves the author from maintaining several versions of a location description inside different character definitions. A revised opening time, title or local custom can live in one place. The shared entry should remain true from each linked character’s perspective. A witness’s private reason for visiting a place belongs in that witness’s own material.",
+            "There is a second audience to consider. Character.AI provides an in-chat Lorebook viewer. An author can edit their own entries from the viewer, while a reader may browse the world details made available to them. A keyword is a retrieval cue, not an assurance that a plot solution will stay secret. If knowing a particular answer would spoil the experience, keep the full answer outside material the player or an unrelated character can consult."
+          ]
+        },
+        {
+          "heading": "Verify the attachment in two fresh conversations",
+          "paragraphs": [
+            "Open a separate conversation with each linked character. Use the same distinctive keyword in both and ask about one fact in the entry without giving its value in your question. A shared location should retain its public details while leaving the two characters free to describe different experiences there. Matching answers prove less if the question itself supplies the fact or if both characters already have it in their definitions.",
+            "When both replies miss the fact, inspect the attached book, the entry and the wording of the question. If one character consistently adds a conflicting detail, examine that character’s own definition and chat memory. If the two responses start sounding like identical testimony, shorten the shared entry to the setting and return personal beliefs to the individual characters. The in-chat viewer gives an author a quicker place to make that edit than rebuilding both characters."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Troubleshoot a shared Character.AI Lorebook",
+            "columns": [
+              "Symptom",
+              "First check"
+            ],
+            "rows": [
+              [
+                "Neither chat uses the public fact",
+                "Confirm both attachments and use a keyword listed on the entry."
+              ],
+              [
+                "Only one character contradicts the entry",
+                "Inspect that character’s definition and chat-specific memory."
+              ],
+              [
+                "Both characters volunteer the same private testimony",
+                "Remove it from shared lore and keep it with the person who knows it."
+              ],
+              [
+                "A new promise appears to apply across the cast",
+                "Move it from shared background into the relevant chat’s Story Memory."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Put developments from one interview in that chat’s Story Memory",
+          "paragraphs": [
+            "The Lorebook describes material the cast can draw on across conversations. A disclosure, promise or change of allegiance during a specific chat has a narrower audience. Pin the exchange when its precise wording matters or write its present consequence into Story Memory. A subscriber can also inspect automatically captured Facts if a character keeps presenting an inference as settled background.",
+            "The useful final check is continuity across the cast without accidental agreement. Shared facts should lead to compatible descriptions. Motives, personal experience and knowledge acquired in a private conversation should still give the player a reason to speak to the other character."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Character.AI’s July Lorebook announcement",
+          "url": "https://blog.character.ai/lorebook/"
+        },
+        {
+          "label": "Character.AI’s Story Memory and Facts documentation",
+          "url": "https://blog.character.ai/memory/"
+        },
+        {
+          "label": "Arcanum RPGs’ Character.AI review and dated updates",
+          "url": "https://arcanumrpgs.com/blog/characterai-review/"
+        }
+      ]
+    },
+    {
+      "slug": "why-character-memory-breaks-mysteries",
+      "title": "Why an AI mystery can remember the evidence and still give the wrong answer",
+      "category": "Feature",
+      "summary": "A fair deduction depends on who knew a fact, when they learned it and whether the player could challenge it. Character.AI and Everweave preserve parts of that history, but a remembered object or name is only the beginning.",
+      "date": "2026-12-01",
+      "games": [
+        "character-ai",
+        "everweave"
+      ],
+      "sections": [
+        {
+          "heading": "An alibi needs a source as well as a time and place",
+          "paragraphs": [
+            "Consider the difference between “Mara was at work” and “Mara says she was at work.” The first establishes a location. The second establishes that someone made a claim. A player can disprove the claim without changing anything that happened earlier. Compress both into the same short recap and an honest contradiction begins to look like a mistake by the narrator. More memory space alone does little to restore the missing distinction.",
+            "This problem turned up in DreamGen’s published Character.AI mystery trial. A suspect gave one account of a person’s whereabouts, then the supposed camera footage put her elsewhere. A mystery could make excellent use of that discrepancy if the witness had lied and the player could establish why. In the account of the session, attention instead moved to another suspect. It illustrates the gap between continuing a conversation fluently and maintaining a case the player can solve from its evidence. One account of one scenario cannot establish how every Character.AI author handles a mystery."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "Four pieces of information a mystery recap should preserve",
+            "columns": [
+              "Record",
+              "Question it answers",
+              "What disappears if omitted"
+            ],
+            "rows": [
+              [
+                "Observation",
+                "What was actually seen, heard or recorded?",
+                "An interpretation can become an established fact."
+              ],
+              [
+                "Source",
+                "Who reported it, and from what position?",
+                "A rumor can acquire the authority of an eyewitness."
+              ],
+              [
+                "Access",
+                "Which characters could know it at that point?",
+                "An uninformed witness can reveal the solution."
+              ],
+              [
+                "Discovery",
+                "When and how could the player learn it?",
+                "The ending can depend on evidence the player never received."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Character.AI pins preserve testimony. Facts and recaps still need attribution",
+          "paragraphs": [
+            "A pinned message is especially valuable to a detective because its wording survives. The speaker might have reported a sound, inferred somebody’s identity or repeated a rumor from a third person. In ordinary conversation those can all become “the witness saw them” after a hurried recap. Pin the original exchange if the distinction determines the solution, then use the written Story Memory to record what the player can safely take as established.",
+            "Facts, a subscriber feature, can capture details automatically and organize them around characters. A useful correction is sometimes one verb. Changing “recognized” to “suspected” restores an uncertainty the player should still be able to investigate. Check the owner of the Fact as well. A true statement stored with a person who never learned it can produce a convincing explanation delivered by exactly the wrong character."
+          ]
+        },
+        {
+          "heading": "Everweave’s individual memories help distinguish witnesses, with limits at scene changes",
+          "paragraphs": [
+            "Everweave’s Immersive mode gives individual characters memory and opens a dedicated dialogue view. Dialogue and narration exchange context. The same facility that helps a character remember an earlier encounter can let an explanation reappear in narration before the player has established it independently. When this happens, the earliest unsupported statement is generally more informative than the final, elaborate conclusion built on top of it.",
+            "Arcanum’s retest illustrates another failure that is easy to miss in a simple recall quiz. The game retained details over a longer run but associated a discovered cloak with the wrong person. Remembering the object would earn credit in a list of remembered words. Giving it the wrong owner could completely change the case against a suspect. For a mystery, an item and its relationship to a person belong in the same piece of evidence."
+          ]
+        },
+        {
+          "heading": "A private evidence record lets a designer distinguish improvisation from an earned reveal",
+          "paragraphs": [
+            "For a case advertised as solvable, keep a compact record outside the active chat. Identify the observation, its source, who initially knows it and what allows the player to discover it. The designer can then accept an unexpected but valid deduction without allowing the narrator to invent a new decisive clue after the accusation. The declared solution can still be surprising to the player.",
+            "For improvisational roleplay, a strict case file may be unnecessary. A cooperative writer can make a contradictory witness the start of a better scene. The important choice comes before promising the audience a deduction puzzle. If the eventual answer must be fair, preserve enough history that a player who chose the wrong suspect can go back and see what they overlooked."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "DreamGen’s report on two Character.AI roleplay sessions",
+          "url": "https://dreamgen.com/blog/articles/character-ai-review"
+        },
+        {
+          "label": "Character.AI’s Story Memory and Facts documentation",
+          "url": "https://blog.character.ai/memory/"
+        },
+        {
+          "label": "Arcanum RPGs’ Everweave review and November retest",
+          "url": "https://arcanumrpgs.com/blog/everweave-review/"
+        },
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        }
+      ]
+    },
+    {
+      "slug": "what-makes-an-ai-rpg-item-real",
+      "title": "Why an AI RPG’s inventory can disagree with its narrator",
+      "category": "Feature",
+      "summary": "An item can exist in the story, appear on a sheet and still have no effect on a roll. Everweave, AI Realm and AI Game Master give those records different jobs, with consequences for what a player can afford, carry or use.",
+      "date": "2026-12-01",
+      "games": [
+        "ai-game-master",
+        "ai-realm",
+        "everweave"
+      ],
+      "sections": [
+        {
+          "heading": "Everweave’s trade screen and narrator counted the same purchase from different balances",
+          "paragraphs": [
+            "In Old Greg’s published Everweave session, a player bought a one-coin ale using the trade interface. The equipment panel moved from fourteen coins to thirteen. The narration had established twelve and later gave the player eleven. Both accounts deducted exactly one coin. They still disagreed about what remained to spend. The transcript documents a competing developer’s session, so it is a concrete discrepancy rather than a frequency estimate for all Everweave campaigns.",
+            "The same session also shows the value of keeping a record the player cannot simply talk away. A later claim to possess a huge sum drew a failed Deception check, and the narrator continued to count the smaller purse. After a combat loss, the game recognized that the character had been disarmed. Those outcomes put limits on the next action. Between them they explain why an inventory can improve an RPG even when some of its numbers occasionally diverge: a correction has a specific target and the loss of an item can survive the sentence that describes it."
+          ]
+        },
+        {
+          "heading": "AI Realm makes the inventory editable enough to repair a missed transfer",
+          "paragraphs": [
+            "AI Realm’s visual inventory is built from Character Data. Each item occupies its own section inside an inventory folder. The sheet uses the item name to match an illustration. An ordinary cube can mean the system has no matching image, even though the underlying item is present. Renaming or recreating a valuable item solely to improve its icon can introduce a duplicate without changing what the character owns.",
+            "An editable item record is particularly useful after a transfer. Establish whether the game recorded the right owner before deciding how to repair the scene. When a handoff happened only in prose, a record correction can bring the inventory up to date. When the inventory already shows the transfer, rewriting it would undo the correct part of the transaction. The cost of this control is that the player sometimes has to stop and act as referee, particularly for a unique item whose ownership matters to the campaign."
+          ]
+        },
+        {
+          "heading": "AI Game Master distinguishes carrying equipment from using its combat bonus",
+          "paragraphs": [
+            "AI Game Master gives characters inventory slots and supports moving gear between party members, either from the inventory screen or by naming the recipient in the story. Since its November encounter overhaul, equipment can have an Attack bonus, an AC bonus or no combat bonus. Owning the item is only the first condition. The character needs to equip an Attack item and use it in the described action to obtain the intended benefit. An equipped defensive item instead affects Armor Class.",
+            "Story objects without bonuses still have a purpose. A document, a tool or a traded keepsake can change which action makes sense without adding to a die. The material weakness is a different one: a story can praise a piece of equipment whose recorded fields give the player no new choice at all. Older items may lack the current fields. Check what the item actually does before interpreting a grand description as an upgrade."
+          ],
+          "artifact": {
+            "type": "table",
+            "caption": "How to investigate an inventory discrepancy",
+            "columns": [
+              "Player question",
+              "Most useful evidence",
+              "Easy mistake"
+            ],
+            "rows": [
+              [
+                "Did the purchase complete?",
+                "Item received and balance before and after the trade.",
+                "Treating agreement on the price as agreement on the balance."
+              ],
+              [
+                "Who can use the item now?",
+                "Current holder and the last recorded transfer.",
+                "Correcting both prose and inventory when one already agrees with the transfer."
+              ],
+              [
+                "Should it improve the attack?",
+                "Equipped owner, Attack field and interpreted move.",
+                "Assuming a rare name or illustration guarantees a modifier."
+              ],
+              [
+                "Did armor help?",
+                "The wearer’s AC and the enemy’s attack result.",
+                "Looking for a defensive bonus on the wearer’s attack roll."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Check the balance for purchases, the holder for transfers and the roll for bonuses",
+          "paragraphs": [
+            "For a purchase, compare the cost and resulting balance. For a handoff, check the holder. For combat, check the equipped item and the relevant line of the roll or defense breakdown. These checks serve different purposes, so one accurate field cannot settle every dispute. A correctly drawn portrait says little about an item’s availability, and an accurate inventory entry says little about whether the combat resolver recognized its use.",
+            "How much this matters depends on the promise the game makes. In a writing sandbox, a sentence establishing ownership may be all the authority the author wants. In a campaign about scarcity or hard-won equipment, a missing resource needs the power to rule an action out. Otherwise a reward can be beautifully described and still change very little about the game."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Old Greg’s Tavern’s 30-turn Everweave transcript",
+          "url": "https://www.oldgregstavern.com/ai-rpg/tested/everweave"
+        },
+        {
+          "label": "AI Game Master’s player and encounter guide",
+          "url": "https://www.aigamemaster.app/full-guide"
+        },
+        {
+          "label": "AI Game Master’s dated release notes",
+          "url": "https://www.aigamemaster.app/changelog"
+        },
+        {
+          "label": "AI Realm's Player’s Guide",
+          "url": "https://airealm.com/home/playersGuide"
+        },
+        {
+          "label": "AI Realm’s V2 notes and character sheet manual",
+          "url": "https://airealm.com/home/v2Guide"
+        }
+      ]
+    }
+  ]
+}
