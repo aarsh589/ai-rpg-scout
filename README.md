@@ -6,9 +6,15 @@ AI RPG Scout is an illustrated field guide to AI role-playing games. The launch 
 
 Use Node.js 22.13 or newer. Run `npm ci`, then `npm run dev` and open the URL on the port printed by the server (3000 by default). Development data persists in the ignored `.scout-local/` directory. The local server strips identity headers and keeps the editor locked. The publishing checks exercise the authenticated workflow against a separate in-memory database.
 
+## Deploy from GitHub on Cloudflare Workers Free
+
+In Workers & Pages, import this existing GitHub repository and select the branch containing `wrangler.jsonc`. Use the Worker name `ai-rpg-scout` and deploy command `npm run deploy`. The command builds the Worker, creates or reuses its D1 database and applies pending migrations before uploading. A local deployment uses the same command after `wrangler login`. Initial deployments serve on the account’s workers.dev address.
+
+Set the Worker secret `SCOUT_ADMIN_PASSWORD` to a long randomly generated ASCII password. Sign in at `/admin/` as `editor`. Configure the Hermes and email secrets on the new host before enabling those integrations. Existing production data requires a separate private transfer before the custom-domain cutover.
+
 ## Edit the publication
 
-Open `/admin/` on the hosted site and sign in with the editor’s ChatGPT account. Create an article, enter a headline and summary, select its category and related games, and add sections and source links. Save a draft to keep a revision private or publish to update the public article, archive, search, and feed. Withdrawing an article takes it out of the public directory and sitemap. The desk also exports newsletter subscribers with their personal unsubscribe links. At `/admin/newsletter/` the editor can see signup dates and permissions, prepare an issue and review its audience. To enable delivery, configure server-only variables `SCOUT_RESEND_API_KEY` and `SCOUT_NEWSLETTER_FROM` with a Resend sending key and an address on a verified domain. Send the reviewed issue in batches of up to five. An uncertain delivery stays held for comparison with the provider logs.
+Open `/admin/` and use the sign-in for your host. ChatGPT Sites uses the editor’s ChatGPT account. Create an article, enter a headline and summary, select its category and related games, and add sections and source links. Save a draft to keep a revision private or publish to update the public article, archive, search, and feed. Withdrawing an article takes it out of the public directory and sitemap. The desk also exports newsletter subscribers with their personal unsubscribe links. At `/admin/newsletter/` the editor can see signup dates and permissions, prepare an issue and review its audience. To enable delivery, configure server-only variables `SCOUT_RESEND_API_KEY` and `SCOUT_NEWSLETTER_FROM` with a Resend sending key and an address on a verified domain. Send the reviewed issue in batches of up to five. An uncertain delivery stays held for comparison with the provider logs.
 
 The [editorial guide and six worked examples](research/editorial-style.md) cover game profiles, reviews, comparisons, guides, news and features.
 
