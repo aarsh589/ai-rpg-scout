@@ -31,6 +31,32 @@ class ScoutToolsTest(unittest.IsolatedAsyncioTestCase):
         self.assertNotIn("submit_draft", editor)
         self.assertEqual(writer, {"catalogue", "commissions", "commission", "writing_guide", "submit_draft"})
 
+    async def test_writer_draft_contract(self):
+        tool = next(t for t in await self.writer.list_tools() if t.name == "submit_draft")
+        schema = tool.model_dump(by_alias=True)["inputSchema"]
+        definitions = schema["$defs"]
+        forms = [definitions[ref["$ref"].split("/")[-1]] for ref in schema["properties"]["article"]["anyOf"]]
+        guide = next(form for form in forms if "ratings" not in form["required"])
+        review = next(form for form in forms if "ratings" in form["required"])
+        fields = guide["properties"]
+        self.assertEqual(set(fields["category"]["enum"]), {"Guide", "Feature", "Comparison", "News"})
+        self.assertEqual(fields["games"]["items"]["type"], "string")
+        self.assertEqual(fields["sources"]["type"], "string")
+        self.assertEqual(schema["properties"]["evidence"]["type"], "string")
+        article = {"category": "Guide", "date": "2026-01-01", "title": "Choose a format", "summary": "Compare three uses.",
+                   "games": ["ai-dungeon"], "body": fields["body"]["examples"][0], "sources": fields["sources"]["examples"][0]}
+        identifier = str(uuid4())
+        args = {"commission_id": identifier, "revision": 2, "article": article, "evidence": "Checked sources on 2026-01-01"}
+        await self.writer.call_tool("submit_draft", args)
+        self.assertEqual(self.client.last, (f"/commissions/{identifier}/draft", {
+            "article": article, "revision": 2, "evidence": args["evidence"]}, False))
+
+        rating_keys = definitions[review["properties"]["ratings"]["$ref"].split("/")[-1]]["required"]
+        self.assertEqual(set(rating_keys), {"continuity", "npc", "agency", "mechanics", "fairness", "visuals", "access", "xFactor"})
+        article.update(category="Review", ratings={key: {"score": "3.5", "reason": "Evidence."} for key in rating_keys})
+        await self.writer.call_tool("submit_draft", args)
+        self.assertEqual(self.client.last[1]["article"], article)
+
     async def test_decision_payload(self):
         identifier = str(uuid4())
         await self.editor.call_tool("decide", {"commission_id": identifier, "revision": 7,

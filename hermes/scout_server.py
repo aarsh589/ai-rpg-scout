@@ -7,13 +7,15 @@ import json
 import os
 import subprocess
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
+from typing_extensions import TypedDict
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from uuid import UUID, uuid4
 
 from mcp.server import MCPServer
+from pydantic import Field
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -23,6 +25,52 @@ TRUSTED_SITES = {
     "https://ai-rpg-scout.ai-rpg-scout.workers.dev",
     "https://ai-rpg-scout.betterwood6.chatgpt.site",
 }
+
+
+class DraftFields(TypedDict):
+    title: Annotated[str, Field(description="Nonempty headline, up to 190 characters.")]
+    summary: Annotated[str, Field(description="Nonempty opening summary, up to 650 characters.")]
+    date: Annotated[str, Field(description="Publication date as YYYY-MM-DD, today (UTC) or earlier.")]
+    games: Annotated[list[str], Field(description="Game slugs from catalogue(), such as ai-dungeon. Select the reviewed game for Review.")]
+    body: Annotated[str, Field(
+        description="One plain-text string of up to 60,000 characters. Start with ## Heading. Give every section a paragraph. "
+                    "Separate paragraphs with blank lines. For a table, use :::table Caption, two to four column names, "
+                    "then at least three data rows. Separate cells with spaced pipes; omit outer pipes and Markdown divider rows. "
+                    "End the block with ::: on its own line. Other blocks are :::checklist Caption with at least three '- ' items, "
+                    "or :::example Caption with example text. Use at most one block per section. "
+                    "The site renders inline Markdown as literal text. Put clickable links in sources.",
+        examples=["## Choose a format\n\nMatch the format to the task.\n\n:::table Formats\nTask | Format\nCompare | Table\nPrepare | Checklist\nPractice | Example\n:::"],
+    )]
+    sources: Annotated[str, Field(
+        description="One string, up to 18,000 characters. Each line is a label, a spaced pipe and a full http(s) URL. "
+                    "Use verified https://airpgscout.com/ URLs for internal further reading.",
+        examples=["AI Dungeon | https://aidungeon.com/\nScout game directory | https://airpgscout.com/games/"],
+    )]
+
+
+class ReviewRating(TypedDict):
+    score: Annotated[float | str, Field(description="1 through 5 in half-star steps, as a number or numeric string.")]
+    reason: Annotated[str, Field(description="Nonempty reason grounded in evidence, up to 1,000 characters.")]
+
+
+class ReviewRatings(TypedDict):
+    continuity: ReviewRating
+    npc: ReviewRating
+    agency: ReviewRating
+    mechanics: ReviewRating
+    fairness: ReviewRating
+    visuals: ReviewRating
+    access: ReviewRating
+    xFactor: ReviewRating
+
+
+class ReviewDraft(DraftFields):
+    category: Literal["Review"]
+    ratings: ReviewRatings
+
+
+class OtherDraft(DraftFields):
+    category: Literal["Guide", "Feature", "Comparison", "News"]
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -100,8 +148,13 @@ def create_server(role, client, profile):
 
     if role == "writer":
         @server.tool()
-        def submit_draft(commission_id: UUID, revision: int, article: dict, evidence: str) -> dict:
-            """Submit an assigned draft. Article keys are title, summary, category, date, games (slugs), body ('## Heading' sections), sources ('Label | https://...' lines), and ratings for Reviews. Evidence records checks and source dates."""
+        def submit_draft(
+            commission_id: UUID, revision: int, article: OtherDraft | ReviewDraft,
+            evidence: Annotated[str, Field(description="One nonempty private text string up to 20,000 characters with claim checks, source URLs and dates.")],
+        ) -> dict:
+            """Submit a complete draft against the revision returned by commission(). The commission supplies the slug.
+            Use the CMS section blocks for tables and checklists. Review requires all eight rubric ratings.
+            """
             return client.request(f"{prefix}/{commission_id}/draft", {
                 "revision": revision, "article": article, "evidence": evidence,
             })
