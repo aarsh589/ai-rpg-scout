@@ -9,7 +9,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
-    "check": "node scripts/check-content.mjs && node scripts/check-publishing.mjs && node scripts/check-routes.mjs"
+    "check": "node scripts/check-content.mjs && node scripts/check-publishing.mjs && node scripts/check-hermes.mjs && node scripts/check-routes.mjs && node scripts/check-metrics.mjs"
   },
   "devDependencies": {
     "esbuild": "0.25.12"

@@ -1,6 +1,14 @@
+import { countPageView, metricsReport } from "../lib/metrics.js";
 import assets from "scout:assets";
 import { games, seedArticles } from "../lib/catalog.js";
-import { articleUrl, esc, gameUrl, origin, page } from "../lib/view.js";
+import {
+  articleUrl,
+  esc,
+  gameUrl,
+  domainOrigin,
+  publicationOrigin,
+  page,
+} from "../lib/view.js";
 import {
   home,
   directory,
@@ -44,7 +52,7 @@ function serveFile(path, head = false) {
   if (!head) body = Uint8Array.from(atob(encoded), (c) => c.charCodeAt(0));
   return response(body, type, 200, { "Cache-Control": "public, max-age=3600" });
 }
-function xmlList(articles) {
+function xmlList(articles, origin) {
   const urls = [
     ...sections,
     ...games.map(gameUrl),
@@ -58,7 +66,7 @@ function xmlList(articles) {
     "</urlset>"
   );
 }
-function feed(articles) {
+function feed(articles, origin) {
   const items = articles
     .slice(0, 40)
     .map(
@@ -69,9 +77,14 @@ function feed(articles) {
   return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI RPG Scout</title><link>${origin}</link><description>Reviews, features, comparisons, and guides to AI role-playing games.</description><language>en</language><atom:link href="${origin}/feed.xml" rel="self" type="application/rss+xml"/>${items}</channel></rss>`;
 }
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, context) {
     const url = new URL(request.url);
     const path = url.pathname;
+    if (url.hostname === "www.airpgscout.com") {
+      return Response.redirect(domainOrigin + path + url.search, 308);
+    }
+    const origin = publicationOrigin(url, env);
+    if (path === "/api/hermes/metrics") return metricsReport(request, env, url);
     const routed = await editorialRoutes(request, env);
     if (routed) return routed;
     if (!["GET", "HEAD"].includes(request.method))
@@ -106,37 +119,37 @@ export default {
     );
     if (path === "/sitemap.xml")
       return response(
-        head ? null : xmlList(articles),
+        head ? null : xmlList(articles, origin),
         "application/xml; charset=utf-8",
       );
     if (path === "/feed.xml")
       return response(
-        head ? null : feed(articles),
+        head ? null : feed(articles, origin),
         "application/rss+xml; charset=utf-8",
       );
     let body;
     let status = 200;
     const parts = path.split("/").filter(Boolean);
     const [section, slug] = parts;
-    if (path === "/") body = home(articles);
-    else if (path === "/games/") body = directory(url);
+    if (path === "/") body = home(articles, origin);
+    else if (path === "/games/") body = directory(url, origin);
     else if (path === "/search/") body = searchPage(url, articles);
     else if (
       parts.length === 1 &&
       ["reviews", "blog", "comparisons"].includes(section)
     )
-      body = archive(section, url, articles);
+      body = archive(section, url, articles, origin);
     else if (
       parts.length === 1 &&
       ["about", "methodology", "privacy"].includes(section)
     )
-      body = infoPage(section);
+      body = infoPage(section, origin);
     else if (parts.length === 2 && section === "games") {
       const game = games.find((g) => g.slug === slug);
-      if (game) body = gameDetail(game, articles);
+      if (game) body = gameDetail(game, articles, origin);
     } else if (parts.length === 2 && section === "articles") {
       const article = articles.find((a) => a.slug === slug);
-      if (article) body = articleDetail(article, articles);
+      if (article) body = articleDetail(article, articles, origin);
     }
     if (!body) {
       status = 404;
@@ -148,8 +161,13 @@ export default {
       };
     }
     const invite = await discordInvite(env.DB);
+    if (status === 200) {
+      const count = countPageView(request, env.DB, url, path);
+      if (context?.waitUntil) context.waitUntil(count);
+      else await count;
+    }
     return response(
-      head ? null : page({ ...body, path, invite }),
+      head ? null : page({ ...body, path, invite }, origin),
       "text/html; charset=utf-8",
       status,
     );

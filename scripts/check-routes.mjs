@@ -17,6 +17,35 @@ const paths = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
 assert.equal(paths.length, 8 + games.length + seedArticles().length);
 assert.equal(new Set(paths).size, paths.length);
 
+const customOrigin = "https://airpgscout.com";
+for (const path of [
+  "/",
+  "/articles/novelai-review/",
+  "/games/novelai/",
+  "/reviews/",
+  "/about/",
+  "/sitemap.xml",
+  "/robots.txt",
+  "/feed.xml",
+]) {
+  const page = await worker.fetch(new Request(customOrigin + path), env);
+  assert.equal(page.status, 200);
+  const markup = await page.text();
+  assert.ok(markup.includes(customOrigin), "custom-domain URLs on " + path);
+  assert.ok(
+    !markup.includes(origin),
+    "no legacy canonical or schema URLs on " + path,
+  );
+}
+const www = await worker.fetch(
+  new Request("https://www.airpgscout.com/comparisons/?left=novelai"),
+  env,
+);
+assert.equal(www.status, 308);
+assert.equal(
+  www.headers.get("location"),
+  customOrigin + "/comparisons/?left=novelai",
+);
 const articlesByPath = new Map(
   seedArticles().map((article) => [articleUrl(article), article]),
 );
