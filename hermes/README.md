@@ -62,4 +62,8 @@ npm run check
 
 The editor tool `notify_owner(event, subject, text)` sends a plain-text notice to the single private address in the production Worker setting `SCOUT_OWNER_EMAIL`. Verify that address in Cloudflare Email Service, onboard `airpgscout.com` for sending, apply migration 0004 and deploy the `SCOUT_OWNER_MAIL` send-email binding. The binding uses `editor@airpgscout.com`. It grants outbound delivery without a mailbox password. This route is separate from the subscriber newsletter.
 
+Freshly installed jobs keep local run output. On real runs, the editor uses `notify_owner` for confirmed publications, the Friday digest, and failures or blockers it discovers, including reported writer failures. A writer records its blocker in its local run output. The digest includes unavailable measurements explicitly. Diagnostics, smoke tests and dry runs generate no owner email. A failure that prevents every editor run from starting cannot trigger this in-run notification.
+
+The installer preserves already-installed jobs by name. Apply prompt updates to existing jobs by their saved IDs using `hermes cron edit` and preserve their current schedules, delivery and paused/running state.
+
 Use the same event ID and message when retrying, e.g. `publish/<commission-id>` or `digest/2026-12-11`. The service allows 12 notices in a rolling day. When a provider result is uncertain, check Cloudflare's Email Sending activity before sending again. A response with `state: accepted` records submission; verify delivery in the recipient inbox using the provider message ID or the subject and receipt time.
