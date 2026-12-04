@@ -9,7 +9,7 @@ const platformHost = "ai-rpg-scout.betterwood6.chatgpt.site";
 const defaultProperty = "sc-domain:" + siteDomain;
 const properties = new Set([
   defaultProperty,
-  ...[siteDomain, "www." + siteDomain, platformHost].map(
+  ...[siteDomain, "www." + siteDomain, platformHost, "ai-rpg-scout.ai-rpg-scout.workers.dev"].map(
     (host) => "https://" + host + "/",
   ),
 ]);

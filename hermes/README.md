@@ -25,7 +25,7 @@ HERMES_HOME="$scout_root/profiles/scout-editor" "$scout_bin/hermes" mcp test sco
 HERMES_HOME="$scout_root/profiles/scout-writer" "$scout_bin/hermes" mcp test scout
 ```
 
-`configure.py` creates two named profiles and installs their instructions, a local stdio MCP server and tool selections for CLI and cron. Re-running it preserves existing credentials and model configuration. It checks for conflicting instructions or an existing unrelated Scout server. It takes an optional `--origin https://ai-rpg-scout.betterwood6.chatgpt.site` to connect while custom DNS is being provisioned. The default origin is `https://airpgscout.com`. It never forwards an editorial bearer token across redirects.
+`configure.py` creates two named profiles and installs their instructions, a local stdio MCP server and tool selections for CLI and cron. Re-running it preserves existing credentials and model configuration. It checks for conflicting instructions or an existing unrelated Scout server. It takes an optional `--origin https://ai-rpg-scout.ai-rpg-scout.workers.dev` to connect while custom DNS is being provisioned. The default origin is `https://airpgscout.com`. It never forwards an editorial bearer token across redirects.
 
 ## Connect the profiles
 
