@@ -4,6 +4,9 @@
   "main": "worker/cloudflare.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  "vars": {
+    "SCOUT_CUSTOM_DOMAIN_LIVE": "1"
+  },
   "d1_databases": [
     {
       "binding": "DB",
