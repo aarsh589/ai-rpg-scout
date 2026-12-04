@@ -29,6 +29,13 @@
       "when": 1796371200001,
       "tag": "0003_hermes_commissions",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796371200002,
+      "tag": "0004_owner_email",
+      "breakpoints": true
     }
   ]
 }

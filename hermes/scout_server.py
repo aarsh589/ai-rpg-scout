@@ -108,6 +108,11 @@ def create_server(role, client, profile):
         return server
 
     @server.tool()
+    def notify_owner(event: str, subject: str, text: str) -> dict:
+        """Email the configured Scout owner a plain-text publication notice, digest or job alert. Use one stable event ID per submission, e.g. publish/<commission UUID> or digest/YYYY-MM-DD. Acceptance is distinct from inbox receipt."""
+        return client.request("/owner-email", {"event": event, "subject": subject, "text": text})
+
+    @server.tool()
     def assign(slug: str, brief: str) -> dict:
         """Commission one article or refresh with a specific reader decision, sources to verify and dated performance hypothesis."""
         return client.request(prefix, {"slug": slug, "brief": brief})

@@ -4,6 +4,9 @@
   "main": "worker/cloudflare.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  "send_email": [
+    { "name": "SCOUT_OWNER_MAIL", "allowed_sender_addresses": ["editor@airpgscout.com"] }
+  ],
   "vars": {
     "SCOUT_CUSTOM_DOMAIN_LIVE": "1"
   },

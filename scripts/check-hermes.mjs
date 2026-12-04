@@ -149,6 +149,27 @@ assert.equal(
 );
 assert.equal((await readArticle(seed.slug)).title, article.title);
 assert.equal((await writer("/admin/newsletter/")).status, 401);
+const emailRoute = "/api/hermes/owner-email";
+const notice = {event: "publish/test", subject: "Scout article published", text: "The article is live."};
+assert.equal((await writer(emailRoute, notice)).status, 403);
+assert.equal((await editor(emailRoute, notice)).status, 503);
+const sent = [];
+env.SCOUT_OWNER_EMAIL = "owner@example.org";
+env.SCOUT_OWNER_MAIL = {send: async message => {
+  sent.push(message);
+  return {messageId: "test-message-id"};
+}};
+assert.equal((await editor(emailRoute, {...notice, to: "other@example.org"})).status, 422);
+assert.equal((await editor(emailRoute, notice)).status, 200);
+assert.equal((await editor(emailRoute, notice)).status, 200);
+assert.equal(sent.length, 1);
+assert.equal(sent[0].to, env.SCOUT_OWNER_EMAIL);
+assert.equal(sent[0].from.email, "editor@airpgscout.com");
+assert.equal((await editor(emailRoute, {...notice, text: "Different content"})).status, 409);
+env.SCOUT_OWNER_MAIL.send = async () => { throw new Error("Uncertain"); };
+const retry = {...notice, event: "publish/unknown"};
+assert.equal((await editor(emailRoute, retry)).status, 503);
+assert.equal((await editor(emailRoute, retry)).status, 409);
 env.SCOUT_EDITOR_TOKEN = env.SCOUT_WRITER_TOKEN;
 assert.equal((await writer(base)).status, 503);
 env.DB.close();

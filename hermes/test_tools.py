@@ -27,6 +27,7 @@ class ScoutToolsTest(unittest.IsolatedAsyncioTestCase):
         editor = {t.name for t in await self.editor.list_tools()}
         writer = {t.name for t in await self.writer.list_tools()}
         self.assertIn("decide", editor)
+        self.assertIn("notify_owner", editor)
         self.assertNotIn("submit_draft", editor)
         self.assertEqual(writer, {"catalogue", "commissions", "commission", "writing_guide", "submit_draft"})
 
