@@ -9,9 +9,11 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
-    "check": "node scripts/check-content.mjs && node scripts/check-publishing.mjs && node scripts/check-hermes.mjs && node scripts/check-routes.mjs && node scripts/check-metrics.mjs"
+    "check": "node scripts/check-content.mjs && node scripts/check-publishing.mjs && node scripts/check-hermes.mjs && node scripts/check-routes.mjs && node scripts/check-metrics.mjs",
+    "deploy": "npm run build && node scripts/deploy-cloudflare.mjs"
   },
   "devDependencies": {
-    "esbuild": "0.25.12"
+    "esbuild": "0.25.12",
+    "wrangler": "4.171.0"
   }
 }

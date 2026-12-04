@@ -25,13 +25,13 @@ HERMES_HOME="$scout_root/profiles/scout-editor" "$scout_bin/hermes" mcp test sco
 HERMES_HOME="$scout_root/profiles/scout-writer" "$scout_bin/hermes" mcp test scout
 ```
 
-`configure.py` creates two named profiles and installs their instructions, a local stdio MCP server and tool selections for CLI and cron. Re-running it preserves existing credentials and model configuration. It checks for conflicting instructions or an existing unrelated Scout server. It takes an optional `--origin https://ai-rpg-scout.betterwood6.chatgpt.site` to connect while custom DNS is being provisioned. The default origin is `https://airpgscout.com`. It never forwards an editorial bearer token across redirects.
+`configure.py` creates two named profiles and installs their instructions, a local stdio MCP server and tool selections for CLI and cron. Re-running it preserves existing credentials and model configuration. It checks for conflicting instructions or an existing unrelated Scout server. It takes an optional `--origin https://ai-rpg-scout.ai-rpg-scout.workers.dev` to connect while custom DNS is being provisioned. The default origin is `https://airpgscout.com`. It never forwards an editorial bearer token across redirects.
 
 ## Connect the profiles
 
 Give each account a separate host user or container when deploying on a shared server. Provide the server-side role keys out of band. Store the editor's `SCOUT_EDITOR_TOKEN` and `SCOUT_METRICS_TOKEN` in a JSON object in its profile directory named `scout-secrets.json`, with mode `0600`. Use a separate file containing only `SCOUT_WRITER_TOKEN` in the writer's directory. The corresponding values must match the Scout Worker's environment. The stdio client never needs subscriber contact information, a DNS key, or an owner session. Declared research capability depends on Hermes's configured web provider.
 
-For Google search rankings, add the path to the host's read-only service-account credentials under `GOOGLE_APPLICATION_CREDENTIALS` in the editor's secrets file. The optional `SCOUT_GSC_PROPERTY` selects a verified URL-prefix property instead of the default domain property. [Search Console report](search-console/README.md)
+For Google search rankings, add the path to the editor’s federated Google workload credential configuration or service-account key under `GOOGLE_APPLICATION_CREDENTIALS` in the editor's secrets file. The optional `SCOUT_GSC_PROPERTY` selects a verified URL-prefix property instead of the default domain property. [Search Console report](search-console/README.md)
 
 From each profile run `hermes model` to select the owner's model/provider connection where needed, then use Hermes's web tool configuration for the chosen research provider. Use the actual profile host for interactive sign-in. Personal API keys should only be entered through that host's secret or login interface.
 

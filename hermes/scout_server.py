@@ -18,7 +18,11 @@ from mcp.server import MCPServer
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 DEFAULT_SITE = "https://airpgscout.com"
-TRUSTED_SITES = {DEFAULT_SITE, "https://ai-rpg-scout.betterwood6.chatgpt.site"}
+TRUSTED_SITES = {
+    DEFAULT_SITE,
+    "https://ai-rpg-scout.ai-rpg-scout.workers.dev",
+    "https://ai-rpg-scout.betterwood6.chatgpt.site",
+}
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -51,6 +55,7 @@ class SiteClient:
         body = json.dumps(payload).encode() if payload is not None else None
         req = Request(self.base + route, data=body, headers={
             "Content-Type": "application/json", "Authorization": "Bearer " + token,
+            "User-Agent": "AI-RPG-Scout-Hermes/1.0 (+https://airpgscout.com/about/)",
         })
         try:
             with build_opener(NoRedirect()).open(req, timeout=30) as response:

@@ -31,6 +31,10 @@ def install(root, origin):
         servers["scout"] = {"command": sys.executable,
                             "args": [str(HERE / "scout_server.py"), "--role", role,
                                      "--profile", str(directory), "--origin", origin]}
+        network_env = {key: os.environ[key] for key in ("HTTPS_PROXY", "NO_PROXY", "SSL_CERT_FILE")
+                       if os.environ.get(key)}
+        if network_env:
+            servers["scout"]["env"] = network_env
         for platform in ("cli", "cron"):
             config.setdefault("platform_toolsets", {})[platform] = ["web", "mcp-scout"]
         with tempfile.NamedTemporaryFile("w", dir=directory, delete=False) as handle:
