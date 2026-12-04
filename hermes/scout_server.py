@@ -55,6 +55,7 @@ class SiteClient:
         body = json.dumps(payload).encode() if payload is not None else None
         req = Request(self.base + route, data=body, headers={
             "Content-Type": "application/json", "Authorization": "Bearer " + token,
+            "User-Agent": "AI-RPG-Scout-Hermes/1.0 (+https://airpgscout.com/about/)",
         })
         try:
             with build_opener(NoRedirect()).open(req, timeout=30) as response:
