@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 from uuid import uuid4
 
+from mcp.server.mcpserver.exceptions import ToolError
 from scout_server import SiteClient, create_server, role_secrets
 
 
@@ -35,7 +36,7 @@ class ScoutToolsTest(unittest.IsolatedAsyncioTestCase):
         tool = next(t for t in await self.writer.list_tools() if t.name == "submit_draft")
         schema = tool.model_dump(by_alias=True)["inputSchema"]
         definitions = schema["$defs"]
-        forms = [definitions[ref["$ref"].split("/")[-1]] for ref in schema["properties"]["article"]["anyOf"]]
+        forms = [definitions[ref["$ref"].split("/")[-1]] for ref in schema["properties"]["article"]["oneOf"]]
         guide = next(form for form in forms if "ratings" not in form["required"])
         review = next(form for form in forms if "ratings" in form["required"])
         fields = guide["properties"]
@@ -56,6 +57,29 @@ class ScoutToolsTest(unittest.IsolatedAsyncioTestCase):
         article.update(category="Review", ratings={key: {"score": "3.5", "reason": "Evidence."} for key in rating_keys})
         await self.writer.call_tool("submit_draft", args)
         self.assertEqual(self.client.last[1]["article"], article)
+
+    async def test_summary_limit_matches_cms_before_submission(self):
+        tool = next(t for t in await self.writer.list_tools() if t.name == "submit_draft")
+        schema = tool.model_dump(by_alias=True)["inputSchema"]
+        for kind in ("OtherDraft", "ReviewDraft"):
+            fields = schema["$defs"][kind]["properties"]
+            for field, limit in {"summary": 650, "title": 190, "body": 60000, "sources": 18000}.items():
+                self.assertEqual(fields[field]["maxLength"], limit)
+        self.assertEqual(schema["properties"]["evidence"]["maxLength"], 20000)
+        self.assertEqual(schema["$defs"]["ReviewRating"]["properties"]["reason"]["maxLength"], 1000)
+        article = {"category": "Guide", "title": "Title", "date": "2026-01-01", "games": [],
+                   "sources": "Source | https://example.com", "body": "## Heading\n\nProse."}
+        args = {"commission_id": str(uuid4()), "revision": 1, "article": article, "evidence": "Checked."}
+        for summary in ("a" * 650, "🦊" * 325):
+            article["summary"] = "\ufeff" + summary + "\u00a0"
+            await self.writer.call_tool("submit_draft", args)
+            self.assertEqual(self.client.last[1]["article"]["summary"], summary)
+
+            self.client.last = None
+            article["summary"] = summary + "!"
+            with self.assertRaisesRegex(ToolError, r"650 UTF-16 code units or fewer \(received 651\)"):
+                await self.writer.call_tool("submit_draft", args)
+            self.assertIsNone(self.client.last)
 
     async def test_decision_payload(self):
         identifier = str(uuid4())

@@ -15,7 +15,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 from uuid import UUID, uuid4
 
 from mcp.server import MCPServer
-from pydantic import Field
+from pydantic import AfterValidator, Field
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -27,12 +27,40 @@ TRUSTED_SITES = {
 }
 
 
+# ECMAScript String.trim includes the BOM and excludes some Python-only whitespace.
+JS_WHITESPACE = "\t\n\v\f\r \u00a0\u1680" + "".join(chr(c) for c in range(0x2000, 0x200b)) + "\u2028\u2029\u202f\u205f\u3000\ufeff"
+
+
+def cms_text(max_units, *, trim=False):
+    """Expose the limit in JSON Schema and match the Worker's UTF-16 length check."""
+    def validate(value: str) -> str:
+        stripped = value.strip(JS_WHITESPACE)
+        if not stripped:
+            raise ValueError("Supply nonempty text.")
+        if trim:
+            value = stripped
+        units = len(value.encode("utf-16-le", errors="surrogatepass")) // 2
+        if units > max_units:
+            raise ValueError(f"Shorten this field to {max_units} UTF-16 code units or fewer (received {units}).")
+        return value
+
+    return Annotated[str, AfterValidator(validate), Field(json_schema_extra={"minLength": 1, "maxLength": max_units})]
+
+
+Headline = cms_text(190, trim=True)
+Summary = cms_text(650, trim=True)
+Body = cms_text(60000)
+Sources = cms_text(18000)
+RatingReason = cms_text(1000, trim=True)
+Evidence = cms_text(20000)
+
+
 class DraftFields(TypedDict):
-    title: Annotated[str, Field(description="Nonempty headline, up to 190 characters.")]
-    summary: Annotated[str, Field(description="Nonempty opening summary, up to 650 characters.")]
+    title: Annotated[Headline, Field(description="Nonempty headline, up to 190 characters.")]
+    summary: Annotated[Summary, Field(description="Nonempty opening summary, up to 650 characters.")]
     date: Annotated[str, Field(description="Publication date as YYYY-MM-DD, today (UTC) or earlier.")]
     games: Annotated[list[str], Field(description="Game slugs from catalogue(), such as ai-dungeon. Select the reviewed game for Review.")]
-    body: Annotated[str, Field(
+    body: Annotated[Body, Field(
         description="One plain-text string of up to 60,000 characters. Start with ## Heading. Give every section a paragraph. "
                     "Separate paragraphs with blank lines. For a table, use :::table Caption, two to four column names, "
                     "then at least three data rows. Separate cells with spaced pipes; omit outer pipes and Markdown divider rows. "
@@ -41,7 +69,7 @@ class DraftFields(TypedDict):
                     "The site renders inline Markdown as literal text. Put clickable links in sources.",
         examples=["## Choose a format\n\nMatch the format to the task.\n\n:::table Formats\nTask | Format\nCompare | Table\nPrepare | Checklist\nPractice | Example\n:::"],
     )]
-    sources: Annotated[str, Field(
+    sources: Annotated[Sources, Field(
         description="One string, up to 18,000 characters. Each line is a label, a spaced pipe and a full http(s) URL. "
                     "Use verified https://airpgscout.com/ URLs for internal further reading.",
         examples=["AI Dungeon | https://aidungeon.com/\nScout game directory | https://airpgscout.com/games/"],
@@ -50,7 +78,7 @@ class DraftFields(TypedDict):
 
 class ReviewRating(TypedDict):
     score: Annotated[float | str, Field(description="1 through 5 in half-star steps, as a number or numeric string.")]
-    reason: Annotated[str, Field(description="Nonempty reason grounded in evidence, up to 1,000 characters.")]
+    reason: Annotated[RatingReason, Field(description="Nonempty reason grounded in evidence, up to 1,000 characters.")]
 
 
 class ReviewRatings(TypedDict):
@@ -149,8 +177,8 @@ def create_server(role, client, profile):
     if role == "writer":
         @server.tool()
         def submit_draft(
-            commission_id: UUID, revision: int, article: OtherDraft | ReviewDraft,
-            evidence: Annotated[str, Field(description="One nonempty private text string up to 20,000 characters with claim checks, source URLs and dates.")],
+            commission_id: UUID, revision: int, article: Annotated[OtherDraft | ReviewDraft, Field(discriminator="category")],
+            evidence: Annotated[Evidence, Field(description="One nonempty private text string up to 20,000 characters with claim checks, source URLs and dates.")],
         ) -> dict:
             """Submit a complete draft against the revision returned by commission(). The commission supplies the slug.
             Use the CMS section blocks for tables and checklists. Review requires all eight rubric ratings.
