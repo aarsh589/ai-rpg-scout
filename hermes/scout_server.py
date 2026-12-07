@@ -155,8 +155,13 @@ def create_server(role, client, profile):
 
     @server.tool()
     def catalogue() -> dict:
-        """Read Scout's live articles and game inventory before commissioning or drafting."""
-        return client.request("/catalogue")
+        """Read Scout's live inventory. Use gameCount and articleCount when reporting totals."""
+        inventory = client.request("/catalogue")
+        return {
+            "gameCount": len(inventory["games"]),
+            "articleCount": len(inventory["articles"]),
+            **inventory,
+        }
 
     @server.tool()
     def commissions() -> dict:

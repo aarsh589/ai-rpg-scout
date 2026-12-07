@@ -1,3 +1,4 @@
+import json
 import os
 import tempfile
 import unittest
@@ -31,6 +32,20 @@ class ScoutToolsTest(unittest.IsolatedAsyncioTestCase):
         self.assertIn("notify_owner", editor)
         self.assertNotIn("submit_draft", editor)
         self.assertEqual(writer, {"catalogue", "commissions", "commission", "writing_guide", "submit_draft"})
+
+    async def test_catalogue_returns_exact_counts_with_the_inventory(self):
+        for game_count, article_count in [(12, 55), (0, 0)]:
+            inventory = {
+                "games": [{"slug": f"game-{n}"} for n in range(game_count)],
+                "articles": [{"slug": f"article-{n}"} for n in range(article_count)],
+            }
+            with self.subTest(games=game_count, articles=article_count):
+                with patch.object(self.client, "request", return_value=inventory) as request:
+                    result = await self.editor.call_tool("catalogue", {})
+                request.assert_called_once_with("/catalogue")
+                payload = json.loads(result.content[0].text)
+                self.assertEqual(list(payload)[:2], ["gameCount", "articleCount"])
+                self.assertEqual(payload, {"gameCount": game_count, "articleCount": article_count, **inventory})
 
     async def test_writer_draft_contract(self):
         tool = next(t for t in await self.writer.list_tools() if t.name == "submit_draft")
