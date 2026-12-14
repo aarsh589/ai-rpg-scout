@@ -16,6 +16,16 @@ Set the Worker secret `SCOUT_ADMIN_PASSWORD` to a long randomly generated ASCII 
 
 Open `/admin/` and use the sign-in for your host. ChatGPT Sites uses the editor’s ChatGPT account. Create an article, enter a headline and summary, select its category and related games, and add sections and source links. Save a draft to keep a revision private or publish to update the public article, archive, search, and feed. Withdrawing an article takes it out of the public directory and sitemap. The desk also exports newsletter subscribers with their personal unsubscribe links. At `/admin/newsletter/` the editor can see signup dates and permissions, prepare an issue and review its audience. To enable delivery, configure server-only variables `SCOUT_RESEND_API_KEY` and `SCOUT_NEWSLETTER_FROM` with a Resend sending key and an address on a verified domain. Send the reviewed issue in batches of up to five. An uncertain delivery stays held for comparison with the provider logs.
 
+### Newsletter operations
+
+Open the [newsletter desk](https://airpgscout.com/admin/newsletter/) with the editor login. Subscribers are stored in D1 when the consent form succeeds. Signup sends no welcome email. The list is independent of the Hermes owner notifications.
+
+1. For delivery, verify a dedicated sending subdomain in Resend. Store a sending-only key limited to that subdomain as the Worker secret `SCOUT_RESEND_API_KEY`. Set `SCOUT_NEWSLETTER_FROM` to an address on it. Keep credentials outside Git. Set `SCOUT_OWNER_EMAIL` to the editor inbox to enable tests.
+2. Save an issue to freeze its audience. Use **Send test to owner** and verify receipt before sending to readers. This action never advances the queue and includes no live unsubscribe link. Within 24 hours, repeated tests of the same draft use the same Resend idempotency key.
+3. Send reviewed issues manually. Unsubscribing removes queued copies. An accepted response means the provider took the message. Check the Resend logs for delivery and any held copies.
+
+The desk shows daily counts for the last 30 UTC days starting with deployment of migration 0005 and the new Worker. They count server submissions, including bots. There is no backfill. Missing consent, malformed addresses and invalid payloads count as rejected. Browser-blocked forms, privacy opt-outs, cross-origin requests and outages are excluded. The counts store no email addresses or request identifiers.
+
 The [editorial guide and six worked examples](research/editorial-style.md) cover game profiles, reviews, comparisons, guides, news and features.
 
 Start each section in the article text with `##` and a heading that states the takeaway. Leave a blank line between paragraphs. Use the editor’s insertion controls or copy a template from “How to add tables, checklists and examples.” Each block belongs to the preceding section. A table takes two to four column names, then at least three data rows, with a vertical bar between cells. A checklist takes at least three lines beginning with `- `. An example preserves prompt or character-card line breaks. Give every published block a caption. For example:

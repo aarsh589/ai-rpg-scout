@@ -498,9 +498,13 @@ assert.equal(
   (await post("/api/newsletter", { email: "no-consent@example.test" })).status,
   422,
 );
+for (const privacy of [{ dnt: "1" }, { "sec-gpc": "1" }]) {
+  assert.equal((await post("/api/newsletter", { email: "reader@example.com", consent: "yes" }, privacy)).status, 200);
+}
 const crm = "/admin/newsletter/";
 assert.equal((await get(crm, {})).status, 401);
 const view = await (await get(crm)).text();
+assert.match(view, /1 new · 2 repeat · 2 rejected · 0 removed/);
 assert.ok(
   view.includes("reader@example.com") &&
     view.includes("Newsletter permission checkbox"),
@@ -519,15 +523,33 @@ assert.equal((await post(crm, issueDraft)).headers.get("location"), issue);
 const second = { ...issueDraft, draft: crypto.randomUUID() };
 const held = (await post(crm, second)).headers.get("location");
 const captured = [];
+const keys = [];
 const savedFetch = globalThis.fetch;
 globalThis.fetch = async (target, options) => {
   assert.equal(target, "https://api.resend.com/emails");
+  keys.push(options.headers["Idempotency-Key"]);
   captured.push(JSON.parse(options.body));
   return Response.json({ id: "simulated-provider-receipt" });
 };
 try {
   env.SCOUT_NEWSLETTER_FROM = "test@example.test";
   env.SCOUT_RESEND_API_KEY = "test";
+  assert.equal((await post(issue, { action: "test" })).status, 503);
+  env.SCOUT_OWNER_EMAIL = "owner@example.test";
+  assert.equal((await post(issue, { action: "test" }, {})).status, 403);
+  assert.equal((await post(issue, { action: "test" }, { ...auth, origin: "https://other.example" })).status, 403);
+  assert.equal(captured.length, 0);
+  assert.match(await (await get(issue)).text(), /Send test to owner/);
+  const preview = await post(issue, { action: "test", to: "other@example.test" });
+  assert.equal(preview.headers.get("location"), issue + "?test=accepted");
+  assert.equal(captured.length, 1);
+  assert.deepEqual(captured[0].to, ["owner@example.test"]);
+  assert.equal(captured[0].subject, "[Test] A test issue");
+  assert.equal(captured[0].headers, undefined);
+  assert.doesNotMatch(captured[0].text, /token=/);
+  assert.equal(keys[0], "scout-test-" + issueDraft.draft);
+  assert.match(await (await get(issue)).text(), /1 queued/);
+  captured.length = 0;
   assert.equal((await post(issue, { action: "send" }, {})).status, 403);
   assert.equal((await post(issue, { action: "send" })).status, 303);
   assert.equal((await post(issue, { action: "send" })).status, 303);
@@ -535,6 +557,11 @@ try {
   assert.deepEqual(captured[0].to, ["reader@example.com"]);
   assert.match(captured[0].text, /unsubscribe\/\?token=[0-9a-f]{64}/);
   assert.ok((await (await get(issue)).text()).includes("1 accepted"));
+  assert.notEqual(keys[0], keys[1]);
+  assert.equal(captured[0].headers["List-Unsubscribe-Post"], "List-Unsubscribe=One-Click");
+  globalThis.fetch = async () => new Response(null, { status: 429 });
+  assert.equal((await post(held, { action: "test" })).headers.get("location"), held + "?test=unconfirmed");
+  assert.match(await (await get(held)).text(), /1 queued/);
 } finally {
   globalThis.fetch = savedFetch;
 }
@@ -589,6 +616,7 @@ assert.equal(
   0,
 );
 assert.equal((await get("/admin/")).status, 200);
+assert.match(await (await get(crm)).text(), /2 new · 2 repeat · 2 rejected · 2 removed/);
 env.DB.close();
 console.log(
   "Verified CMS authorization, drafts, rich section blocks, review scores, publishing, revisions, withdrawal, newsletter signup, CSV export and unsubscribe.",
